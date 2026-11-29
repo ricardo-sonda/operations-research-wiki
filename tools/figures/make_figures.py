@@ -89,7 +89,7 @@ def simplex_path():
         (x0, y0), (x1, y1) = CORNERS[a], CORNERS[b]
         ax.annotate("", xy=(x1, y1), xytext=(x0, y0),
                     arrowprops=dict(arrowstyle="-|>", color="black", lw=2.2, shrinkA=4, shrinkB=4), zorder=5)
-    labels = {"A": "A: start, z = 0", "B": "B: x₂ entered, z = 24", "C": "C: x₁ entered, z = 33", "D": "D: optimum, z = 37"}
+    labels = {"A": "A: start, z = 0", "B": "B: after raising x₂, z = 24", "C": "C: after raising x₁, z = 33", "D": "D: optimum, z = 37"}
     pos = {"A": (0.25, 0.3), "B": (0.25, 6.3), "C": (3.2, 6.35), "D": (7.25, 4.25)}
     for k, (x0, y0) in CORNERS.items():
         ax.plot(x0, y0, "o", color="black" if k in path else GREY, ms=6, zorder=6)

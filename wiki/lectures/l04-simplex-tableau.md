@@ -51,7 +51,9 @@ Read it from the top:
 - The **$z_j$ row** is computed: multiply column $j$ by the $c_B$ column and add. For example, $z_1 = 0 \cdot 2 + 0 \cdot 1 + 0 \cdot 1 + 0 \cdot 0 = 0$.
 - The **$z_j - c_j$ row** subtracts the $c_j$ row from the $z_j$ row. Its bottom-right cell holds the current objective value $z$.
 
-The entries of the $z_j - c_j$ row are the variables' **reduced cost**. The name sounds technical, but the idea is simple. Think of $c_j$ as what one unit of $x_j$ earns directly. Think of $z_j$ as what you *lose* from the current basic variables when you squeeze in one unit of $x_j$, because they must change to make room (column $j$ says by how much). So $z_j - c_j$ is the net cost of bringing in one unit of $x_j$. If it's negative, bringing $x_j$ in pays off.
+The entries of the $z_j - c_j$ row are the variables' **reduced cost**. The name sounds technical, but the idea is simple. Think of $c_j$ as what one unit of $x_j$ earns directly. Think of $z_j$ as what you *lose* from the current basic variables when you squeeze in one unit of $x_j$, because they must change to make room (column $j$ says by how much). So $z_j - c_j$ is how much $z$ drops when you bring in one unit of $x_j$. If it's negative, $z$ rises, so bringing $x_j$ in pays off.
+
+Here's a concrete case from section 2. At corner B, column $x_6$ has a 1 in the $x_2$ row. So one unit of $x_6$ (one idle Robot 2 hour) pushes $x_2$ down by 1, which loses its profit of 4: that's $z_6 = 4$. Since $c_6 = 0$, the reduced cost is $z_6 - c_6 = 4$, and bringing $x_6$ in would lower $z$ by 4.
 
 > [!tip] Claude's take: the bottom row is just the $z$ line of the dictionary
 > The reduced costs are the dictionary's $z$-line coefficients with the sign flipped. Here, $-3$ and $-4$ are the $+3x_1$ and $+4x_2$ of $z = 3x_1 + 4x_2$. That's because the bottom row stores the objective as an equation with everything on the left: $z - 3x_1 - 4x_2 = 0$. Seeing it as one more equation also explains why section 2 pivots it exactly like a constraint row.
@@ -68,6 +70,7 @@ The entries of the $z_j - c_j$ row are the variables' **reduced cost**. The name
    - Divide the pivot row by the pivot element, so the pivot element becomes 1.
    - For every other row, including the $z_j - c_j$ row: new row = old row − (that row's entry in the entering column) × new pivot row. This puts a 0 in the entering column.
    - Write the entering variable and its $c_j$ into the Basis and $c_B$ columns of the pivot row.
+   - Recompute the $z_j$ row from the new $c_B$ column. It must equal the pivoted bottom row plus the $c_j$ row, which is a free check.
 
 Rows with a zero or negative entry in the entering column are skipped in the ratio test. In dictionary terms, those are lines where the entering variable doesn't appear, or where it makes the basic variable *grow*. Such a variable can never hit zero, so it can't limit the step.
 
@@ -135,7 +138,7 @@ Compare it with the final dictionary in Chapter 3. Each row carries the same num
 
 **What just happened.** Pricing, ratio test, pivot, repeated three times. Two habits catch most mistakes: check $\sum c_B \hat b_i$ against $z$ after every pivot, and check that every $\hat b_i$ is still $\ge 0$. If one goes negative, you picked the wrong leaving row.
 
-> [!question]- Check yourself: in the iteration 1 tableau, why is the $x_2$ row skipped in the ratio test?
+> [!question]- Check yourself: in the tableau at corner B, why is the $x_2$ row skipped in the ratio test?
 > Its entry in the entering column ($x_1$) is 0. In dictionary terms, $x_2 = 6 - x_6$ doesn't involve $x_1$, so making more Model 1 implants never pushes $x_2$ towards zero. It can't limit how far $x_1$ grows.
 
 > [!question]- Check yourself: redo Chapter 3's small example as a tableau
@@ -190,7 +193,7 @@ So far the method found one clean optimum. Sometimes a tableau tells you somethi
 | What you see in a tableau (maximisation) | What it means |
 |---|---|
 | All $z_j - c_j \ge 0$, and every nonbasic variable has $z_j - c_j > 0$ | The optimum is **unique** |
-| All $z_j - c_j \ge 0$, but a nonbasic variable has $z_j - c_j = 0$ (and no basic variable is 0) | **Multiple optima**: pivoting that variable in reaches another corner with the same $z$ |
+| All $z_j - c_j \ge 0$, but a nonbasic variable has $z_j - c_j = 0$ (and no basic variable is 0) | **Multiple optima**: usually, pivoting that variable in reaches another corner with the same $z$ |
 | Some $z_j - c_j < 0$, but its column has no positive entry | The problem is **unbounded**: $z$ can grow forever |
 | A basic variable with $\hat b_i = 0$ | The corner is degenerate (Chapter 3) |
 | The optimum produces nothing: every decision variable is 0 | Usually a sign that the model is wrong |
@@ -235,10 +238,10 @@ Now $x_2$ should enter ($-2$), but its column has no positive entry, so there's 
 
 This version of the simplex method starts at the origin, with all slacks basic. That only works if every constraint is $\le$ with a non-negative right-hand side, because then the origin is feasible.
 
-Problems with $\ge$ or $=$ constraints need a different start. One special case is easy: if the starting tableau already passes the optimality test but some $\hat b_i$ is negative, the dual simplex method of Chapter 6 handles it. In general, you'd need the big-M or two-phase method, which the course mentions only by name.
+Problems with $\ge$ or $=$ constraints need a different start. One special case is easy. Multiply each $\ge$ row by $-1$ to turn it into a $\le$ row; its slack then starts with a negative value. If that starting tableau already passes the optimality test, the dual simplex method of Chapter 6 handles the negative values. In general, you'd need the big-M or two-phase method, which the course mentions only by name.
 
 > [!question]- Check yourself: a maximisation tableau has all $z_j - c_j \ge 0$, every basic variable is positive, and the nonbasic $x_4$ has $z_j - c_j = 0$. What do you conclude?
-> The current corner is optimal, but it isn't the only optimum. Pivoting $x_4$ into the basis moves to another corner with the same $z$, and every point on the edge between them is optimal too.
+> The current corner is optimal, but it isn't the only optimum. If $x_4$'s column has a positive entry, pivoting $x_4$ in moves to another corner with the same $z$, and every point on the edge between them is optimal too. (If the column has no positive entry, the other optima run off along an unbounded edge instead.)
 
 **How the MAP asks this:** the 2025 MAP 1 re-do offered "the problem is unbounded" as an answer option for a two-variable LP [EXAMS p292], and older papers ask "can you find an alternative optimal solution?" in branch-and-bound questions [EXAMS p3], [EXAMS p34]. Both come back in Chapter 10.
 
@@ -246,17 +249,17 @@ Problems with $\ge$ or $=$ constraints need a different start. One special case 
 
 ## 5. Minimisation tableaus
 
-Everything so far maximised. To minimise, you have two options, and the exams use both.
+Everything so far maximised. To minimise, there are two options. The one minimisation tableau in the past papers uses the second.
 
 **Option 1: turn it into a maximisation.** Minimising $z$ gives the same solution as maximising $-z$. So multiply the objective by $-1$, run the method exactly as in section 2, and flip the sign of the final value.
 
-**Option 2: work on the minimisation directly, with the signs reversed.** Recall that the reduced cost $z_j - c_j$ is the net *loss* in the objective from bringing in one unit of $x_j$ (section 1). When you maximise, you want the objective to grow, so a variable is worth entering when $z_j - c_j < 0$. When you minimise, you want it to *shrink*, so a variable is worth entering when $z_j - c_j > 0$. So for a minimisation:
+**Option 2: work on the minimisation directly, with the signs reversed.** Recall that the reduced cost $z_j - c_j$ is how much $z$ drops when you bring in one unit of $x_j$ (section 1). When you maximise, you want $z$ to grow, so a variable is worth entering when $z_j - c_j < 0$. When you minimise, you want $z$ to *drop*, so a variable is worth entering when $z_j - c_j > 0$. So for a minimisation:
 
 - the tableau is optimal when every $z_j - c_j \le 0$;
 - otherwise the entering variable has the most positive $z_j - c_j$ (Claude: the mirror image of Dantzig's rule);
 - the ratio test and pivoting are unchanged.
 
-Here's a real exam tableau. The 2012 first partial exam gave this LP and its final tableau and asked students to continue from it:
+Here's that real exam tableau. The 2012 first partial exam gave this integer program and the optimal tableau of its LP relaxation (the same problem without the requirement that $x_1$ and $x_2$ be integers), and asked for a Gomory cut (Chapter 11):
 
 $$\min\ z = -x_2 \quad \text{subject to } 3x_1 + 2x_2 \le 6,\quad -3x_1 + 2x_2 \le 0,\quad x_1, x_2 \ge 0.$$
 
@@ -314,7 +317,7 @@ After that one pivot, the tableau is:
 > (c) Correct: the reduced cost under $x_4$, the second constraint's slack, is $\tfrac23$. That's its shadow price.
 > (d) Wrong: both nonbasic variables have strictly positive reduced costs ($\tfrac53$ and $\tfrac23$), so the optimum is unique.
 >
-> The official handwritten solution reaches the same answer graphically: $x_1 = \tfrac{10}{3}$, $x_2 = 0$, $z = \tfrac{20}{3}$, with the first constraint not binding and dual values 0 and $\tfrac23$.
+> The official handwritten solution reaches the same answer graphically: $x_1 = \tfrac{10}{3}$, $x_2 = 0$, $z = \tfrac{20}{3}$, with the first constraint not binding and dual values (another name for shadow prices; Chapter 5) of 0 and $\tfrac23$.
 
 *Sources: [EXR p1], [LPSOL p10–12]*
 
@@ -397,7 +400,7 @@ The exercise set follows this with three more questions on the same LP: find its
 | $c_B$ column | The objective coefficient of each row's basic variable |
 | $z_j$ row | $\sum c_B \times$ (entries of column $j$) |
 | $z_j - c_j$ row | The reduced costs (also written $\bar c_j$); the bottom-right cell is the current $z$ |
-| reduced cost | $z_j - c_j$: the net loss in the objective from bringing one unit of $x_j$ into the solution |
+| reduced cost | $z_j - c_j$: how much $z$ drops when one unit of $x_j$ is brought into the solution (negative means $z$ rises) |
 | pivot element | The entry where the entering column meets the leaving row |
 | binding constraint | A constraint that holds with equality at the solution (its slack is zero) |
 | scarce resource | A resource whose constraint is binding |
@@ -423,13 +426,13 @@ The exercise set follows this with three more questions on the same LP: find its
 >
 > *Source: [EXAMS p291]*
 >
-> **Most likely answer: (b).** The usual textbook meaning of "standard maximisation form" is a maximisation with $\le$ constraints, non-negative variables and non-negative right-hand sides; the course textbook, Hillier & Lieberman, uses it that way (Claude). For that form, you add a non-negative slack variable to each constraint, and the slacks give the starting basis ([[l03-simplex-method#3. From inequalities to equations: slack variables|Chapter 3, section 3]]).
+> **Most likely answer: (b).** The usual textbook meaning of "standard maximisation form" is a maximisation with $\le$ constraints and non-negative variables; the course textbook, Hillier & Lieberman, uses it that way (Claude). For that form, you add a non-negative slack variable to each constraint, and if every right-hand side is non-negative, the slacks give the starting basis ([[l03-simplex-method#3. From inequalities to equations: slack variables|Chapter 3, section 3]]).
 >
 > *Why (Claude):* (a) is wrong, because the tableau needs equations with a ready-made basis. (c) describes surplus variables, which belong to $\ge$ constraints, and they'd make the starting solution infeasible. (d) is wrong if (b) works.
 >
 > A caveat: the LP review slides use "standard form" for the version that already has equations [LPR p8–9]. Under that reading there's no ready-made basis in general. Then the added variables would be *artificial* variables, which need the big-M or two-phase method that the course doesn't teach. So the question's wording is ambiguous, and (b) is the best answer under the textbook reading.
 
-- **Past papers, building on a tableau.** The 1st partial exams of 2012 and 2013 and the 1st re-do of January 2015 give an optimal tableau and ask for a Gomory cut, then re-optimisation with the dual simplex method [EXAMS p5], [EXAMS p36], [EXAMS p76]. These come back in Chapters 6 and 11. The 2013 final asks for the bi-objective simplex method [EXAMS p27], which comes back in Chapter 15.
+- **Past papers, building on a tableau.** The 1st partial exams of 2012 and 2013 and the 1st re-do of January 2015 give an optimal tableau and ask for a Gomory cut, then re-optimisation with the dual simplex method [EXAMS p5], [EXAMS p36], [EXAMS p76]. So does the January 2014 re-do of the 1st partial [EXAMS p51]. These come back in Chapters 6 and 11. The 2013 final asks for the bi-objective simplex method [EXAMS p27], which comes back in Chapter 15.
 
 ## Slide map
 
@@ -440,5 +443,5 @@ The exercise set follows this with three more questions on the same LP: find its
 | 3. Reading the final tableau | LPR p61, p82, p99–100 · W34 p22–24, p27 |
 | 4. Special cases | LPR p69–71, p113–115 · W12 p67 · W910 p17 |
 | 5. Minimisation tableaus | LPR p12, p67, p113–115 |
-| 6. Exam-style practice | Exercise sheet R1(d) and its handwritten solution |
+| 6. Exam-style practice | EXR p1 · LPSOL p10–12 |
 | Putting it together | W12 p99–102 · LPR p70 |

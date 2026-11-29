@@ -52,7 +52,7 @@ It's called *linear* because every term is a number times a single variable. The
 > [!question]- Check yourself: could "$x_1 x_2 \le 10$" be a constraint in a linear program?
 > No. It multiplies two variables together, so it isn't linear. (Chapter 8 shows tricks for rewriting some non-linear conditions as linear ones.)
 
-**How the MAP asks this:** reading and writing small LPs is part of almost every MAP 1 question, from modelling to branch-and-bound.
+**How the MAP asks this:** the 2025 MAP 1 re-do used linear or integer programs in four of its seven questions: a modelling question, the simplex start, and two branch-and-bound questions [EXAMS p290–294].
 
 *Sources: [LPR p6–7, p26–27, p31], [W12 p48]*
 
@@ -65,14 +65,17 @@ With two variables you can draw the problem. Each constraint cuts the plane alon
 
 ### Why the best plan is at a corner
 
-All plans with the same profit lie on a straight line. For example, every plan with $3x_1 + 4x_2 = 24$ lies on one line, and every plan with profit 33 lies on a parallel line further up and to the right (the dashed lines in the second figure below). Raising the profit slides this line in the direction of the orange arrow.
+All plans with the same profit lie on a straight line. For example, every plan with $3x_1 + 4x_2 = 24$ lies on one line, and every plan with profit 33 lies on a parallel line further up and to the right. The figure below shows these as dashed lines. Raising the profit slides the line in the direction of the orange arrow.
+
+![[simplex-path.svg]]
+*The dashed lines are where profit equals 24, 33 and 37 (that is, 240, 330 and 370 €). The orange arrow shows the direction in which profit grows fastest. The black path A → B → C → D is the walk the simplex method takes, explained below. Redrawn from the LP review slides.*
 
 So imagine sliding the profit line as far as you can while it still touches the region. The last point it touches is a corner, here D = (7, 4) with $z = 37$. That's why you only need to look at corners. (If the profit line happens to be parallel to an edge of the region, the whole edge touches at the end, so two corners tie. Chapter 4 shows how to spot that.)
 
 Three facts follow, and the simplex method relies on all of them:
 
 1. If the problem has a best solution at all, *at least one corner is optimal*. You never need to look inside the region.
-2. A region like this has only *finitely many* corners.
+2. A region like this has only *finitely many* corners. So a walk that keeps improving must end.
 3. A corner that's at least as good as each of its **neighbouring corners** (the corners joined to it by an edge) is optimal overall. The region has no dents and the profit lines are straight, so there are no "local peaks" that could trap you.
 
 The obvious way to use fact 1 is to list every corner and compare. Here that gives D, the best of the six. But the number of corners explodes as problems grow, so listing them all is hopeless for real models with hundreds of variables.
@@ -81,10 +84,7 @@ The obvious way to use fact 1 is to list every corner and compare. Here that giv
 
 The simplex method uses fact 3 instead. It starts at one corner, usually the origin A, where nothing is produced. It moves along an edge to a neighbouring corner with a higher profit. When no neighbour is better, it stops, and fact 3 says it's done.
 
-From A there are two edges: up the $x_2$-axis towards B, or along the $x_1$-axis towards F. Each Model 2 earns 4 and each Model 1 only 3, so the method starts by raising $x_2$ (section 5 gives the exact rule). It walks A → B → C → D and never visits E or F.
-
-![[simplex-path.svg]]
-*The simplex path A → B → C → D. The dashed lines are where profit equals 24, 33 and 37 (that is, 240, 330 and 370 €); each move climbs to a higher one. The orange arrow shows the direction in which profit grows fastest. The walk can only follow edges, so it goes up first and then along the top. Redrawn from the LP review slides.*
+From A there are two edges: up the $x_2$-axis towards B, or along the $x_1$-axis towards F. Each Model 2 earns 4 and each Model 1 only 3, so the method starts by raising $x_2$ (section 5 gives the exact rule). It walks A → B → C → D, the black path in the figure above, and never visits E or F. The walk can only follow edges, so it goes up first and then along the top.
 
 **What just happened.** You don't need every corner, only a chain of better and better neighbours. The rest of the chapter turns "move to a better neighbour" into arithmetic you can do without a picture.
 
@@ -93,7 +93,7 @@ From A there are two edges: up the $x_2$-axis towards B, or along the $x_1$-axis
 
 **How the MAP asks this:** not directly. It's the reason the rules in section 5 and in Chapter 4 work.
 
-*Sources: [LPR p23, p28–34, p44–46], [W12 p61–64]*
+*Sources: [LPR p23, p28–34, p44, p46], [W12 p61, p63–64]*
 
 ## 3. From inequalities to equations: slack variables
 
@@ -120,7 +120,7 @@ with all six variables $\ge 0$. The objective doesn't change, because leftovers 
 
 ### Two names you'll meet in questions
 
-A $\ge$ constraint works the other way round. For $x_1 + x_2 \ge 2$, you *subtract* a non-negative **surplus variable** that measures how far you are above the minimum: $x_1 + x_2 - x_3 = 2$.
+A $\ge$ constraint works the other way round. For $x_1 + x_2 \ge 2$, you *subtract* a non-negative **surplus variable** $s$ that measures how far you are above the minimum: $x_1 + x_2 - s = 2$.
 
 The course gives two tidy shapes an LP can be written in. The **inequality form** is a maximisation with only $\le$ constraints and non-negative variables, like EERT-GIF. The **standard form** has only equations and non-negative variables, like the slack form above. Textbooks don't all use these names the same way: the course textbook, Hillier & Lieberman, calls the inequality form "standard form" (Claude). So read exam wording carefully.
 
@@ -152,7 +152,7 @@ The table in section 3 gives you the vocabulary the rest of the course uses. In 
 
 The result of that procedure is a **basic solution**. If all its values are $\ge 0$, it's a **basic feasible solution**. The important theorem is that basic feasible solutions are exactly the corners of the feasible region. So the rows of the table in section 3 are the six basic feasible solutions, and G is a basic solution that isn't feasible.
 
-The general count works the same way. With $n$ decision variables and $m$ constraints you get $n + m$ variables after adding slacks. Each basic solution has $m$ basic variables and $n$ nonbasic ones. In the example, $n = 2$ and $m = 4$.
+The general count works the same way. With $n$ decision variables and $m$ constraints (not counting non-negativity) you get $n + m$ variables after adding slacks. Each basic solution has $m$ basic variables and $n$ nonbasic ones. In the example, $n = 2$ and $m = 4$.
 
 How many basic solutions can there be? There are 15 ways to choose 2 nonbasic variables out of 6. In this example (Claude's count), 2 of the 15 choices give no solution at all. Setting $x_1 = 0$ and $x_5 = 0$ asks the parallel lines $x_1 = 0$ and $x_1 = 8$ to cross, and the same happens with $x_2$ and $x_6$. Of the other 13 choices, 6 give corners and 7 give crossings outside the region, like G. The simplex method visits only corners, and only a few of them.
 
@@ -163,7 +163,7 @@ One more word you'll meet later. A basic solution is **degenerate** when one of 
 
 **How the MAP asks this:** not directly, but you need these words for every later chapter that works with a tableau (the dual simplex, Gomory cuts).
 
-*Sources: [LPR p29, p42–44, p69]*
+*Sources: [LPR p29, p43–44, p69]*
 
 ## 5. Simplex steps, in plain algebra
 
@@ -187,7 +187,7 @@ Set the nonbasic variables to zero and read off the corner: $x_3 = 18$, $x_4 = 1
 
 Look at the $z$ line: $z = 3x_1 + 4x_2$. Each unit of $x_1$ adds 3 to $z$, and each unit of $x_2$ adds 4. Raising either one would help, and either choice eventually reaches the optimum.
 
-To make the method predictable, the course uses **Dantzig's rule**: pick the variable with the biggest gain per unit, here $x_2$. Exam answers assume this rule. The chosen variable is the **entering variable**: it's about to join the basis. (Claude: had you picked $x_1$ instead, the walk would go A → F → E → D, also three moves.)
+To make the method predictable, the course uses **Dantzig's rule**: pick the variable with the biggest gain per unit, here $x_2$. Exam answers assume this rule [EXAMS p27]. The chosen variable is the **entering variable**: it's about to join the basis. (Claude: had you picked $x_1$ instead, the walk would go A → F → E → D, also three moves.)
 
 ### Step 2: how far can it grow?
 
@@ -243,7 +243,7 @@ That's corner C: $x_1 = 3$, $x_2 = 6$, $z = 33$. The machine is now fully booked
 
 ### Third move: from C to D
 
-Now $x_6$ has a positive coefficient (+2), so it enters. In words: leaving a little Robot 2 time idle frees machine hours for Model 1, which pays off. How far can $x_6$ grow, with $x_4$ kept at 0?
+Now $x_6$ has a positive coefficient (+2), so it enters. In words: make one Model 2 fewer (that's one idle Robot 2 hour, $x_6 = 1$). You lose 4, but you free 2 machine hours, enough for 2 more Model 1 implants worth $2 \times 3 = 6$. The net gain is $+2$. How far can $x_6$ grow, with $x_4$ kept at 0?
 
 - $x_3 = 6 - 3x_6 \ge 0$ means $x_6 \le 2$.
 - $x_1 = 3 + 2x_6$ *grows* with $x_6$, so it can never hit zero. No limit.
@@ -284,7 +284,7 @@ Every coefficient in the $z$ line is now negative. Raising either nonbasic varia
 
 - A linear program maximises or minimises a linear objective subject to linear constraints. Its feasible region has finitely many corners.
 - If there's a best solution, one sits at a corner. A corner at least as good as its neighbours is optimal, so you can walk from corner to better corner and stop when no neighbour is better.
-- Slack variables turn $\le$ constraints into equations. At every corner, as many variables are zero as there are decision variables.
+- Slack variables turn $\le$ constraints into equations. At every corner, at least as many variables are zero as there are decision variables (more at a degenerate corner).
 - Basic feasible solutions are corners: set the nonbasic variables to zero and solve for the basic ones.
 - One simplex step: the variable with the biggest positive coefficient in the $z$ line enters (Dantzig's rule); the first basic variable to hit zero leaves (ratio test); then rewrite (pivot).
 - You're at the optimum when every coefficient in the $z$ line is $\le 0$.
@@ -334,8 +334,8 @@ Every coefficient in the $z$ line is now negative. Raising either nonbasic varia
 | Section | Slides (PDF pages) |
 |---|---|
 | 1. What a linear program is | LPR p6–7, p26–27, p31 · W12 p48 |
-| 2. The big idea | LPR p23, p28–34, p44–46 · W12 p61–64 |
+| 2. The big idea | LPR p23, p28–34, p44, p46 · W12 p61, p63–64 |
 | 3. Slack variables | LPR p8–9, p12, p53, p84 · W34 p22 |
-| 4. Basic solutions | LPR p29, p42–44, p69 |
+| 4. Basic solutions | LPR p29, p43–44, p69 |
 | 5. Simplex steps in algebra | LPR p52–58, p66–67, p71 · W12 p68 |
 | Skipped (see What to skip) | LPR p14–22, p42, p45 · W12 p60, p62 |

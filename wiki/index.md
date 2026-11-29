@@ -29,4 +29,4 @@ A self-study wiki that replaces the IST course *Intermediate Operations Research
 
 - [[gaps]]: missing files, contradictions and slips found in the official material.
 - [[sources]]: citation keys.
-- Labels: **Claude's take** = an opinion or a better explanation than the slides. **Claude's example** = an example made up for teaching, checked by computer. Folded boxes hide answers so you can try first.
+- Labels: **Claude's take** = an opinion or a better explanation than the slides. **Claude's example** = an example made up for teaching, checked by computer. **(Claude)** after a sentence = a fact or convention that comes from Claude, not from the course material. Folded boxes hide answers so you can try first.
