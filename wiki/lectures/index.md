@@ -1,0 +1,27 @@
+---
+title: "Chapters"
+type: hub
+tags: [lecture]
+updated: 2026-11-29
+---
+
+The course in sixteen chapters. Each one is a 1–2 hour study session that replaces the lectures on its topic, so read them in order: the linear-programming chapters (2–6) are the foundation for everything after them.
+
+| # | Chapter | MAP | Status |
+|---|---|---|---|
+| 1 | How OR works and how this course is graded | — | planned |
+| 2 | Linear programming I: models and the graphical method | 1 | planned |
+| 3 | [[l03-simplex-method\|The simplex method: why it works]] | 1 | **written (sample)** |
+| 4 | [[l04-simplex-tableau\|The simplex tableau]] | 1 | **written (sample)** |
+| 5 | Duality and shadow prices | 1 | planned |
+| 6 | Re-optimising: new constraints and the dual simplex | 1 | planned |
+| 7 | Building a MILP model | 1 | planned |
+| 8 | Modelling tricks: logic, big-M and linearisation | 1 | planned |
+| 9 | Combinatorial problems and the knapsack by dynamic programming | 1 | planned |
+| 10 | Branch-and-bound | 1 | planned |
+| 11 | Cutting planes, branch-and-cut and preprocessing | 1 | planned |
+| 12 | Network flows and the network simplex | 2 | planned |
+| 13 | Shortest paths and maximum flow | 2 | planned |
+| 14 | Transportation, assignment and spanning trees | 2 | planned |
+| 15 | Multi-objective optimisation | 2 | planned |
+| 16 | Heuristics and metaheuristics | 2 | planned |
