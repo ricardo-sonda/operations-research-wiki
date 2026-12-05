@@ -16,7 +16,7 @@ updated: 2026-11-29
 
 ## Before you start
 
-- **Nothing from this course yet.** Section 1 explains what a linear program is. (Chapter 2, which covers modelling and the graphical method in more depth, isn't written yet.)
+- **[[l02-lp-models-and-graphical-method|Chapter 2]], ideally.** It covers modelling and the graphical method in depth. If you skipped it, section 1 recaps what a linear program is, so you can start here.
 - **Solving linear equations by elimination.** You did this in TMA4115. The simplex method is elimination plus a few rules for choosing which variable to eliminate.
 
 ## What you'll be able to do
