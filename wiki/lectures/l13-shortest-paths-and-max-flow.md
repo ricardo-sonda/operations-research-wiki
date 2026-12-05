@@ -195,7 +195,7 @@ You know the plan from TDT4120: find a path with spare room, push flow along it,
 - a forward arc $(i, j)$ with capacity $u_{ij} - x_{ij}$: how much more you can push;
 - a backward arc $(j, i)$ with capacity $x_{ij} - l_{ij}$: how much of the current flow you can take back.
 
-The capacity of an arc in the residual network is its **residual capacity**. Arcs with residual capacity 0 are left out. (The forward arc also carries cost $c_{ij}$ and the backward arc $-c_{ij}$. Max flow ignores them, but Chapter 14's negative-cycle algorithm uses them.)
+The capacity of an arc in the residual network is its **residual capacity**. Arcs with residual capacity 0 are left out. (The forward arc also carries cost $c_{ij}$ and the backward arc $-c_{ij}$. Max flow ignores them, but [[l14-transportation-assignment-mst|Chapter 14]]'s negative-cycle algorithm uses them.)
 
 > [!example] Claude's example: why backward arcs matter
 > Take nodes $s, a, b, t$ with arcs $s \to a$, $s \to b$, $a \to b$, $a \to t$, $b \to t$, all with capacity 1. Suppose your first path is $s \to a \to b \to t$. Now $s \to a$ and $b \to t$ are full, and no forward path is left, although the maximum is 2. The residual network has a backward arc $b \to a$, so $s \to b \to a \to t$ is a path there. Pushing 1 unit along it cancels the flow on $a \to b$, and the result is $s \to a \to t$ plus $s \to b \to t$: a flow of 2.

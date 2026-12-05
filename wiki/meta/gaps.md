@@ -20,6 +20,13 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **Slips in the transportation, assignment and negative-cycle material** (all handled in [[l14-transportation-assignment-mst]]):
+  - The transportation LP writes the $d_2$ and $d_3$ demand constraints as row sums instead of column sums [W910 p50].
+  - Hungarian method, step 4.3: it says to add the minimum to "the crossed elements"; it should be only the elements crossed twice [W910 p54].
+  - The negative-cycle algorithm writes Δ as a set instead of the minimum residual capacity on the cycle [W910 p55]. Its example gives arc (3, 4) the bound [0, 3], while the same network earlier has [0, 2] [W910 p56], [W910 p19].
+  - January 2014 re-do, transportation question: the handwritten costs 222,000 → 218,000 are wrong; comments added to the PDF correct them to 96,000 → 92,000, which a recomputation confirms [EXAMS p55].
+  - A network exercise prints one constraint as "$x_{35} + x_{35} + x_{45} \le 2$"; it should start with $x_{34}$ [NFEX p8].
+
 - **Gaps in the shortest-path and max-flow material** (all handled in [[l13-shortest-paths-and-max-flow]]):
   - Ford–Fulkerson's step size Δ is written without a "min" and uses $u - x$ even for backward arcs [W910 p43].
   - The Dijkstra and Bellman–Ford pseudocode has blanks, and negative-cycle detection is left out [W910 p40–41]; the chapter fills them in, labelled as Claude's.

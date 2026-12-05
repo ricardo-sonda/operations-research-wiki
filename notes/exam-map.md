@@ -141,7 +141,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1.1 | 3 | 7 | model | Computer wiring: combinatorial model (TSP) | hw TSP with MTZ subtour constraints |
 | 2.1 | 3 | 14 | assign | 4x4 assignment by Hungarian algorithm | hw; cost 15 |
-| 2.2 | 3.5 | 14 | transp | Transportation by Dantzig's (u-v) method from a given initial solution | hw; 222 000 → x33 enters, x34 leaves → 218 000 optimal |
+| 2.2 | 3.5 | 14 | transp | Transportation by Dantzig's (u-v) method from a given initial solution | hw; 96 000 → x33 enters, x34 leaves → 92 000 optimal (PDF comments correct the handwritten 222 000 → 218 000) |
 | 3.1 | 3 | 15,4 | molp | Bi-objective LP efficient solutions by bi-objective simplex | hw; efficient points (2,5),(6,2),(9,0); E = two edges |
 | 3.2 | 3.5 | 15 | achv | Explain weighted sums (dichotomic), ε-constraint and achievement functions | "see past exams" |
 | 4.1 | 4 | 16 | meta | Simulated annealing and tabu search for a knapsack | hw outline (TS: best in N(x), tabu list) |
