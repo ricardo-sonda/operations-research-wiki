@@ -30,7 +30,7 @@ updated: 2026-12-05
 
 ## 1. A new constraint arrives
 
-You've solved an LP, and then someone adds a constraint. Sometimes it's a manager ("we can only ship 8 units"). Far more often in this course it's an algorithm. Branch-and-bound ([[l10-branch-and-bound|Chapter 10]]) adds bounds such as $x_1 \le 2$, and cutting planes (Chapter 11) add cuts. Each time you need the new optimum.
+You've solved an LP, and then someone adds a constraint. Sometimes it's a manager ("we can only ship 8 units"). Far more often in this course it's an algorithm. Branch-and-bound ([[l10-branch-and-bound|Chapter 10]]) adds bounds such as $x_1 \le 2$, and cutting planes ([[l11-cutting-planes-and-preprocessing|Chapter 11]]) add cuts. Each time you need the new optimum.
 
 Solving the whole LP again from the origin would throw away all the work done so far. The new optimum is usually close to the old one, so it's faster to start from the old optimal tableau. Starting from the old optimum after a change is called **re-optimising**.
 
@@ -493,7 +493,7 @@ This is Exercises 9 and 10 of the Weeks 1–2 set, continuing Chapter 4's [[l04-
   - November 2013 first partial, question 3.1 [EXAMS p36–37]: max $x_1 + x_2$, cut from the $x_2 = \tfrac{41}{12}$ row, one pivot ($x_5$ enters). Official answer typed. Claude: its new value of $x_3$ is printed as $\tfrac{1357}{276}$; recomputed it's $\tfrac{111}{23}$ ($= \tfrac{1332}{276}$). The other values ($x_1 = \tfrac{108}{23}$, $x_2 = \tfrac{79}{23}$, $x_5 = \tfrac{10}{23}$, $z = \tfrac{187}{23}$) check out.
   - January 2014 re-do, question 3.1 [EXAMS p51]: max $-2x_1 + 3x_2$, cut from the $x_2 = \tfrac45$ row. Handwritten answer. Claude: the cut's coefficient on $x_1$ should be $-\tfrac25$ (the fractional part of $-\tfrac35$ is $\tfrac25$), not the $-\tfrac{12}{5}$ written. With the correct cut the dual simplex needs *two* pivots ($x_1$ enters, then $x_3$ goes negative and $x_4$ enters), ending at $x = (1, 1)$, $z = 1$, an integer point. Good practice for a second iteration.
   - January 2015 re-do, question 3.1 [EXAMS p76]: the same instance as section 6's worked example, with no answer printed. Use section 6 as the answer.
-  - The 2015–2020 first partials and re-dos repeat this format on scanned pages; Chapter 11 will collect them.
+  - The 2015–2020 first partials and re-dos repeat this format on scanned pages; [[l11-cutting-planes-and-preprocessing|Chapter 11]] collects them.
 
 ## Slide map
 

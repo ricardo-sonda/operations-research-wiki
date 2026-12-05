@@ -627,7 +627,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | 4 | 2 | 3 | lptheory | LP in standard max form: can simplex start directly? | B |
 | 5 | 2 | 9 | dp | Knapsack DP: optimal path | C |
 | 6a | 1.5 | 2 | lpgraph | LP relaxation solution from figure (or unbounded?) | D (unbounded) |
-| 6b | 2.5 | 11 | cut | Present a valid inequality, justify | — (open) |
+| 6b | 2.5 | 11 | cut | Present a valid inequality, justify | handwritten answer on p292 (first line should read ≤ −6, see gaps.md) |
 | 7a | 2 | 10 | bb | B&B tree state: subproblem x1 ≤ 1 from P4 | C |
 | 7b | 2 | 10 | bb | B&B tree state: subproblem x1 ≥ 2 from P4 | A |
 

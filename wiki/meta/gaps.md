@@ -20,6 +20,13 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **Slips in official cut and preprocessing answers** (all handled in [[l11-cutting-planes-and-preprocessing]]):
+  - 2012 and 2013 first partials: the answer gives $x_4 + x_2 \le 1$, which isn't valid because (0, 1, 0, 1) is feasible; it should be $x_1 + x_2 \le 1$ [EXAMS p7], [EXAMS p38].
+  - 2017 Gomory question: in the final tableau, the $x_1$-row entry under $s_4$ should be +1, not −1, and the $s_1$-row entry under $s_2$ should be 0, not 1 [EXAMS p141].
+  - A preprocessing answer writes the third inequality as $x_2 + x_3 \le 2$; it should be $\le 1$ [EXAMS p154].
+  - 2025 MAP 1 re-do, question 6b: the handwritten answer's first line reads $-2x_1 - 3x_2 \le 6$; it should be $\le -6$ [EXAMS p292].
+  - 2014 preprocessing answer: it writes $y_2 = 20$ and $y_3 = 5$ where the constraints only give $y_2 \ge 10$ and $y_3 \ge 10/3$; its conclusions still hold [EXAMS p65].
+
 - **"Dual infeasible" should be "dual feasible".** After a constraint is added to an optimal tableau, the slide calls the tableau "primal optimal (i.e., dual infeasible)" [W78 p24]. Primal optimal means dual *feasible*. Handled in [[l06-dual-simplex-and-reoptimisation]].
 - **7/3 should be 7/5.** In the dual-simplex step for subproblem P2, the bottom-row entry under $x_5$ is printed 7/3; the slide's own $z_j$ row gives 7/5 [W78 p27].
 - **Arithmetic slips in official Gomory answers.** 2013 first partial: the new value of $x_3$ is printed 1357/276 but is 111/23 = 1332/276 [EXAMS p36]. January 2014 re-do: the cut's $x_1$ coefficient is written −12/5 instead of −2/5, and $x_3$ appears where $x_4$ is meant [EXAMS p51]. 2014 first partial: the $x_1$-row entry under $x_5$ reads 1/2 instead of −1/2 [EXAMS p63]. 2012 first partial: the answer stops at (2/3, 1), but a zero reduced cost means other optima exist, including the integer point (1, 1) [EXAMS p5]. All handled in [[l06-dual-simplex-and-reoptimisation]].
