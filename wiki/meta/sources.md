@@ -51,11 +51,12 @@ All past papers are in one 300-page compilation, cited as `[EXAMS pN]`. Papers i
 | 53–58 | Re-do of the 2nd partial, 14 Jan 2014 | scanned, handwritten answers |
 | 73–80 | 1st re-do, 24 Jan 2015 | typed |
 | 81–88 | 2nd re-do, 24 Jan 2015 | typed |
+| 277–282 | MAP 1, 3 Oct 2025 | scanned, official letters in the cover table |
 | 283–288 | MAP 2 (version A), 20 Oct 2025 | typed, no answer key |
 | 289–294 | MAP 1 re-do (version A), 5 Nov 2025 | typed, no answer key |
 | 295–300 | MAP 2 re-do (version A), 5 Nov 2025 | typed, no answer key |
 
-Pages 59–72 and 89–282 (about 2014–2024, scanned, many with ticked answer boxes) are not mapped yet. See [[gaps]].
+The full map of all 45 papers (2012–2025) is kept in the repository's private notes. Scanned pages 137–282 are stored rotated.
 
 ## Course admin (`raw/admin/`, `raw/project/`)
 

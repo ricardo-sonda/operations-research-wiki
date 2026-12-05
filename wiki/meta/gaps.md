@@ -11,9 +11,8 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 - **An ambiguous 2025 MAP question.** The MAP 1 re-do's question 6 asks for the LP relaxation of a *maximisation* whose feasible region is unbounded upwards, so as printed the answer is "unbounded"; if the setter meant *minimise*, it would be (3/5, 8/5) [EXAMS p292]. To be handled on its practice page.
 - **No answer keys for the 2025 MAPs.** The three typed 2025 papers [EXAMS p283–300] have no solutions or highlights. Answers on their practice pages will be Claude-written and labelled.
-- **2025 MAP 1 (original sitting) is not in the compilation.** Only its re-do is [EXAMS p289–294].
 - **Re-do details.** The plan only says "MAPs Re-Dos: 27/01/2027 (time TBA)" [PLAN p3]. Whether both MAPs can be re-done that day, and whether a re-do replaces the original grade, isn't stated. *Ask the lecturers.*
-- **Scanned papers not yet mapped:** [EXAMS p59–72] and [EXAMS p89–282].
+- **No papers for 2018/19 or 2020/21** in the compilation.
 
 ## Contradictions
 

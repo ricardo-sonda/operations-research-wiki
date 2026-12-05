@@ -124,7 +124,7 @@ Common: `title`, `type`, `tags` (list), `updated` (YYYY-MM-DD). Then per type:
 ## Practice                     (past-MAP questions and exercises for this chapter)
 ## Slide map                    (which slides each section covers)
 ```
-Length: as much as the teaching needs, typically 2,500–4,500 words, under 400 lines. Over 400 lines means two chapters: split. `hours` ≈ 1 h per 2,000 words plus the check questions.
+Length: as much as the teaching needs, typically 2,500–4,500 prose words (`tools/readability.py` counts them). Tables can push a page past 400 lines; that's fine. Clearly over ~5,000 prose words means two chapters: split. `hours` ≈ 1 h per 2,000 words plus the check questions.
 
 **Topic card** (`topics/slug.md`): short.
 ```
@@ -165,7 +165,7 @@ If no official answer exists, use `> [!note]- Claude-written answer (verified YY
 
 ## 9. Verification checklist (verifier agents)
 
-Two kinds of verifier, run on every new page. They report failures with file:line; the writer fixes. Verifiers fix nothing silently.
+Two kinds of check: facts and readability. **To save usage (Ricardo, 2026-11-29), writer agents run both checklists on their own page** (`notes/chapter-plan.md` §A5) instead of separate verifier agents. Use a separate verifier agent only for a page with many computed numbers or exam answers where a second pair of eyes is worth the cost, and only one round. Verifiers report failures with file:line; the writer fixes. Verifiers fix nothing silently.
 
 **Fact verifier:**
 1. Every content claim traces to a source (section *Sources:* lines on lecture pages, inline elsewhere), and the cited pages actually say it (open `raw/_extracted/...txt` or render the page). Counts like "every MAP" are checked against the papers. Facts not in any source (e.g. the pass mark rules) are labelled.

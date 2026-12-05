@@ -9,10 +9,10 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 
 | # | Chapter | MAP | Status |
 |---|---|---|---|
-| 1 | How OR works and how this course is graded | — | planned |
+| 1 | [[l01-how-or-works\|How OR works and how this course is graded]] | — | written |
 | 2 | Linear programming I: models and the graphical method | 1 | planned |
-| 3 | [[l03-simplex-method\|The simplex method: why it works]] | 1 | **written (sample)** |
-| 4 | [[l04-simplex-tableau\|The simplex tableau]] | 1 | **written (sample)** |
+| 3 | [[l03-simplex-method\|The simplex method: why it works]] | 1 | written |
+| 4 | [[l04-simplex-tableau\|The simplex tableau]] | 1 | written |
 | 5 | Duality and shadow prices | 1 | planned |
 | 6 | Re-optimising: new constraints and the dual simplex | 1 | planned |
 | 7 | Building a MILP model | 1 | planned |
