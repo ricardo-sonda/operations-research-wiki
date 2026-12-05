@@ -45,7 +45,7 @@ This course focuses on optimisation models in which some decisions must be whole
 IST students arrive with an undergraduate OR course behind them: linear programming (graphical and simplex methods, duality, sensitivity analysis), project management, forecasting and simulation. Chapters 2–6 teach its linear-programming part from scratch. The rest isn't used here (Claude: none of it appears in the 2025 MAPs).
 
 > [!question]- Check yourself: the course is about *integer* programs, so why spend five chapters on *linear* programs?
-> Because the main exact method for integer programs, branch-and-bound (Chapter 10), solves a linear program at every step: the same model without the whole-number requirement, re-optimised with a variant of the simplex method. IST students know that part already.
+> Because the main exact method for integer programs, branch-and-bound ([[l10-branch-and-bound|Chapter 10]]), solves a linear program at every step: the same model without the whole-number requirement, re-optimised with a variant of the simplex method. IST students know that part already.
 
 **How the MAP asks this:** it doesn't. No 2025 MAP question asks what OR is.
 

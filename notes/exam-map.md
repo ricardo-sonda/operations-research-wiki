@@ -216,7 +216,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1.1 | 3.5 | 7 | model | Edge chromatic number as a BIP | hw model |
 | 1.2 | 2.5 | 8 | logic | Linearise a model with absolute values \|·\| (free variable shift) | hw |
-| 2.1 | 7 | 10,2 | bb | CPLEX use + graphical B&B: max 2x1+x2, x1−x2≤5, 4x1+3x2≤10, branch x1 | hw tree; optimum z=4 |
+| 2.1 | 7 | 10,2 | bb | CPLEX use + graphical B&B: max 2x1+x2, x1−x2≤5, 4x1+3x2≤10, branch x1 | hw tree; optimum z=4 at (2,0); (1,2) is a second optimum (Claude) |
 | 3.1 | 7 | 11,6 | gomory | Gomory cut from x1=5/2 row + dual simplex; draw cut | hw: −¾x2 −¼s2 + s3 = −½; new LP z=14/3 |
 
 ### 15. 2016-r2 · 2016-01-25 · 2nd re-do · pp108–115
@@ -294,7 +294,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1.1 | 3.5 | 8 | logic | Linearise min Π x_j (product of n binaries) s.t. Ax=b | α ≤ x_j, α ≥ Σx_j − n + 1 |
 | 1.2 | 3.5 | 8 | logic | Linearise the implication f1(x) ≤ b1 ⇒ f2(x) ≤ b2 | hw: ε + big-M either-or |
-| 2.1 | 8 | 10,2 | bb | CPLEX use + graphical B&B: max 8x1+4.5x2, 2x1+2x2≤14, 12x1+5x2≤60, branch x1 | LP (3.57,3.43) 44; integer optimum z=42 |
+| 2.1 | 8 | 10,2 | bb | CPLEX use + graphical B&B: max 8x1+4.5x2, 2x1+2x2≤14, 12x1+5x2≤60, branch x1 | LP (3.57,3.43) 44 (hw, LP only); integer optimum z=42 (Claude) |
 | 3 | 5 | 11 | cut | Preprocessing: three valid inequalities for 3x1+3x2+3x3 ≤ 5 | x1+x2 ≤ 1, x1+x3 ≤ 1, x2+x3 ≤ 1 (hw) |
 
 ### 23. 2018-r2 · 2018-01-08 · 2nd re-do · pp156–162
@@ -336,7 +336,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1.1 | 3.5 | 7,8 | model | Production planning (repeat of 2017-p1 1.1) | see 2017-p1 |
 | 1.2 | 2.5 | 8 | logic | Linearise max max{…} of three linear functions | as 2017-p1 1.2 (max-max instead of min-min) |
-| 2.1 | 7 | 10,2 | bb | Graphical B&B: max 6x1+10x2 on the 2017-p1 constraints | same tree as 2017-p1 |
+| 2.1 | 7 | 10,2 | bb | Graphical B&B: max 6x1+10x2 on the 2017-p1 constraints | points to the 2017-p1 tree; optimum z=68 (Claude) |
 | 3 | 7 | 11,6 | gomory | Gomory cut (repeat of 2017-p1 Q3) | same as partial |
 
 ### 27. 2020-r2 · 2020-01-20 · 2nd re-do · pp181–185

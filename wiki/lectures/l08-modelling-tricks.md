@@ -268,7 +268,7 @@ Read the first row with both values of $y$. If $y = 1$, the M term vanishes and 
 M must be at least the largest amount by which $a^\top x$ can exceed $b$, given the model's other limits. Any smaller and the switched-off constraint still cuts off legal points. Any larger is correct, but take the smallest valid value.
 
 > [!tip] Claude's take: why not just M = 1,000,000?
-> Branch-and-bound (Chapter 10) solves the problem without integrality at every node, so $y$ may be fractional there. With a huge M, $y = 0.001$ already switches the constraint off, the bounds get weak and the search grows. Exams want a value computed from the data.
+> Branch-and-bound ([[l10-branch-and-bound|Chapter 10]]) solves the problem without integrality at every node, so $y$ may be fractional there. With a huge M, $y = 0.001$ already switches the constraint off, the bounds get weak and the search grows. Exams want a value computed from the data.
 
 ### Worked example: the November 2025 MAP 1 re-do, question 3
 

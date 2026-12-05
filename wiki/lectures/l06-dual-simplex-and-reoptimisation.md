@@ -30,7 +30,7 @@ updated: 2026-12-05
 
 ## 1. A new constraint arrives
 
-You've solved an LP, and then someone adds a constraint. Sometimes it's a manager ("we can only ship 8 units"). Far more often in this course it's an algorithm. Branch-and-bound (Chapter 10) adds bounds such as $x_1 \le 2$, and cutting planes (Chapter 11) add cuts. Each time you need the new optimum.
+You've solved an LP, and then someone adds a constraint. Sometimes it's a manager ("we can only ship 8 units"). Far more often in this course it's an algorithm. Branch-and-bound ([[l10-branch-and-bound|Chapter 10]]) adds bounds such as $x_1 \le 2$, and cutting planes (Chapter 11) add cuts. Each time you need the new optimum.
 
 Solving the whole LP again from the origin would throw away all the work done so far. The new optimum is usually close to the old one, so it's faster to start from the old optimal tableau. Starting from the old optimum after a change is called **re-optimising**.
 
@@ -272,7 +272,7 @@ Every point before the last is cheaper than anything feasible, so $z$ climbs (ge
 
 ## 5. Re-optimising in branch-and-bound
 
-Chapter 10 solves integer programs (LPs whose variables must be whole numbers) by **branch-and-bound**. It first solves the [[l02-lp-models-and-graphical-method#7. Finding the optimum by sliding the objective line|LP relaxation]], the same LP without the integer requirement. If that gives $x_1 = 2.5$, it splits the problem in two: one child adds $x_1 \le 2$, the other adds $x_1 \ge 3$. So each child is its parent plus one constraint, which is section 1's situation.
+[[l10-branch-and-bound|Chapter 10]] solves integer programs (LPs whose variables must be whole numbers) by **branch-and-bound**. It first solves the [[l02-lp-models-and-graphical-method#7. Finding the optimum by sliding the objective line|LP relaxation]], the same LP without the integer requirement. If that gives $x_1 = 2.5$, it splits the problem in two: one child adds $x_1 \le 2$, the other adds $x_1 \ge 3$. So each child is its parent plus one constraint, which is section 1's situation.
 
 ### Worked example: the subproblem $x_1 \le 2$
 
@@ -325,7 +325,7 @@ Feasible and optimal: P2's optimum is $x = (2, 1.8)$ with $z = 5.8$. Check: $2 \
 > [!question]- Check yourself: the other branch, $x_1 \ge 3$
 > Write $x_1 - x_5 = 3$ with surplus $x_5 \ge 0$. Multiply by $-1$ so $x_5$ gets a $+1$: $-x_1 + x_5 = -3$. To clear the $-1$ under $x_1$, *add* the $x_1$ row: $(-1, 0, 0, 0, 1 \mid -3) + (1, 0, \tfrac16, \tfrac16, 0 \mid \tfrac52) = (0, 0, \tfrac16, \tfrac16, 1 \mid -\tfrac12)$. $x_5$ must leave, but the row has no negative entry. So this subproblem is infeasible. That matches node 3 of the tree and the figure: P1's region never reaches $x_1 = 3$.
 
-**How the MAP asks this:** the MAPs ask what happens to a subproblem (infeasible, integer or fractional optimum), usually on a drawn problem; Chapter 10 teaches that. This section is the algebra behind the picture.
+**How the MAP asks this:** the MAPs ask what happens to a subproblem (infeasible, integer or fractional optimum), usually on a drawn problem; [[l10-branch-and-bound|Chapter 10]] teaches that. This section is the algebra behind the picture.
 
 *Sources: [W78 p22, p24–27]*
 
@@ -456,7 +456,7 @@ This is Exercises 9 and 10 of the Weeks 1–2 set, continuing Chapter 4's [[l04-
 | primal simplex method | The simplex method of Chapters 3–4: keeps the tableau feasible and works toward the optimality test |
 | dual simplex method | Keeps the optimality test satisfied and works toward feasibility; leaving row first, then entering column |
 | dual ratio test | Over the negative entries of the leaving row, the smallest $\lvert z_j - c_j \rvert / \lvert \text{entry} \rvert$ picks the entering variable |
-| branch-and-bound | Chapter 10's method for integer programs: split on a fractional variable into subproblems with an extra bound each |
+| branch-and-bound | [[l10-branch-and-bound\|Chapter 10]]'s method for integer programs: split on a fractional variable into subproblems with an extra bound each |
 | fractional part | A number minus its floor; always between 0 and 1 (for example, $-\tfrac13$ has fractional part $\tfrac23$) |
 | Gomory cut | A constraint built from a tableau row's fractional parts; every integer solution satisfies it, the current LP optimum doesn't (Chapter 11) |
 

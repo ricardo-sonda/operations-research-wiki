@@ -243,7 +243,7 @@ Problems with $\ge$ or $=$ constraints need a different start. One special case 
 > [!question]- Check yourself: a maximisation tableau has all $z_j - c_j \ge 0$, every basic variable is positive, and the nonbasic $x_4$ has $z_j - c_j = 0$. What do you conclude?
 > The current corner is optimal, but it isn't the only optimum. If $x_4$'s column has a positive entry, pivoting $x_4$ in moves to another corner with the same $z$, and every point on the edge between them is optimal too. (If the column has no positive entry, the other optima run off along an unbounded edge instead.)
 
-**How the MAP asks this:** the 2025 MAP 1 re-do offered "the problem is unbounded" as an answer option for a two-variable LP [EXAMS p292], and older papers ask "can you find an alternative optimal solution?" in branch-and-bound questions [EXAMS p3], [EXAMS p34]. Both come back in Chapter 10.
+**How the MAP asks this:** the 2025 MAP 1 re-do offered "the problem is unbounded" as an answer option for a two-variable LP [EXAMS p292], and older papers ask "can you find an alternative optimal solution?" in branch-and-bound questions [EXAMS p3], [EXAMS p34]. Both come back in [[l10-branch-and-bound|Chapter 10]].
 
 *Sources: [LPR p69–71, p113–115], [W12 p67], [W910 p17]*
 

@@ -59,7 +59,7 @@ The facts in a story come in two kinds. **Intra-activity information** concerns 
 
 The course names a model after its variable types. With only continuous variables it's an LP, and with a mix it's a MILP (Chapter 1). A model with only integer variables is a **pure integer linear program** (PILP). One with only binary variables is a **binary integer linear program** (BILP).
 
-Each extra restriction can only shrink the feasible set. So for the same constraints, binary solutions $X_B$ sit inside integer ones $X_I$, inside mixed ones $X_M$, inside the LP's $X$: $X_B \subseteq X_I \subseteq X_M \subseteq X$. That's why the LP relaxation's optimum bounds the integer optimum (Chapter 10).
+Each extra restriction can only shrink the feasible set. So for the same constraints, binary solutions $X_B$ sit inside integer ones $X_I$, inside mixed ones $X_M$, inside the LP's $X$: $X_B \subseteq X_I \subseteq X_M \subseteq X$. That's why the LP relaxation's optimum bounds the integer optimum ([[l10-branch-and-bound|Chapter 10]]).
 
 ### Worked example: the final exams
 

@@ -82,7 +82,7 @@ The best is 0011: take items 3 and 4, for a value of 11, using all 5 units. The 
 > [!question]- Check yourself: is the node 0101 (items 2 and 4) kept or pruned, and at which level?
 > It weighs $2 + 4 = 6 > 5$, so it's pruned. Up to item 3, the partial choice 010 weighs only 2, so the cut happens at the last level, when item 4 is added.
 
-**How the MAP asks this:** the MAPs don't ask for this tree. The idea comes back in Chapter 10, though: branch-and-bound grows the same kind of tree and prunes it with more rules than feasibility.
+**How the MAP asks this:** the MAPs don't ask for this tree. The idea comes back in [[l10-branch-and-bound|Chapter 10]], though: branch-and-bound grows the same kind of tree and prunes it with more rules than feasibility.
 
 *Sources: [W56 p19–22]*
 
@@ -284,7 +284,7 @@ Neither is optimal. The best choice is items 1 and 4, which fill the bag exactly
 > [!question]- Check yourself: run the greedy heuristic on the example of sections 1–3 (values 4, 1, 5, 6; weights 3, 2, 1, 4; capacity 5). Is it optimal there?
 > The ratios are $4/3 \approx 1.33$, $1/2 = 0.5$, $5/1 = 5$ and $6/4 = 1.5$, so the order is items 3, 4, 1, 2. Item 3 fits (1 used), item 4 fits (5 used), and item 1 doesn't ($5 + 3 = 8 > 5$), so stop. The result is items 3 and 4 with value 11, which is the optimum here. Greedy *can* be optimal; it just isn't guaranteed.
 
-**How the MAP asks this:** not in MAP 1. MAP 2's heuristics group asks about constructive heuristics and knapsack neighbourhoods, for example the November 2025 re-do's question 8 [EXAMS p299]. Chapter 16 covers heuristics in full, and Chapter 10 reuses the ratio ordering for a different purpose.
+**How the MAP asks this:** not in MAP 1. MAP 2's heuristics group asks about constructive heuristics and knapsack neighbourhoods, for example the November 2025 re-do's question 8 [EXAMS p299]. Chapter 16 covers heuristics in full, and [[l10-branch-and-bound|Chapter 10]] reuses the ratio ordering for a different purpose.
 
 *Sources: [LS p4–5, p7–8], [EXR p2]*
 
@@ -346,7 +346,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 ## Practice
 
 - **Warm-up:** the check questions in sections 1–5.
-- **Exercise sheet, exercise 1.** Part (a) is solved in [[#Putting it together]]; parts (b) and (c) are below. Exercise 2 solves the same three instances by branch-and-bound, in Chapter 10.
+- **Exercise sheet, exercise 1.** Part (a) is solved in [[#Putting it together]]; parts (b) and (c) are below. Exercise 2 solves the same three instances by branch-and-bound, in [[l10-branch-and-bound|Chapter 10]].
 
 > [!question] Exercise 1(b) and 1(c)
 > (b) Maximise $17x_1 + 10x_2 + 25x_3 + 17x_4$ subject to $5x_1 + 3x_2 + 8x_3 + 7x_4 \le 12$, $x_j \in \{0, 1\}$.

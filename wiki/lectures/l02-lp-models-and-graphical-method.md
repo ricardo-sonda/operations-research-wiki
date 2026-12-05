@@ -422,7 +422,7 @@ So every feasible point on that edge is optimal. The edge runs from $(\tfrac73, 
 >
 > *Why (Claude):* (b) isn't feasible: $2 \times 0 + 3 \times 1 = 3 < 6$. (c) is a corner but not optimal: the naive-method trap. (a) answered section 7's version, before the signs were reversed. The re-do also added "unbounded" as an option and changed part (b) from cutting off the relaxation's optimum to giving any valid inequality, and the official key confirms (d). See [[gaps]].
 
-**How the MAP asks this:** question 6a above. Older papers ask whether a branch-and-bound problem has alternative optima (Chapter 10).
+**How the MAP asks this:** question 6a above. Older papers ask whether a branch-and-bound problem has alternative optima ([[l10-branch-and-bound|Chapter 10]]).
 
 *Sources: [LPR p33, p46, p70–71, p92], [EXAMS p292–293]*
 
@@ -471,7 +471,7 @@ For Wyndor, CPLEX reports an objective of 36 with $x_1 = 2$ and $x_2 = 6$, the c
 
 ## Putting it together
 
-The 2013 1st partial's question 2.1 runs a graphical branch-and-bound (Chapter 10) that starts from this LP relaxation. Try it on paper first.
+The 2013 1st partial's question 2.1 runs a graphical branch-and-bound ([[l10-branch-and-bound|Chapter 10]]) that starts from this LP relaxation. Try it on paper first.
 
 $$
 \begin{aligned}
@@ -585,7 +585,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 
 *Sources: [EXAMS p216, p219, p231, p267, p273, p277, p280, p292]*
 
-**Older papers: the LP relaxation at the root of a graphical branch-and-bound tree.** Solve just the relaxation; the branching comes in Chapter 10.
+**Older papers: the LP relaxation at the root of a graphical branch-and-bound tree.** Solve just the relaxation; the branching comes in [[l10-branch-and-bound|Chapter 10]].
 
 | Paper, question, pages | Objective; constraints | Relaxation optimum |
 |---|---|---|
@@ -597,7 +597,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 
 *Sources: [EXAMS p3–4, p19–20, p34–35, p75, p293]*
 
-The scanned papers of 2014–2020 hold ten more graphical branch-and-bound questions, most with handwritten answers. They belong to Chapter 10.
+The scanned papers of 2014–2020 hold ten more graphical branch-and-bound questions, most with handwritten answers. They belong to [[l10-branch-and-bound|Chapter 10]].
 
 ## Slide map
 
