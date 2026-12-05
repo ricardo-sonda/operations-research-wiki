@@ -2,7 +2,7 @@
 title: "Gaps and errors in the course material"
 type: hub
 tags: [meta]
-updated: 2026-11-29
+updated: 2026-12-05
 ---
 
 Things missing from `raw/`, contradictions between sources, and slips in the official material. Each item says what the wiki does about it.
@@ -26,5 +26,9 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 - **The dual simplex ratio formula** in the pseudocode works as written for a minimisation; for a maximisation the official answers effectively use absolute values [LPR p114]. Chapter 6 teaches the absolute-value version.
 
 - **A slip in the handwritten R1(c) solution.** The complementary-slackness step appears to read "since $x_2^* = 0$", but the argument needs $x_2^* \ne 0$ (the solution has $x_2^* = 3/2$) [LPSOL p7–8]. Handled in [[l05-duality]].
+
+- **Minimum k-cluster sum written as a maximisation.** The problem asks for the *minimum* sum of within-cluster distances, but the model slide and the official answer to the 2012 first partial both say "maximize" [W56 p11], [EXAMS p10]. The handwritten model minimises [MILPN p4]. Handled in [[l07-building-milp-models]].
+- **A typo in an official spanning-tree model.** One subtour constraint reads $x_{35} + x_{35} + x_{45} \le 2$; it should be $x_{34} + x_{35} + x_{45} \le 2$ [EXAMS p23]. Handled in [[l07-building-milp-models]].
+- **A sign slip in the official minimum unsatisfied subsystem model.** The linking constraint is written $M y_i \ge e'_i - e''_i$, which lets a constraint violated in the other direction (a negative difference) count as satisfied. It should be $M y_i \ge e'_i + e''_i$ [EXAMS p24]. Handled in [[l07-building-milp-models]].
 
 - **"37 Euros" should be 370 €.** In the EERT-GIF example the profit coefficients (30 € and 40 €) are divided by 10 before solving [LPR p31], so the optimal value 37 means 370 € per day. The interpretation slide calls it "37 Euros" [LPR p61]. Handled in [[l04-simplex-tableau]].

@@ -2,13 +2,13 @@
 title: "Intermediate Operations Research"
 type: hub
 tags: [home]
-updated: 2026-11-29
+updated: 2026-12-05
 ---
 
 A self-study wiki that replaces the IST course *Intermediate Operations Research* (CIO, *Complementos de Investigação Operacional*), 1st semester 2026/27. It's written to get you through the **MAP re-dos on 27 January 2027** and to support the group project. Everything is sourced from the course slides, exercise sheets and past papers, with citations like `[LPR p59]` (LP review deck, PDF page 59). See [[sources]].
 
 > [!warning] Under construction
-> Only the two simplex chapters are written so far: [[l03-simplex-method|Chapter 3, why the simplex method works]] and [[l04-simplex-tableau|Chapter 4, the simplex tableau]]. They're the sample for the new writing style; the other chapters follow once it's approved.
+> Chapters 1–7 are written: the linear-programming foundation and [[l07-building-milp-models|Chapter 7, building a MILP model]]. Chapters 8–16, the past-paper pages and the revision cards follow. See [[lectures/index|the chapter list]] for what's ready.
 
 > [!abstract] Course card
 > | | |

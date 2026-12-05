@@ -262,7 +262,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
-| 1.1 | 3.5 | 7 | model | Capacitated facility location MILP (question in Portuguese) | hw model |
+| 1.1 | 3.5 | 7 | model | Uncapacitated facility location MILP (question in Portuguese; big-M linking with M = Σ d_j) | hw model |
 | 1.2 | 2.5 | 8 | logic | Linearise the implication f1(x) > b1 ⇒ f2(x) ≤ b2 | hw either-or with big-M |
 | 2.1 | 7 | 10,2 | bb | CPLEX use + graphical B&B: max 12x1+16x2, 2x1+3x2≤18, 10x1+7x2≤70, branch x2 | hw tree; optimum z=100 at (3,4) |
 | 3.1 | 7 | 11,6 | gomory | Gomory cut from x2 row, x-space cut, dual simplex (max 7x1+10x2) | hw: −7/22 s1 −1/22 s2 + s3 = −½ (x2 ≤ 3) |

@@ -178,14 +178,14 @@ Most real problems are variations on a dozen well-studied ones. Recognise the ty
 
 | Problem type | Typical question | Standard models | Taught in |
 |---|---|---|---|
-| Location | Where should the antennas go? | Set cover, facility location | Chapter 7 |
-| Covering and partitioning | How do we split a set into groups? | Set cover, cluster sum, job assignment | Chapter 7 |
-| Network design | Which network connects everything at least cost? | Spanning tree | Chapters 7, 14 |
-| Routing | What's the best round trip? | Travelling salesperson | Chapters 7, 16 |
-| Assignment | Which worker goes to which machine? | Job assignment | Chapters 7, 14 |
-| Allocation | How do we share resources among projects? | Knapsack, job assignment | Chapters 7, 9 |
-| Sequencing | In what order should tasks run? | Travelling salesperson, job sequencing | Chapter 7 |
-| Scheduling | How should tasks be arranged over time? | Job sequencing | Chapter 7 |
+| Location | Where should the antennas go? | Set cover, facility location | [[l07-building-milp-models\|Chapter 7]] |
+| Covering and partitioning | How do we split a set into groups? | Set cover, cluster sum, job assignment | [[l07-building-milp-models\|Chapter 7]] |
+| Network design | Which network connects everything at least cost? | Spanning tree | [[l07-building-milp-models\|Chapters 7]], 14 |
+| Routing | What's the best round trip? | Travelling salesperson | [[l07-building-milp-models\|Chapters 7]], 16 |
+| Assignment | Which worker goes to which machine? | Job assignment | [[l07-building-milp-models\|Chapters 7]], 14 |
+| Allocation | How do we share resources among projects? | Knapsack, job assignment | [[l07-building-milp-models\|Chapters 7]], 9 |
+| Sequencing | In what order should tasks run? | Travelling salesperson, job sequencing | [[l07-building-milp-models\|Chapter 7]] |
+| Scheduling | How should tasks be arranged over time? | Job sequencing | [[l07-building-milp-models\|Chapter 7]] |
 
 The Wi-Fi problem of section 3 is a location problem, modelled as a set cover: the cheapest collection of sites that covers every block.
 
