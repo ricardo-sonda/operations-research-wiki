@@ -180,7 +180,7 @@ So one extra unit of silicone is worth $\tfrac23$ in scaled units, which is $\tf
 The same reading gives $\tfrac53$ (about 16.67 €) for one extra machine hour. The robots' slack columns show 0: more idle robot time is worth nothing, because some is already left over. Chapter 5 (duality) builds the theory behind these numbers.
 
 > [!question]- Check yourself: what's the most EERT-GIF should pay to rent one extra machine hour per day?
-> The machine's shadow price is $\tfrac53$ in scaled units, so about $\tfrac53 \times 10$ € ≈ 16.67 € per hour. Paying less than that raises profit. *Claude's check that the same corner stays optimal:* set $x_4 = -1$ in the final dictionary. Every basic variable stays positive ($x_6 = \tfrac43$, $x_1 = \tfrac{20}{3}$, $x_5 = \tfrac43$, $x_2 = \tfrac{14}{3}$), and $z$ rises to $37 + \tfrac53$. Chapter 5 explains how far such changes can go before the corner changes.
+> The machine's shadow price is $\tfrac53$ in scaled units, so about $\tfrac53 \times 10$ € ≈ 16.67 € per hour. Paying less than that raises profit. *Claude's check that the same corner stays optimal:* set $x_4 = -1$ in the final dictionary. Every basic variable stays positive ($x_6 = \tfrac43$, $x_1 = \tfrac{20}{3}$, $x_5 = \tfrac43$, $x_2 = \tfrac{14}{3}$), and $z$ rises to $37 + \tfrac53$. How far such changes can go before the corner changes is a sensitivity question; [[l05-duality|Chapter 5]] gives the range for silicone.
 
 **How the MAP asks this:** questions on binding constraints and shadow prices belong to duality (Chapter 5). The multiple-choice practice in section 6 asks you to read them off a tableau.
 

@@ -18,6 +18,8 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 - **Project page limit.** The upload rules say the report has "at most 20" pages [PROJ p1], but the contents section says "at most 15" [PROJ p2]. Plan for 15 to be safe.
 
-## Slips in the slides
+## Slips in the slides and solutions
+
+- **A slip in the handwritten R1(c) solution.** The complementary-slackness step appears to read "since $x_2^* = 0$", but the argument needs $x_2^* \ne 0$ (the solution has $x_2^* = 3/2$) [LPSOL p7–8]. Handled in [[l05-duality]].
 
 - **"37 Euros" should be 370 €.** In the EERT-GIF example the profit coefficients (30 € and 40 €) are divided by 10 before solving [LPR p31], so the optimal value 37 means 370 € per day. The interpretation slide calls it "37 Euros" [LPR p61]. Handled in [[l04-simplex-tableau]].
