@@ -181,7 +181,7 @@ $$
 \max \sum_{i \in I} v_i x_i \quad \text{subject to} \quad \sum_{i \in I} w_i x_i \le C, \qquad x_i \in \{0, 1\},\ i \in I.
 $$
 
-Here that's: maximise $10x_1 + 6x_2 + 13x_3 + 4x_4 + x_5$ subject to $300x_1 + 200x_2 + 700x_3 + 100x_4 + 150x_5 \le 1100$. The best choice is the watch, the shoes and the tie: exactly 1,100 g, value 27 (Claude, checking all 32 subsets). Chapter 9 solves knapsacks by dynamic programming.
+Here that's: maximise $10x_1 + 6x_2 + 13x_3 + 4x_4 + x_5$ subject to $300x_1 + 200x_2 + 700x_3 + 100x_4 + 150x_5 \le 1100$. The best choice is the watch, the shoes and the tie: exactly 1,100 g, value 27 (Claude, checking all 32 subsets). [[l09-knapsack-and-dynamic-programming|Chapter 9]] solves knapsacks by dynamic programming.
 
 ### The relatives
 

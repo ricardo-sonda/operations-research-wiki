@@ -183,7 +183,7 @@ Most real problems are variations on a dozen well-studied ones. Recognise the ty
 | Network design | Which network connects everything at least cost? | Spanning tree | [[l07-building-milp-models\|Chapters 7]], 14 |
 | Routing | What's the best round trip? | Travelling salesperson | [[l07-building-milp-models\|Chapters 7]], 16 |
 | Assignment | Which worker goes to which machine? | Job assignment | [[l07-building-milp-models\|Chapters 7]], 14 |
-| Allocation | How do we share resources among projects? | Knapsack, job assignment | [[l07-building-milp-models\|Chapters 7]], 9 |
+| Allocation | How do we share resources among projects? | Knapsack, job assignment | [[l07-building-milp-models\|Chapters 7]], [[l09-knapsack-and-dynamic-programming\|9]] |
 | Sequencing | In what order should tasks run? | Travelling salesperson, job sequencing | [[l07-building-milp-models\|Chapter 7]] |
 | Scheduling | How should tasks be arranged over time? | Job sequencing | [[l07-building-milp-models\|Chapter 7]] |
 

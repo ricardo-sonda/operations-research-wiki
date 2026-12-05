@@ -49,3 +49,11 @@
     padding: 0.2rem 0.45rem;
   }
 }
+
+// Folded callouts: hide the whole body, not just its first block.
+// v4.5.2 collapses only `.callout-content > :first-child`; the other blocks
+// become implicit grid rows and stay visible, so a folded answer whose body
+// starts with a *Source:* line showed the answer anyway.
+.callout.is-collapsed > .callout-content > * {
+  display: none;
+}

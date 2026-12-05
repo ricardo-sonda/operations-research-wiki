@@ -17,7 +17,7 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 | 6 | [[l06-dual-simplex-and-reoptimisation\|Re-optimising: new constraints and the dual simplex]] | 1 | written |
 | 7 | [[l07-building-milp-models\|Building a MILP model]] | 1 | written |
 | 8 | [[l08-modelling-tricks\|Modelling tricks: logic, big-M and linearisation]] | 1 | written |
-| 9 | Combinatorial problems and the knapsack by dynamic programming | 1 | planned |
+| 9 | [[l09-knapsack-and-dynamic-programming\|The knapsack problem by enumeration and dynamic programming]] | 1 | written |
 | 10 | Branch-and-bound | 1 | planned |
 | 11 | Cutting planes, branch-and-cut and preprocessing | 1 | planned |
 | 12 | Network flows and the network simplex | 2 | planned |

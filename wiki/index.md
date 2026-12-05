@@ -8,7 +8,7 @@ updated: 2026-12-05
 A self-study wiki that replaces the IST course *Intermediate Operations Research* (CIO, *Complementos de Investigação Operacional*), 1st semester 2026/27. It's written to get you through the **MAP re-dos on 27 January 2027** and to support the group project. Everything is sourced from the course slides, exercise sheets and past papers, with citations like `[LPR p59]` (LP review deck, PDF page 59). See [[sources]].
 
 > [!warning] Under construction
-> Chapters 1–8 are written: the linear-programming foundation (Chapters 2–6), then [[l07-building-milp-models|Chapter 7, building a MILP model]] and [[l08-modelling-tricks|Chapter 8, modelling tricks]]. Chapters 9–16, the past-paper pages and the revision cards follow. See [[lectures/index|the chapter list]] for what's ready.
+> Chapters 1–9 are written: the linear-programming foundation (Chapters 2–6), then [[l07-building-milp-models|Chapter 7, building a MILP model]], [[l08-modelling-tricks|Chapter 8, modelling tricks]] and [[l09-knapsack-and-dynamic-programming|Chapter 9, the knapsack by dynamic programming]]. Chapters 10–16, the past-paper pages and the revision cards follow. See [[lectures/index|the chapter list]] for what's ready.
 
 > [!abstract] Course card
 > | | |
