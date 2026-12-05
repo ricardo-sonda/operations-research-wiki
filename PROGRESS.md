@@ -10,11 +10,11 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## In progress
 - Writing chapters one at a time (Ricardo, 2026-12-05: one lecture at a time; stop before the 5-hour usage limit and resume after the reset). Each chapter: one writer agent following `notes/chapter-plan.md` (§A rules + §B spec), self-checked, no separate verifiers; then link it in `wiki/lectures/index.md`, add its gaps to `wiki/meta/gaps.md`, commit.
-- **Written:** chapters 1–8. **Next:** chapter 9 (`l09-knapsack-and-dynamic-programming`), then 10, 11, … 16.
+- **Written:** chapters 1–10. **Next:** chapter 11 (`l11-cutting-planes-and-preprocessing`), then 12, … 16. Ricardo stopped this session after chapter 10 (2026-12-05).
 - Writer briefs: give the writer the current session's scratchpad path (the one in `notes/chapter-plan.md` §A2 is stale) and tell it which earlier chapters it builds on.
 
 ## Next
-1. Chapters 9–16, one at a time (spec in `notes/chapter-plan.md` §B). After each: link it, apply its cross-page notes, commit, check usage.
+1. Chapters 11–16, one at a time (spec in `notes/chapter-plan.md` §B). After each: link it, apply its cross-page notes, commit, check usage.
 2. Past-paper pages (`wiki/practice/exams/`), `exam-patterns.md`, `study-plan.md`: build from `notes/exam-map.md` (45 papers mapped).
 3. Topic cards (revision layer) once the chapters exist.
 4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide.
@@ -27,8 +27,10 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## Findings to remember
 - **The 2025 papers have answer keys** (found 2026-12-05): the official letters are handwritten in the answer table on each cover (EXAMS p283, p289, p295), and the MAP 1 re-do has short written answers on p290–291. The handwriting is vector drawing, so text extraction misses it: always look at the page image. Filled into `notes/exam-map.md` §2 (papers 43–45).
+- **Folded callouts were leaking answers** (fixed 2026-12-05): Quartz 4.5.2 collapses only the first block of a folded callout, so answers after the *Source:* line showed while folded. `site/custom.scss` now hides the whole body. The published game-theory site uses the same Quartz version and has no such fix: it probably leaks too (not fixed there yet).
+- **Mermaid in headless Chrome:** on long pages (Chapters 1, 7, 10) only the first diagrams render in headless screenshots; each renders alone. Probably a headless artefact; not yet checked in a real browser.
 
 ## Session log
 - 2026-11-29 (session 1): scaffolded the repo, extracted all sources, read all lecture decks, mapped part of the exam compilation, wrote the readability diagnosis and writing brief (approved), rewrote CLAUDE.md with the new rules, wrote the sample simplex chapters (split into l03 + l04) with figures and hub pages, added the readability lint and compact table CSS, ran two rounds of reader and fact verifiers and applied every finding.
 - 2026-12-05 (session 2): after the usage limit cut the parallel batch, switched to one chapter at a time. Finished and committed chapters 1, 2, 5 (drafts from the cut batch, finished by agents) and wrote chapter 6. Exam map of all 45 papers in `notes/exam-map.md`. Stopped at 75% of the 5-hour window; timer set to resume with chapter 7 after the reset.
-- 2026-12-05 (session 3): wrote chapters 7 (MILP models, 4,999 words) and 8 (modelling tricks, 5,141 words) with one writer agent each; linked them, logged seven new source slips in `gaps.md`. Found the handwritten 2025 answer keys; relabelled the Chapter 2 and 4 answers as official (they agreed) and fixed the exam map, `sources.md` and `gaps.md`.
+- 2026-12-05 (session 3): wrote chapters 7 (MILP models, 4,999 words) and 8 (modelling tricks, 5,141 words) with one writer agent each; linked them, logged seven new source slips in `gaps.md`. Found the handwritten 2025 answer keys; relabelled the Chapter 2 and 4 answers as official (they agreed) and fixed the exam map, `sources.md` and `gaps.md`. Then chapters 9 (knapsack and DP, 4,120 words) and 10 (branch-and-bound, 5,086 words), with their links and slips; fixed the folded-callout leak site-wide. Stopped after chapter 10 at Ricardo's request, at about 25% of the 5-hour window.
