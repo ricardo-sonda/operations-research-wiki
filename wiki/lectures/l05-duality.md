@@ -393,7 +393,7 @@ Find the optimal dual solution of Exercise 6 (Chapter 4's "Putting it together")
 > **Notice constraint 4.** It's binding, yet its dual value is 0. That's Chapter 4's degenerate corner ($x_7 = 0$ in the basis): "binding" doesn't force a positive price.
 
 > [!warning] Signs in other tableaus
-> This reading is for a maximisation whose $\le$ rows got slacks. In a minimisation, or after a row was multiplied by $-1$ (as in Chapter 6), a sign can flip. The slides' dual simplex example (section 5's first check question) ends with $-3, -3$ under the slacks, but the dual values are $+3, +3$. Safe habit (Claude): size from the tableau, sign from section 2's table, then check $w = z$.
+> This reading is for a maximisation whose $\le$ rows got slacks. In a minimisation, or after a row was multiplied by $-1$ (as in [[l06-dual-simplex-and-reoptimisation|Chapter 6]]), a sign can flip. The slides' dual simplex example (section 5's first check question) ends with $-3, -3$ under the slacks, but the dual values are $+3, +3$. Safe habit (Claude): size from the tableau, sign from section 2's table, then check $w = z$.
 
 **What just happened.** The final tableau holds both solutions: the primal one in the $\hat b_i$ column, the dual one in the bottom row under the slacks. Don't look for dual values in the $\hat b_i$ column.
 

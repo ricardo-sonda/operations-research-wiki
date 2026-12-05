@@ -20,6 +20,11 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **"Dual infeasible" should be "dual feasible".** After a constraint is added to an optimal tableau, the slide calls the tableau "primal optimal (i.e., dual infeasible)" [W78 p24]. Primal optimal means dual *feasible*. Handled in [[l06-dual-simplex-and-reoptimisation]].
+- **7/3 should be 7/5.** In the dual-simplex step for subproblem P2, the bottom-row entry under $x_5$ is printed 7/3; the slide's own $z_j$ row gives 7/5 [W78 p27].
+- **Arithmetic slips in official Gomory answers.** 2013 first partial: the new value of $x_3$ is printed 1357/276 but is 111/23 = 1332/276 [EXAMS p36]. January 2014 re-do: the cut's $x_1$ coefficient is written −12/5 instead of −2/5, and $x_3$ appears where $x_4$ is meant [EXAMS p51]. 2014 first partial: the $x_1$-row entry under $x_5$ reads 1/2 instead of −1/2 [EXAMS p63]. 2012 first partial: the answer stops at (2/3, 1), but a zero reduced cost means other optima exist, including the integer point (1, 1) [EXAMS p5]. All handled in [[l06-dual-simplex-and-reoptimisation]].
+- **The dual simplex ratio formula** in the pseudocode works as written for a minimisation; for a maximisation the official answers effectively use absolute values [LPR p114]. Chapter 6 teaches the absolute-value version.
+
 - **A slip in the handwritten R1(c) solution.** The complementary-slackness step appears to read "since $x_2^* = 0$", but the argument needs $x_2^* \ne 0$ (the solution has $x_2^* = 3/2$) [LPSOL p7–8]. Handled in [[l05-duality]].
 
 - **"37 Euros" should be 370 €.** In the EERT-GIF example the profit coefficients (30 € and 40 €) are divided by 10 before solving [LPR p31], so the optimal value 37 means 370 € per day. The interpretation slide calls it "37 Euros" [LPR p61]. Handled in [[l04-simplex-tableau]].

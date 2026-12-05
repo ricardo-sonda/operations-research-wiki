@@ -14,7 +14,7 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 | 3 | [[l03-simplex-method\|The simplex method: why it works]] | 1 | written |
 | 4 | [[l04-simplex-tableau\|The simplex tableau]] | 1 | written |
 | 5 | [[l05-duality\|Duality and shadow prices]] | 1 | written |
-| 6 | Re-optimising: new constraints and the dual simplex | 1 | planned |
+| 6 | [[l06-dual-simplex-and-reoptimisation\|Re-optimising: new constraints and the dual simplex]] | 1 | written |
 | 7 | Building a MILP model | 1 | planned |
 | 8 | Modelling tricks: logic, big-M and linearisation | 1 | planned |
 | 9 | Combinatorial problems and the knapsack by dynamic programming | 1 | planned |

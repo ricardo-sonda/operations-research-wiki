@@ -146,7 +146,7 @@ Compare it with the final dictionary in Chapter 3. Each row carries the same num
 >
 > *Answer:* The starting reduced costs are $(-1, -2, 0, 0)$, so $x_2$ enters. The ratios are 6 and 3, so $x_4$ leaves. After the pivot, the reduced costs are $(-1, 0, 0, 2)$ with $z = 6$. Then $x_1$ enters, the only ratio is $3/1$, and $x_3$ leaves. The final tableau has $x_1 = 3$, $x_2 = 3$, reduced costs $(0, 0, 1, 1)$ and $z = 9$.
 
-**How the MAP asks this:** sometimes as part of a bigger question. For example, the 2013 final's bi-objective simplex question starts by running a full simplex for the first objective [EXAMS p27] (Chapter 15). More often, a question hands you an optimal tableau to build on: a Gomory cut from one of its rows (Chapter 11), or a new constraint added and re-optimised (Chapter 6).
+**How the MAP asks this:** sometimes as part of a bigger question. For example, the 2013 final's bi-objective simplex question starts by running a full simplex for the first objective [EXAMS p27] (Chapter 15). More often, a question hands you an optimal tableau to build on: a Gomory cut from one of its rows (Chapter 11), or a new constraint added and re-optimised ([[l06-dual-simplex-and-reoptimisation|Chapter 6]]).
 
 *Sources: [LPR p59–61, p63–68, p71], [W12 p65–68]*
 
