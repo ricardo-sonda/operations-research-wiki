@@ -9,12 +9,12 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 - Sample in the new style: Chapter 3 `l03-simplex-method.md` (why the simplex method works, in dictionary form) and Chapter 4 `l04-simplex-tableau.md` (the tableau, reading it, special cases, minimisation, multiple-choice practice, Exercise 6). The original single l03 was split per WRITING-BRIEF §C4 after the verifier fixes pushed it past 400 lines; later chapter numbers shift by one (16 chapters). Two redrawn figures (`lp-corners.svg`, `simplex-path.svg`). Two rounds of reader and fact verifiers; all findings applied; every number re-checked with exact fractions. Hub pages: `index.md`, `lectures/index.md`, `meta/sources.md`, `meta/gaps.md`.
 
 ## In progress
-- Ricardo reviews the sample chapters 3–4 (tone, depth, length).
-- Open question for Ricardo: Chapter 4 is 447 lines (prose 3,670 words, inside the 2,500–4,500 target) because tableaus take many lines. Proposal: cap length by prose words (`tools/readability.py` reports them), not lines.
+- Writing chapters one at a time (Ricardo, 2026-12-05: one lecture at a time; stop before the 5-hour usage limit and resume after the reset). Each chapter: one writer agent following `notes/chapter-plan.md` (§A rules + §B spec), self-checked, no separate verifiers; then link it in `wiki/lectures/index.md`, add its gaps to `wiki/meta/gaps.md`, commit.
+- **Written:** chapters 1–6. **Next:** chapter 7 (`l07-building-milp-models`), then 8, 9, … 16.
 
 ## Next
-1. Apply Ricardo's feedback on chapters 3–4, then write the other 14 chapters in order (plan in `WRITING-BRIEF.md` §B2 and `wiki/lectures/index.md`), each followed by a reader verifier and a fact verifier.
-2. Map the scanned exam pages (EXAMS p59–72, p89–282): find each paper's date and kind, and read the ticked MCQ answers. Then write the past-paper pages, `exam-patterns.md` and `study-plan.md`.
+1. Chapters 7–16, one at a time (spec in `notes/chapter-plan.md` §B). After each: link it, apply its cross-page notes, commit, check usage.
+2. Past-paper pages (`wiki/practice/exams/`), `exam-patterns.md`, `study-plan.md`: build from `notes/exam-map.md` (45 papers mapped).
 3. Topic cards (revision layer) once the chapters exist.
 4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide.
 5. Ask Ricardo before creating the GitHub repo `operations-research-wiki` and pushing (outward-facing).
@@ -26,3 +26,4 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## Session log
 - 2026-11-29 (session 1): scaffolded the repo, extracted all sources, read all lecture decks, mapped part of the exam compilation, wrote the readability diagnosis and writing brief (approved), rewrote CLAUDE.md with the new rules, wrote the sample simplex chapters (split into l03 + l04) with figures and hub pages, added the readability lint and compact table CSS, ran two rounds of reader and fact verifiers and applied every finding.
+- 2026-12-05 (session 2): after the usage limit cut the parallel batch, switched to one chapter at a time. Finished and committed chapters 1, 2, 5 (drafts from the cut batch, finished by agents) and wrote chapter 6. Exam map of all 45 papers in `notes/exam-map.md`. Stopped at 75% of the 5-hour window; timer set to resume with chapter 7 after the reset.
