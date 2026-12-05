@@ -606,7 +606,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1 | 2.5 | 13 | sp | Shortest path 1→6: label of node 6 | D |
 | 2 | 2 | 13 | maxflow | Max flow 1→5: arcs and value of the minimum cut | — (open) |
-| 3 | 2 | 12 | bounds | Given a flow with bounds, choose supplies b that make it feasible | — (open) |
+| 3 | 2 | 12 | bounds | Given a flow with bounds, choose supplies b that make it feasible | handwritten answer on p285 |
 | 4 | 2 | 14 | mst | MST optimal cost | B |
 | 5 | 2 | 15 | dom | Which outcome vectors are dominated (max)? | A |
 | 6a | 2 | 15 | supp | Which vectors can weighted sums find? | C |
@@ -637,7 +637,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 |---|---|---|---|---|---|
 | 1 | 2 | 13 | maxflow | Max flow 1→5: value | D |
 | 2 | 2 | 13 | sp | Shortest path: for which c does removing arc (3,4) change nothing? | — (open) |
-| 3 | 2 | 12 | bounds | Feasible flow with bounds and given supplies | — (open) |
+| 3 | 2 | 12 | bounds | Feasible flow with bounds and given supplies | handwritten answer on p297 |
 | 4 | 2.5 | 14 | assign | Assignment: optimal value | B |
 | 5 | 2 | 15 | dom | Which outcome vectors are dominated (min)? | A, C |
 | 6a | 2 | 15 | supp | Which vectors can the ε-constraint method find? | D |

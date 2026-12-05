@@ -20,6 +20,13 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **Slips in the network-flow slides and answers** (all handled in [[l12-network-flows]]):
+  - The max-flow model gives the return arc $(t, s)$ cost +1, but the objective "minimise $-x_{ts}$" means cost −1 [W910 p25].
+  - The all-destinations shortest-path model writes the source's supply as $n - 1$, where $n$ is the number of arcs in the course's notation; it should be the number of nodes minus 1 [W910 p27].
+  - Assumption 2 swaps the dimensions $m$ and $n$, and Assumption 3 is missing a minus sign [W910 p8]. The network simplex pseudocode's while-condition is blank [W910 p18].
+  - 2013 network-simplex answer: it uses cost 7 for arc (2, 3), but the figure shows 9; the conclusion is unchanged [EXAMS p39].
+  - January 2014 re-do: the handwritten answer gives arc (3, 5) reduced cost 7; it should be 5; the conclusion is unchanged [EXAMS p52].
+
 - **Slips in official cut and preprocessing answers** (all handled in [[l11-cutting-planes-and-preprocessing]]):
   - 2012 and 2013 first partials: the answer gives $x_4 + x_2 \le 1$, which isn't valid because (0, 1, 0, 1) is feasible; it should be $x_1 + x_2 \le 1$ [EXAMS p7], [EXAMS p38].
   - 2017 Gomory question: in the final tableau, the $x_1$-row entry under $s_4$ should be +1, not −1, and the $s_1$-row entry under $s_2$ should be 0, not 1 [EXAMS p141].
