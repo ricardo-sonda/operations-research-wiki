@@ -426,7 +426,7 @@ The MCNF model is general enough to contain most of the network problems in the 
 | Problem | Supplies $b_i$ | Bounds | Costs | Taught in |
 |---|---|---|---|---|
 | **Circulation problem**: all nodes are transhipment nodes | all 0 | $[l_{ij}, u_{ij}]$ | $c_{ij}$ | here |
-| Maximum flow from $s$ to $t$ | all 0, after adding a return arc $(t, s)$ | $[l_{ij}, u_{ij}]$, return arc $[0, \infty)$ | 0, except the return arc: $-1$ | Chapter 13 |
+| Maximum flow from $s$ to $t$ | all 0, after adding a return arc $(t, s)$ | $[l_{ij}, u_{ij}]$, return arc $[0, \infty)$ | 0, except the return arc: $-1$ | [[l13-shortest-paths-and-max-flow|Chapter 13]] |
 | Shortest path from $s$ to $t$ | $b_s = 1$, $b_t = -1$, others 0 | $[0, 1]$ (the upper bound can be dropped) | $c_{ij}$ | Chapter 13 |
 | Shortest paths from $s$ to every node | $b_s = m - 1$, others $-1$ | $[0, m - 1]$ | $c_{ij}$ | Chapter 13 |
 | Transportation | supply nodes $b_i > 0$, demand nodes $b_j < 0$; arcs only from supply to demand | $x_{ij} \ge 0$ | $c_{ij}$ | Chapter 14 |

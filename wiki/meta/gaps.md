@@ -20,6 +20,13 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **Gaps in the shortest-path and max-flow material** (all handled in [[l13-shortest-paths-and-max-flow]]):
+  - Ford–Fulkerson's step size Δ is written without a "min" and uses $u - x$ even for backward arcs [W910 p43].
+  - The Dijkstra and Bellman–Ford pseudocode has blanks, and negative-cycle detection is left out [W910 p40–41]; the chapter fills them in, labelled as Claude's.
+  - The shortest-path LP leaves $x_{12}$ out of its non-negativity line [W910 p38].
+  - Minimum cuts and max-flow = min-cut aren't in the slides at all, although the MAPs ask for them; the chapter teaches them from the exercises and past papers.
+  - 2025 MAP 2, question 2: the official minimum-cut answer also lists arc (3, 2), which crosses the cut backwards; the cut value 20 is correct [EXAMS p284].
+
 - **Slips in the network-flow slides and answers** (all handled in [[l12-network-flows]]):
   - The max-flow model gives the return arc $(t, s)$ cost +1, but the objective "minimise $-x_{ts}$" means cost −1 [W910 p25].
   - The all-destinations shortest-path model writes the source's supply as $n - 1$, where $n$ is the number of arcs in the course's notation; it should be the number of nodes minus 1 [W910 p27].

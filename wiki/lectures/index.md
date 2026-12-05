@@ -21,7 +21,7 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 | 10 | [[l10-branch-and-bound\|Branch-and-bound]] | 1 | written |
 | 11 | [[l11-cutting-planes-and-preprocessing\|Cutting planes, branch-and-cut and preprocessing]] | 1 | written |
 | 12 | [[l12-network-flows\|Network flows and the network simplex]] | 2 | written |
-| 13 | Shortest paths and maximum flow | 2 | planned |
+| 13 | [[l13-shortest-paths-and-max-flow\|Shortest paths and maximum flow]] | 2 | written |
 | 14 | Transportation, assignment and spanning trees | 2 | planned |
 | 15 | Multi-objective optimisation | 2 | planned |
 | 16 | Heuristics and metaheuristics | 2 | planned |
