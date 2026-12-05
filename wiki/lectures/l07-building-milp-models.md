@@ -162,7 +162,7 @@ A reading habit that catches most MAP traps: the "for every" indices plus the in
 >
 > *Answer (the official handwritten model):* $x_{ij}$ = barrels of type $j$ (full, half, empty) for son $i$, integer, $x_{ij} \le 4$. Then $\sum_j x_{ij} = 7$ (barrels per son), $\sum_i x_{ij} = 7$ (barrels per type) and $x_{i1} + 0.5\,x_{i2} = 3.5$ (honey per son). Yes: any objective works. *Claude's check:* one son gets 3 full, 1 half and 3 empty barrels; the others get 2, 3 and 2.
 
-**How the MAP asks this:** "Any objective function can be considered: true or false?" appears in three MAP 1s. It was true for Sudoku and for a contiguous-sequence problem in the 2022 re-do (Chapter 8), and false for cutting stock in 2023 (section 8) [EXAMS p213, p225, p237].
+**How the MAP asks this:** "Any objective function can be considered: true or false?" appears in three MAP 1s. It was true for Sudoku and for a contiguous-sequence problem in the 2022 re-do ([[l08-modelling-tricks|Chapter 8]]), and false for cutting stock in 2023 (section 8) [EXAMS p213, p225, p237].
 
 *Sources: [W12 p94, p98], [W34 p14–15], [RES p2, p5]*
 
@@ -243,7 +243,7 @@ $$
 \end{aligned}
 $$
 
-Read the capacity row with each value of $y_i$. If centre $i$ is closed ($y_i = 0$), the right side is 0 and it ships nothing. If it's open, it ships at most $u_i$. A constraint that lets a quantity be positive only when a binary says "yes" is a **linking constraint**. Chapter 8 makes it a general trick.
+Read the capacity row with each value of $y_i$. If centre $i$ is closed ($y_i = 0$), the right side is 0 and it ships nothing. If it's open, it ships at most $u_i$. A constraint that lets a quantity be positive only when a binary says "yes" is a **linking constraint**. [[l08-modelling-tricks|Chapter 8]] makes it a general trick.
 
 ### Worked example: two centres, three stores (Claude's example)
 
@@ -464,7 +464,7 @@ The time job $j$ finishes is its **completion time** $C_j$. The completion time 
 | $C_j \ge C_i + s_{ij} + p_j - M(1 - x_{ij})$ for every $i \ne j$ | if $j$ follows $i$, it finishes at least a setup and its own processing after $i$ |
 | $Z \ge C_j$ for every $j$ | the makespan is at least every completion time |
 
-The objective is $\min Z$. The fifth row is a linking constraint: if $x_{ij} = 0$, the $-M$ makes it harmless. The last row turns "minimise the largest $C_j$" into linear constraints; Chapter 8 explains both tricks. Like MTZ positions, the completion times must grow along the chain, so they also prevent subtours.
+The objective is $\min Z$. The fifth row is a linking constraint: if $x_{ij} = 0$, the $-M$ makes it harmless. The last row turns "minimise the largest $C_j$" into linear constraints; [[l08-modelling-tricks|Chapter 8]] explains both tricks. Like MTZ positions, the completion times must grow along the chain, so they also prevent subtours.
 
 ### Worked example: six jobs
 
@@ -570,16 +570,16 @@ The MAPs since 2022 rarely ask about the course's other standard models, so lear
 | Set covering | cheapest sites so every element is covered | $y_j$ binary | $\sum_j a_{ij}y_j \ge 1$ for every element $i$ | $\min \sum c_j y_j$ | 2025 MAP 1 re-do (Chapter 1), 2016 |
 | Bin packing | boxes of size $s_i$ into identical containers of capacity $B$ | $x_{ij}$, $y_j$ binary | $\sum_j x_{ij} = 1$; $\sum_i s_i x_{ij} \le B y_j$ | $\min \sum_j y_j$ | 2021 exam |
 | Minimum spanning tree | connect all nodes at least total edge cost | $x_e$ binary per edge | $\sum_e x_e = \lvert V\rvert - 1$; each cycle of $k$ edges keeps at most $k - 1$ | $\min \sum c_e x_e$ | 2013 final; Chapter 14 |
-| Satisfiability (SAT) | can a formula in conjunctive normal form (an AND of OR-clauses) be made true? | a binary per statement, plus $\alpha$ | $\alpha + {}$(the clause's statements) $\ge 1$ for every clause | $\min \alpha$; satisfiable if $\alpha = 0$ | 2024 MAP 1; Chapter 8 |
+| Satisfiability (SAT) | can a formula in conjunctive normal form (an AND of OR-clauses) be made true? | a binary per statement, plus $\alpha$ | $\alpha + {}$(the clause's statements) $\ge 1$ for every clause | $\min \alpha$; satisfiable if $\alpha = 0$ | 2024 MAP 1; [[l08-modelling-tricks\|Chapter 8]] |
 | $k$-cluster sum | split elements into $k$ groups with small distances inside groups | $x_i^\ell$: $i$ in group $\ell$; $y_{ij}^\ell$: both in $\ell$ | $\sum_\ell x_i^\ell = 1$; $y_{ij}^\ell = 1$ exactly when $x_i^\ell = x_j^\ell = 1$ | $\min \sum c_{ij}y_{ij}^\ell$ | 2012 2nd partial |
 | $n$-queens | place $n$ queens so none attacks another | $x_{ij}$ binary | one per row and per column; at most one per diagonal | none: feasibility | 2014 1st partial |
-| Job sequencing with deadlines | most jobs on time, within a tardiness budget | start times, on-time binaries | "$i$ before $j$ or $j$ before $i$" (Chapter 8) | max jobs on time | 2014, 2015 |
-| Fewest unsatisfied equations | an $x$ that breaks as few equations of $Ax = b$ as possible | $x$, deviations, binary $y_i$ | binary $y_i$ must be 1 when equation $i$ deviates (Chapter 8) | $\min \sum y_i$ | 2013 final |
+| Job sequencing with deadlines | most jobs on time, within a tardiness budget | start times, on-time binaries | "$i$ before $j$ or $j$ before $i$" ([[l08-modelling-tricks\|Chapter 8]]) | max jobs on time | 2014, 2015 |
+| Fewest unsatisfied equations | an $x$ that breaks as few equations of $Ax = b$ as possible | $x$, deviations, binary $y_i$ | binary $y_i$ must be 1 when equation $i$ deviates ([[l08-modelling-tricks\|Chapter 8]]) | $\min \sum y_i$ | 2013 final |
 
 > [!warning] A sign slip in the sources
 > For the minimum $k$-cluster sum, the slide and the 2012 official answer write *maximise*. The handwritten notes minimise, as the name says and as in the table.
 
-**What just happened.** The same building blocks keep returning: assignment constraints, capacities, linking constraints, and "both" or "either" conditions that Chapter 8 teaches.
+**What just happened.** The same building blocks keep returning: assignment constraints, capacities, linking constraints, and "both" or "either" conditions that [[l08-modelling-tricks|Chapter 8]] teaches.
 
 > [!question]- Check yourself: October 2024 MAP 1, question 5 (2 points)
 > The satisfiability problem asks whether a formula in conjunctive normal form is true… (a) for all assignments of the statements; (b) for some assignment; (c) false for some assignment; (d) false for all assignments.
@@ -658,7 +658,7 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 
 - **Systems theory and "what is a problem" (W34 p5–9):** background reading. Keep only section 1's activity question.
 - **The to-do list after the standard models (W12 p92):** build instances, solve them with CPLEX, find applications. Project practice, never examined.
-- **The job-sequencing example and its feasible-set picture (W56 p13–15):** an either-or constraint, which Chapter 8 teaches.
+- **The job-sequencing example and its feasible-set picture (W56 p13–15):** an either-or constraint, which [[l08-modelling-tricks|Chapter 8]] teaches.
 - **The Dantzig–Fulkerson–Johnson subtour constraints (RES p7):** one per subset of cities, so exponentially many. MTZ is what the CPLEX example and the MAPs use.
 - **The list of TSP solution approaches (RES p10):** exact methods, heuristics and metaheuristics come in Chapters 9–11 and 16.
 
@@ -679,7 +679,7 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 | Paper | Story | Where it's taught |
 |---|---|---|
 | October 2022 MAP 1, Q1 and Q4 | Sudoku; makespan | [[#2. Feasibility problems when any objective works\|Section 2]] (worked), [[#7. One machine, many jobs scheduling\|section 7]] |
-| November 2022 re-do, Q1 and Q5 | Contiguous sequence (parts a–b are Chapter 8); TSP | Section 2, [[#6. Tours the travelling salesperson\|section 6]] (worked) |
+| November 2022 re-do, Q1 and Q5 | Contiguous sequence (parts a–b are [[l08-modelling-tricks\|Chapter 8]]); TSP | Section 2, [[#6. Tours the travelling salesperson\|section 6]] (worked) |
 | October 2023 MAP 1, Q1, Q4, Q5 | Cutting stock; knapsack; just in time | [[#8. Cutting stock count patterns, not cuts\|Section 8]] (worked), sections 3 and 7 |
 | November 2023 re-do, Q1 and Q5 | Multiple knapsack with copies; sequencing big-M | [[#3. Knapsacks items, capacities and copies\|Section 3]] (worked), section 7 |
 | October 2024 MAP 1, Q1, Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[#4. Location open sites, then serve customers\|Section 4]], [[#5. Planning over time lot-sizing\|section 5]], [[#9. The rest of the catalogue\|section 9]] (all worked) |

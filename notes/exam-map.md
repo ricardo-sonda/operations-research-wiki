@@ -1,12 +1,12 @@
 # Exam map: every past paper in the compilation (not published)
 
-Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. Built 2026-11-29 from the typed text (pp1–46, 73–88, 283–300) and from page renders of the scans. Chapter numbers follow `notes/chapter-plan.md` §A6. Question texts below are one-line paraphrases; official answers are summarised ("hw" = handwritten by the lecturer). For multiple choice, the letters are the ticked boxes (or, for 2025 MAP 1, the letters in the cover answer table).
+Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. Built 2026-11-29 from the typed text (pp1–46, 73–88, 283–300) and from page renders of the scans. Chapter numbers follow `notes/chapter-plan.md` §A6. Question texts below are one-line paraphrases; official answers are summarised ("hw" = handwritten by the lecturer). For multiple choice, the letters are the ticked boxes (or, for the 2025 papers, the letters handwritten in the cover answer table: vector handwriting that text extraction misses).
 
 > **Rendering note for later agents.** Pages 137–282 are stored rotated (or as landscape scans). The 6-up contact sheets in `raw/_extracted/.../sheet-NN.png` clip these pages to about half. Render them with `page.get_pixmap()` (pymupdf applies the rotation) or `tools/extract.py --page`, not from the sheets.
 
 ## 1. Papers
 
-45 papers, 5 Nov 2012 – 5 Nov 2025 (the 2021 exam has three versions, mapped once). 40 carry official answers of some kind; 5 have none. 'Open' = worked open questions; 'MCQ + short' = multiple choice with tick boxes plus a few short written answers. All papers total 20 points except where noted. The ID (year-kind, p = partial, r = re-do, m1/m2 = MAP, m1r/m2r = MAP re-do) is used in §3 and §4.
+45 papers, 5 Nov 2012 – 5 Nov 2025 (the 2021 exam has three versions, mapped once). 43 carry official answers of some kind; 2 have none (the two 2015 re-dos). 'Open' = worked open questions; 'MCQ + short' = multiple choice with tick boxes plus a few short written answers. All papers total 20 points except where noted. The ID (year-kind, p = partial, r = re-do, m1/m2 = MAP, m1r/m2r = MAP re-do) is used in §3 and §4.
 
 | # | ID | Pages | Date | Kind | Duration | Format | Answers | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -52,9 +52,9 @@ Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. 
 | 40 | 2024-m2 | 266–271 | 2024-10-22 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' group; no heuristics |
 | 41 | 2024-m2r | 272–276 | 2024-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 42 | 2025-m1 | 277–282 | 2025-10-03 | MAP 1 | 30m | MCQ + short | answer table on cover + handwritten | Boxes not ticked; letters written in the cover table |
-| 43 | 2025-m2 | 283–288 | 2025-10-20 | MAP 2 (Version A) | 30m | MCQ + short | none |  |
-| 44 | 2025-m1r | 289–294 | 2025-11-05 | MAP 1 re-do (Version A) | 30m | MCQ + short | none |  |
-| 45 | 2025-m2r | 295–300 | 2025-11-05 | MAP 2 re-do (Version A) | 30m | MCQ + short | none |  |
+| 43 | 2025-m2 | 283–288 | 2025-10-20 | MAP 2 (Version A) | 30m | MCQ + short | answer table on cover (hw letters) |  |
+| 44 | 2025-m1r | 289–294 | 2025-11-05 | MAP 1 re-do (Version A) | 30m | MCQ + short | answer table on cover + hw short answers p290–291 |  |
+| 45 | 2025-m2r | 295–300 | 2025-11-05 | MAP 2 re-do (Version A) | 30m | MCQ + short | answer table on cover (hw letters) |  |
 
 **Not in the compilation:** academic years 2018/19 (nothing between 8 Jan 2018 and 22 Oct 2019) and 2020/21 (nothing between 20 Jan 2020 and 25 Nov 2021). The 2021/22 year has a single exam (Nov 2021) and a February 2022 exam instead of partials. MAPs (30 min) start in 2022/23.
 
@@ -604,47 +604,47 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
-| 1 | 2.5 | 13 | sp | Shortest path 1→6: label of node 6 | — |
-| 2 | 2 | 13 | maxflow | Max flow 1→5: arcs and value of the minimum cut | — |
-| 3 | 2 | 12 | bounds | Given a flow with bounds, choose supplies b that make it feasible | — |
-| 4 | 2 | 14 | mst | MST optimal cost | — |
-| 5 | 2 | 15 | dom | Which outcome vectors are dominated (max)? | — |
-| 6a | 2 | 15 | supp | Which vectors can weighted sums find? | — |
-| 6b | 2 | 15 | supp | ε-constraint statements on a figure | — |
-| 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | — |
-| 8 | 2 | 16 | constr | Nearest-neighbour TSP tour from location 2 | — |
-| 9 | 2 | 16 | neigh | Knapsack add-one neighbourhood: neighbours, local optimum? | — |
+| 1 | 2.5 | 13 | sp | Shortest path 1→6: label of node 6 | D |
+| 2 | 2 | 13 | maxflow | Max flow 1→5: arcs and value of the minimum cut | — (open) |
+| 3 | 2 | 12 | bounds | Given a flow with bounds, choose supplies b that make it feasible | — (open) |
+| 4 | 2 | 14 | mst | MST optimal cost | B |
+| 5 | 2 | 15 | dom | Which outcome vectors are dominated (max)? | A |
+| 6a | 2 | 15 | supp | Which vectors can weighted sums find? | C |
+| 6b | 2 | 15 | supp | ε-constraint statements on a figure | A, C |
+| 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | C |
+| 8 | 2 | 16 | constr | Nearest-neighbour TSP tour from location 2 | A |
+| 9 | 2 | 16 | neigh | Knapsack add-one neighbourhood: neighbours, local optimum? | — (open) |
 
 ### 44. 2025-m1r · 2025-11-05 · MAP 1 re-do (Version A) · pp289–294
 
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
-| 1a | 1.5 | 7 | model | Wi-Fi hotspot set covering: decision variables | — |
-| 1b | 1.5 | 7 | model | Covering constraints | — |
-| 1c | 2 | 8 | logic | Write: if site j open, at least one neighbour open | — |
-| 2 | 1.5 | 8 | logic | Linearise xyz | — |
-| 3 | 1.5 | 8 | logic | Suggest M in x ≥ y + c − M(1−z) | — |
-| 4 | 2 | 3 | lptheory | LP in standard max form: can simplex start directly? | — |
-| 5 | 2 | 9 | dp | Knapsack DP: optimal path | — |
-| 6a | 1.5 | 2 | lpgraph | LP relaxation solution from figure (or unbounded?) | — |
-| 6b | 2.5 | 11 | cut | Present a valid inequality, justify | — |
-| 7a | 2 | 10 | bb | B&B tree state: subproblem x1 ≤ 1 from P4 | — |
-| 7b | 2 | 10 | bb | B&B tree state: subproblem x1 ≥ 2 from P4 | — |
+| 1a | 1.5 | 7 | model | Wi-Fi hotspot set covering: decision variables | A |
+| 1b | 1.5 | 7 | model | Covering constraints | A |
+| 1c | 2 | 8 | logic | Write: if site j open, at least one neighbour open | hw: y_j ≤ Σ_{k∈N(j)} y_k |
+| 2 | 1.5 | 8 | logic | Linearise xyz | D |
+| 3 | 1.5 | 8 | logic | Suggest M in x ≥ y + c − M(1−z) | hw: M = b + c |
+| 4 | 2 | 3 | lptheory | LP in standard max form: can simplex start directly? | B |
+| 5 | 2 | 9 | dp | Knapsack DP: optimal path | C |
+| 6a | 1.5 | 2 | lpgraph | LP relaxation solution from figure (or unbounded?) | D (unbounded) |
+| 6b | 2.5 | 11 | cut | Present a valid inequality, justify | — (open) |
+| 7a | 2 | 10 | bb | B&B tree state: subproblem x1 ≤ 1 from P4 | C |
+| 7b | 2 | 10 | bb | B&B tree state: subproblem x1 ≥ 2 from P4 | A |
 
 ### 45. 2025-m2r · 2025-11-05 · MAP 2 re-do (Version A) · pp295–300
 
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
-| 1 | 2 | 13 | maxflow | Max flow 1→5: value | — |
-| 2 | 2 | 13 | sp | Shortest path: for which c does removing arc (3,4) change nothing? | — |
-| 3 | 2 | 12 | bounds | Feasible flow with bounds and given supplies | — |
-| 4 | 2.5 | 14 | assign | Assignment: optimal value | — |
-| 5 | 2 | 15 | dom | Which outcome vectors are dominated (min)? | — |
-| 6a | 2 | 15 | supp | Which vectors can the ε-constraint method find? | — |
-| 6b | 2 | 15 | achv | Achievement function with given λ, ρ, z⁰: which vector is optimal? | — |
-| 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | — |
-| 8 | 2 | 16 | meta | Constructive / improvement / metaheuristic statements | — |
-| 9 | 2 | 16 | neigh | Knapsack swap neighbourhood: list neighbours | — |
+| 1 | 2 | 13 | maxflow | Max flow 1→5: value | D |
+| 2 | 2 | 13 | sp | Shortest path: for which c does removing arc (3,4) change nothing? | — (open) |
+| 3 | 2 | 12 | bounds | Feasible flow with bounds and given supplies | — (open) |
+| 4 | 2.5 | 14 | assign | Assignment: optimal value | B |
+| 5 | 2 | 15 | dom | Which outcome vectors are dominated (min)? | A, C |
+| 6a | 2 | 15 | supp | Which vectors can the ε-constraint method find? | D |
+| 6b | 2 | 15 | achv | Achievement function with given λ, ρ, z⁰: which vector is optimal? | C |
+| 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | A, B |
+| 8 | 2 | 16 | meta | Constructive / improvement / metaheuristic statements | A |
+| 9 | 2 | 16 | neigh | Knapsack swap neighbourhood: list neighbours | — (open) |
 
 ## 3. Summary
 
@@ -730,7 +730,7 @@ Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = ne
 
 ## 4. What I couldn't read or settle
 
-- **No official answers:** the two 2015 re-dos (typed, blank answer spaces) and the three typed 2025 papers (MAP 2, MAP 1 re-do, MAP 2 re-do). These need Claude-written answers.
+- **No official answers:** the two 2015 re-dos (typed, blank answer spaces). The three typed 2025 papers do have keys: letters handwritten in each cover's answer table (p283, p289, p295) and short written answers on p290–291 (found 2026-12-05; vector handwriting the text layer misses). Open computation items marked "—" in those tables have no official answer.
 - **Pointer-only "answers"** ("see lectures", "see past exams", "same as the partial"): 2013-p2 3.2; 2014-r2 3.2; 2014-p2 1.1, 3.1, 3.2, 4.1; 2015-p2 3.2; 2016-r2 3.2; 2017-r2 4.1; 2018-r2 4; 2019-p2 1.1, 3.2, 4; all of 2020-r1; 2020-r2 1.1, 3.2, 4; 2021 exam I.1 in versions A/B (answered in C).
 - **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1, 2023 MAP 2 III.1, 2023 MAP 2 re-do III.2, 2024 MAP 2 re-do III.3) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
 - **Handwritten B&B trees and tableaus (2014–2020):** only the LP and integer optima are recorded here. The node-by-node values need a zoomed render, and should be recomputed by script anyway (CLAUDE.md §1.4).

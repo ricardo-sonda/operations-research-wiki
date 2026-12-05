@@ -9,8 +9,8 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Missing or unclear
 
-- **An ambiguous 2025 MAP question.** The MAP 1 re-do's question 6 [EXAMS p292] is the 3 Oct 2025 MAP 1 question 6 [EXAMS p277–282] with both inequality signs reversed. As printed, the LP relaxation is unbounded, and the re-do added "the problem is unbounded" as option (d), so (d) looks intended. There's no answer key to confirm it. Handled in [[l02-lp-models-and-graphical-method]].
-- **No answer keys for the 2025 MAPs.** The three typed 2025 papers [EXAMS p283–300] have no solutions or highlights. Answers on their practice pages will be Claude-written and labelled.
+- **A 2025 MAP question that's unbounded as printed.** The MAP 1 re-do's question 6 [EXAMS p292] is the 3 Oct 2025 MAP 1 question 6 [EXAMS p277–282] with both inequality signs reversed. As printed, the LP relaxation is unbounded, the re-do added "the problem is unbounded" as option (d), and the official key gives (d) [EXAMS p289]. Handled in [[l02-lp-models-and-graphical-method]].
+- **The 2025 answer keys are handwriting on the covers.** The three typed 2025 papers have the official letters handwritten in the answer table on each cover [EXAMS p283, p289, p295], and the MAP 1 re-do has written answers for its short questions [EXAMS p290–291]. Text extraction misses them, so read the page images. Open items marked "—" in a table (worked computations) have no official answer.
 - **Re-do details.** The plan only says "MAPs Re-Dos: 27/01/2027 (time TBA)" [PLAN p3]. Whether both MAPs can be re-done that day, and whether a re-do replaces the original grade, isn't stated. *Ask the lecturers.*
 - **No papers for 2018/19 or 2020/21** in the compilation.
 
@@ -29,6 +29,10 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 - **Minimum k-cluster sum written as a maximisation.** The problem asks for the *minimum* sum of within-cluster distances, but the model slide and the official answer to the 2012 first partial both say "maximize" [W56 p11], [EXAMS p10]. The handwritten model minimises [MILPN p4]. Handled in [[l07-building-milp-models]].
 - **A typo in an official spanning-tree model.** One subtour constraint reads $x_{35} + x_{35} + x_{45} \le 2$; it should be $x_{34} + x_{35} + x_{45} \le 2$ [EXAMS p23]. Handled in [[l07-building-milp-models]].
-- **A sign slip in the official minimum unsatisfied subsystem model.** The linking constraint is written $M y_i \ge e'_i - e''_i$, which lets a constraint violated in the other direction (a negative difference) count as satisfied. It should be $M y_i \ge e'_i + e''_i$ [EXAMS p24]. Handled in [[l07-building-milp-models]].
+- **A sign slip in the official fewest-unsatisfied-equations model, corrected on the page.** The printed linking constraint is $M y_i \ge e'_i - e''_i$, which lets an equation that misses in the other direction ($e''_i > e'_i$) count as satisfied. A lecturer's note on the page corrects it to $e'_i + e''_i$ [EXAMS p24]. Handled in [[l08-modelling-tricks]].
+- **A sign slip in the piecewise-linear model.** The slide writes $\lambda_i \le y_{i-1} - y_i$; it should be $\lambda_i \le y_{i-1} + y_i$. It also calls the $\lambda_i$ "strictly positive" ($\ge 0$ is what's needed) and writes the last breakpoint as $l_r$ where $l_k$ is meant [W34 p74]. Handled in [[l08-modelling-tricks]].
+- **A missing $x$ in the min-max model.** The constraint reads $\alpha \ge c_p^\top + d_p$; it should be $\alpha \ge c_p^\top x + d_p$ [W34 p44]. Handled in [[l08-modelling-tricks]].
+- **A loose bound in a min-max example.** The slide takes the lower bound $l = -10$ from an infeasible point. The bound is still valid, just not tight [W34 p64]. Handled in [[l08-modelling-tricks]].
+- **An unbounded exam question.** The January 2014 re-do's question 1.2 gives no sign restriction for $x_1$, so the problem is unbounded as printed [EXAMS p48]. Handled in [[l08-modelling-tricks]].
 
 - **"37 Euros" should be 370 €.** In the EERT-GIF example the profit coefficients (30 € and 40 €) are divided by 10 before solving [LPR p31], so the optimal value 37 means 370 € per day. The interpretation slide calls it "37 Euros" [LPR p61]. Handled in [[l04-simplex-tableau]].

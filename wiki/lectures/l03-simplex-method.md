@@ -50,7 +50,7 @@ The limits are the **constraints**: each says that some combination of the varia
 It's called *linear* because every term is a number times a single variable. There are no products like $x_1 x_2$, no squares and no square roots. That restriction is what makes the problem solvable by the clever method in this chapter.
 
 > [!question]- Check yourself: could "$x_1 x_2 \le 10$" be a constraint in a linear program?
-> No. It multiplies two variables together, so it isn't linear. (Chapter 8 shows tricks for rewriting some non-linear conditions as linear ones.)
+> No. It multiplies two variables together, so it isn't linear. ([[l08-modelling-tricks|Chapter 8]] shows tricks for rewriting some non-linear conditions as linear ones.)
 
 **How the MAP asks this:** the 2025 MAP 1 re-do used linear or integer programs in four of its seven questions: a modelling question, the simplex start, and two branch-and-bound questions [EXAMS p290–294].
 

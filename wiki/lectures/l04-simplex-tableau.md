@@ -422,15 +422,15 @@ The exercise set follows this with three more questions on the same LP: find its
 - **Full run:** Exercise 6 in [[#Putting it together]].
 - **Past MAP, direct question.** In the November 2025 MAP 1 re-do, question 4 (2 points), you're given a linear program in standard maximisation form and asked whether the simplex method can start (a) immediately, (b) after adding a non-negative variable to each constraint, (c) after subtracting a non-negative variable from each constraint, or (d) none of these [EXAMS p291].
 
-> [!note]- Claude-written answer (unverified: the 2025 papers have no answer key)
+> [!success]- Official answer, worked out
 >
-> *Source: [EXAMS p291]*
+> *Source: [EXAMS p289, p291]*
 >
-> **Most likely answer: (b).** The usual textbook meaning of "standard maximisation form" is a maximisation with $\le$ constraints and non-negative variables; the course textbook, Hillier & Lieberman, uses it that way (Claude). For that form, you add a non-negative slack variable to each constraint, and if every right-hand side is non-negative, the slacks give the starting basis ([[l03-simplex-method#3. From inequalities to equations: slack variables|Chapter 3, section 3]]).
+> **Answer: (b).** It's the letter in the answer table on the paper's cover. *Why it's (b) (Claude):* the usual textbook meaning of "standard maximisation form" is a maximisation with $\le$ constraints and non-negative variables; the course textbook, Hillier & Lieberman, uses it that way (Claude). For that form, you add a non-negative slack variable to each constraint, and if every right-hand side is non-negative, the slacks give the starting basis ([[l03-simplex-method#3. From inequalities to equations: slack variables|Chapter 3, section 3]]).
 >
-> *Why (Claude):* (a) is wrong, because the tableau needs equations with a ready-made basis. (c) describes surplus variables, which belong to $\ge$ constraints, and they'd make the starting solution infeasible. (d) is wrong if (b) works.
+> *Why not the others (Claude):* (a) is wrong, because the tableau needs equations with a ready-made basis. (c) describes surplus variables, which belong to $\ge$ constraints, and they'd make the starting solution infeasible. (d) is wrong if (b) works.
 >
-> A caveat: the LP review slides use "standard form" for the version that already has equations [LPR p8–9]. Under that reading there's no ready-made basis in general. Then the added variables would be *artificial* variables, which need the big-M or two-phase method that the course doesn't teach. So the question's wording is ambiguous, and (b) is the best answer under the textbook reading.
+> A caveat: the LP review slides use "standard form" for the version that already has equations [LPR p8–9]. Under that reading there's no ready-made basis in general. Then the added variables would be *artificial* variables, which need the big-M or two-phase method that the course doesn't teach. So the question's wording is ambiguous, but the official key confirms the textbook reading.
 
 - **Past papers, building on a tableau.** The 1st partial exams of 2012 and 2013 and the 1st re-do of January 2015 give an optimal tableau and ask for a Gomory cut, then re-optimisation with the dual simplex method [EXAMS p5], [EXAMS p36], [EXAMS p76]. So does the January 2014 re-do of the 1st partial [EXAMS p51]. These come back in Chapters 6 and 11. The 2013 final asks for the bi-objective simplex method [EXAMS p27], which comes back in Chapter 15.
 

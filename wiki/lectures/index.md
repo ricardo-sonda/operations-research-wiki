@@ -16,7 +16,7 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 | 5 | [[l05-duality\|Duality and shadow prices]] | 1 | written |
 | 6 | [[l06-dual-simplex-and-reoptimisation\|Re-optimising: new constraints and the dual simplex]] | 1 | written |
 | 7 | [[l07-building-milp-models\|Building a MILP model]] | 1 | written |
-| 8 | Modelling tricks: logic, big-M and linearisation | 1 | planned |
+| 8 | [[l08-modelling-tricks\|Modelling tricks: logic, big-M and linearisation]] | 1 | written |
 | 9 | Combinatorial problems and the knapsack by dynamic programming | 1 | planned |
 | 10 | Branch-and-bound | 1 | planned |
 | 11 | Cutting planes, branch-and-cut and preprocessing | 1 | planned |

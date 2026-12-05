@@ -114,7 +114,7 @@ When is an LP a fair picture of reality? Wyndor's model quietly assumes four thi
 
 | Assumption | What it says | In Wyndor | When it fails (Claude's examples) |
 |---|---|---|---|
-| **Proportionality** | Each term is strictly proportional to its variable | Twice as many window batches use twice the hours and earn twice the profit | A fixed set-up cost paid as soon as $x_2 > 0$, or a volume discount (Chapter 8 handles fixed costs) |
+| **Proportionality** | Each term is strictly proportional to its variable | Twice as many window batches use twice the hours and earn twice the profit | A fixed set-up cost paid as soon as $x_2 > 0$, or a volume discount ([[l08-modelling-tricks\|Chapter 8]] handles fixed costs) |
 | **Additivity** | Each function is the sum of the separate contributions of the variables | Plant 3's hours are just door hours plus window hours | Making both products in the same week saves cleaning time, so a term like $x_1x_2$ appears |
 | **Divisibility** | Variables may take fractional values | 2.5 batches is allowed | Only whole units make sense, such as trucks or yes/no decisions: integer programming (Chapters 7 and 10) |
 | **Certainty** | All parameters are known constants | The profits 3 and 5 and the hours are exact | Prices or demand are uncertain; the course's models assume certainty throughout (Claude) |
@@ -414,13 +414,13 @@ So every feasible point on that edge is optimal. The edge runs from $(\tfrac73, 
 >
 > *Source: [EXAMS p292]*
 
-> [!note]- Claude-written answer (unverified: the re-do has no answer key)
+> [!success]- Official answer, worked out
 >
-> *Source: [EXAMS p292]*
+> *Source: [EXAMS p289, p292]*
 >
-> **(d), as printed.** As shown above, $(0, t)$ is feasible with $z = 5t$ for every $t \ge 2$.
+> **Answer: (d).** It's the letter in the answer table on the paper's cover. As shown above, $(0, t)$ is feasible with $z = 5t$ for every $t \ge 2$.
 >
-> *Why (Claude):* (b) isn't feasible: $2 \times 0 + 3 \times 1 = 3 < 6$. (c) is a corner but not optimal: the naive-method trap. (a) answered section 7's version, before the signs were reversed. The re-do also added "unbounded" as an option and changed part (b) from cutting off the relaxation's optimum to giving any valid inequality, so (d) looks intended. See [[gaps]].
+> *Why (Claude):* (b) isn't feasible: $2 \times 0 + 3 \times 1 = 3 < 6$. (c) is a corner but not optimal: the naive-method trap. (a) answered section 7's version, before the signs were reversed. The re-do also added "unbounded" as an option and changed part (b) from cutting off the relaxation's optimum to giving any valid inequality, and the official key confirms (d). See [[gaps]].
 
 **How the MAP asks this:** question 6a above. Older papers ask whether a branch-and-bound problem has alternative optima (Chapter 10).
 
@@ -581,7 +581,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 | 2024 MAP 2, I.1a, p267 | 1 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |
 | 2024 MAP 2 re-do, I.1a, p273 | 1 | $5x_1 + x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \le -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{23}{5}$ (official) |
 | 2025 MAP 1, 6a, p280 | 1.5 | as 2024 MAP 2 (section 7) | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |
-| 2025 MAP 1 re-do, 6a, p292 | 1.5 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \ge 6$, $x_1 - x_2 \le -1$ (section 8) | unbounded as printed (Claude, no answer key) |
+| 2025 MAP 1 re-do, 6a, p292 | 1.5 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \ge 6$, $x_1 - x_2 \le -1$ (section 8) | (d), unbounded: official key [EXAMS p289] |
 
 *Sources: [EXAMS p216, p219, p231, p267, p273, p277, p280, p292]*
 
