@@ -10,7 +10,7 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## In progress
 - Writing chapters one at a time (Ricardo, 2026-12-05: one lecture at a time; stop before the 5-hour usage limit and resume after the reset). Each chapter: one writer agent following `notes/chapter-plan.md` (§A rules + §B spec), self-checked, no separate verifiers; then link it in `wiki/lectures/index.md`, add its gaps to `wiki/meta/gaps.md`, commit.
-- **Written:** chapters 1–10. **Next:** chapter 11 (`l11-cutting-planes-and-preprocessing`), then 12, … 16. Ricardo stopped this session after chapter 10 (2026-12-05).
+- **Written:** chapters 1–14. **Next:** chapter 15 (`l15-multi-objective-optimisation`), then 16. Builds on: 15 ← chapters 3–4 (simplex), 9 (knapsack DP), 12–13 (network simplex, shortest-path labels); 16 ← chapter 9 (greedy knapsack preview).
 - Writer briefs: give the writer the current session's scratchpad path (the one in `notes/chapter-plan.md` §A2 is stale) and tell it which earlier chapters it builds on.
 
 ## Next
@@ -34,3 +34,4 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 - 2026-11-29 (session 1): scaffolded the repo, extracted all sources, read all lecture decks, mapped part of the exam compilation, wrote the readability diagnosis and writing brief (approved), rewrote CLAUDE.md with the new rules, wrote the sample simplex chapters (split into l03 + l04) with figures and hub pages, added the readability lint and compact table CSS, ran two rounds of reader and fact verifiers and applied every finding.
 - 2026-12-05 (session 2): after the usage limit cut the parallel batch, switched to one chapter at a time. Finished and committed chapters 1, 2, 5 (drafts from the cut batch, finished by agents) and wrote chapter 6. Exam map of all 45 papers in `notes/exam-map.md`. Stopped at 75% of the 5-hour window; timer set to resume with chapter 7 after the reset.
 - 2026-12-05 (session 3): wrote chapters 7 (MILP models, 4,999 words) and 8 (modelling tricks, 5,141 words) with one writer agent each; linked them, logged seven new source slips in `gaps.md`. Found the handwritten 2025 answer keys; relabelled the Chapter 2 and 4 answers as official (they agreed) and fixed the exam map, `sources.md` and `gaps.md`. Then chapters 9 (knapsack and DP, 4,120 words) and 10 (branch-and-bound, 5,086 words), with their links and slips; fixed the folded-callout leak site-wide. Stopped after chapter 10 at Ricardo's request, at about 25% of the 5-hour window.
+- 2026-12-05 (session 3, evening): wrote chapters 11–14 one at a time (each ~13–20% of the 5-hour window), linked them, logged their slips in gaps.md. Stopped at 82%; timer set for 01:27 to resume with chapter 15.
