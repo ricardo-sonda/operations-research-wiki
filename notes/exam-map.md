@@ -450,7 +450,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | II.2 | 2.5 | 13 | maxflow | Value of the minimum cut | (a) 4 |
 | II.3 | 2 | 12 | bounds | Feasible flow with bounds and supplies | hw: x13=2, x35=2, x12=1, x24=2, x25=0, x45=0 |
 | III.1 | 2 | 15 | supp | Unsupported vectors + ε-constraint statements | (a),(c) |
-| III.2 | 2.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | (a) [3¹,(10,8)] |
+| III.2 | 2.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | (a) [3³,(10,8)] (corrected 2026-12-06 from a zoomed scan) |
 | IV.1 | 2 | 16 | neigh | Knapsack swap neighbourhood: list neighbours | hw list |
 | IV.2 | 1.5 | 16 | meta | Swapping parts of two parents is called… | (d) crossover |
 
@@ -738,7 +738,7 @@ Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = ne
 
 - **No official answers:** the two 2015 re-dos (typed, blank answer spaces). The three typed 2025 papers do have keys: letters handwritten in each cover's answer table (p283, p289, p295) and short written answers on p290–291 (found 2026-12-05; vector handwriting the text layer misses). The MAP 2s also have handwritten answers to open questions 2 and 9 (p284, p288, p296, p300).
 - **Pointer-only "answers"** ("see lectures", "see past exams", "same as the partial"): 2013-p2 3.2; 2014-r2 3.2; 2014-p2 1.1, 3.1, 3.2, 4.1; 2015-p2 3.2; 2016-r2 3.2; 2017-r2 4.1; 2018-r2 4; 2019-p2 1.1, 3.2, 4; all of 2020-r1; 2020-r2 1.1, 3.2, 4; 2021 exam I.1 in versions A/B (answered in C).
-- **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1 still to check; checked 2026-12-06 and correct: 2023 MAP 2 III.1, capacity 15; 2023 MAP 2 re-do III.2, capacity 11; 2024 MAP 2 re-do III.3, capacity 10) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
+- **Handwritten neighbour lists** (all checked 2026-12-06 and correct: 2022 MAP 2 re-do IV.1, capacity 9; 2023 MAP 2 III.1, capacity 15; 2023 MAP 2 re-do III.2, capacity 11; 2024 MAP 2 re-do III.3, capacity 10) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
 - **Handwritten B&B trees and tableaus (2014–2020):** only the LP and integer optima are recorded here. The node-by-node values need a zoomed render, and should be recomputed by script anyway (CLAUDE.md §1.4).
 - **Point inconsistencies:** 2014-r1 prints 3.1 as [4] under a 7-point section, so the paper sums to 17 (a 3-point part may be missing from the scan). 2017-p2, 2019-p2 and 2020-r2 have no question 2.1 (section II starts at 2.2; the 2017 header is corrected by hand to 4.5 pts).
 - **Ambiguous ticks:** 2024 MAP 2 II.1 has (b) ticked and (d) marked "OR": not a real ambiguity, node 6 ties at cost 9, so both labels are correct (checked 2026-12-06). 2021 Version A II.1 has a faint mark in (a) as well as the tick in (d). Versions A and B of the 2021 exam were not transcribed separately. The versions also negate some statements (2021 V.1), so compare wording, not letters. EXAMS p211 (end of the 2022 exam) is blank.

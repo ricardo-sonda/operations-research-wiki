@@ -468,7 +468,7 @@ Try it on paper first.
 
 **Negative cycles (older papers).** December 2013 partial 2.1 (section 4). December 2014 partial 2.1: first cycle $(6, 3), (3, 2), (2, 6)$ of cost $-17$, $\Delta = 2$, cost 407 → 373 [EXAMS p67–72]. January 2016 re-do 2.1: not optimal, cycle $(4, 2), (2, 3), (3, 4)$ of cost $-7$ [EXAMS p108–115].
 
-**Minimum spanning tree.** [[map2-2025-10-20#Q4|October 2025 Q4]] (section 5); October 2022 II.3–II.4 (checks in section 5).
+**Minimum spanning tree.** [[map2-2025-10-20#Q4|October 2025 Q4]] (section 5); [[map2-2022-10-31#II.3|October 2022]] II.3–II.4 (checks in section 5).
 
 **Older minimum spanning tree questions.** January 2013 final A4.1: edges {1, 2} 1, {1, 3} 1, {2, 3} 1, {2, 4} 2, {3, 4} 8, {3, 5} 9, {4, 5} 4; typed answer {1, 2}, {1, 3}, {2, 4}, {4, 5}, cost 8, plus the binary model [NFEX p8]. Claude: its triangle constraint printed as $x_{35} + x_{35} + x_{45} \le 2$ should read $x_{34} + x_{35} + x_{45} \le 2$. 2021 exam III.3: Kruskal solves the MST [EXAMS p198–203]. Exercise 10 of the sheet: three MST instances, no solutions [EXR p6].
 
