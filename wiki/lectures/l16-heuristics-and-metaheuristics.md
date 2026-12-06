@@ -482,7 +482,7 @@ Exercises 17–18 chain sections 2–4: build a knapsack solution greedily, then
 
 ## Practice
 
-- **The 2025 MAP 2 heuristics groups (4 points each), all worked above.** October 2025: Q8 in section 2, Q9 in section 4. November 2025 re-do: Q8 in section 5, Q9 in section 3 [EXAMS p287–288, p299–300].
+- **The 2025 MAP 2 heuristics groups (4 points each), all worked above.** [[map2-2025-10-20#Q8|October 2025]]: Q8 in section 2, Q9 in section 4. [[map2-redo-2025-11-05#Q8|November 2025 re-do]]: Q8 in section 5, Q9 in section 3 [EXAMS p287–288, p299–300].
 - **Neighbourhood lists with official answers:** 2022 re-do IV.1 (swap); October 2023 III.1 (remove or add, section 3's check question); November 2023 re-do III.2 (add one); 2024 re-do III.3 (swap) [EXAMS p235, p250, p255, p276].
 - **Statement MCQs:** 2022 re-do IV.2 (crossover); October 2023 III.2 (constructive, section 1); November 2023 re-do III.1 (nearest neighbour) and III.3 (intensification, section 5); 2024 re-do III.4 (metaheuristics vs exact); 2021 exam V.1–V.2 (simulated annealing and tabu search, Gray code) [EXAMS p191, p235, p250, p251–255, p276].
 - **Exercises 17–23 (no official solutions):** greedy and improved greedy, swap neighbours, nearest-neighbour tours on two matrices, $V^2$ local search, a perturbation, knapsack crossover, OX crossover [EXR p9–10]. Exercises 17–18 for instance (a) are [[l16-heuristics-and-metaheuristics#Putting it together]].

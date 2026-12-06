@@ -605,7 +605,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
 | 1 | 2.5 | 13 | sp | Shortest path 1→6: label of node 6 | D |
-| 2 | 2 | 13 | maxflow | Max flow 1→5: arcs and value of the minimum cut | — (open) |
+| 2 | 2 | 13 | maxflow | Max flow 1→5: arcs and value of the minimum cut | handwritten p284: cut (1,3), (2,4) [+ (3,2), wrong], value 20 |
 | 3 | 2 | 12 | bounds | Given a flow with bounds, choose supplies b that make it feasible | handwritten answer on p285 |
 | 4 | 2 | 14 | mst | MST optimal cost | B |
 | 5 | 2 | 15 | dom | Which outcome vectors are dominated (max)? | A |
@@ -613,7 +613,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | 6b | 2 | 15 | supp | ε-constraint statements on a figure | A, C |
 | 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | C |
 | 8 | 2 | 16 | constr | Nearest-neighbour TSP tour from location 2 | A |
-| 9 | 2 | 16 | neigh | Knapsack add-one neighbourhood: neighbours, local optimum? | — (open) |
+| 9 | 2 | 16 | neigh | Knapsack add-one neighbourhood: neighbours, local optimum? | handwritten p288 (capacity 12) |
 
 ### 44. 2025-m1r · 2025-11-05 · MAP 1 re-do (Version A) · pp289–294
 
@@ -636,7 +636,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | Q | Pts | Ch | Type | Question | Official answer |
 |---|---|---|---|---|---|
 | 1 | 2 | 13 | maxflow | Max flow 1→5: value | D |
-| 2 | 2 | 13 | sp | Shortest path: for which c does removing arc (3,4) change nothing? | — (open) |
+| 2 | 2 | 13 | sp | Shortest path: for which c does removing arc (3,4) change nothing? | handwritten p296 |
 | 3 | 2 | 12 | bounds | Feasible flow with bounds and given supplies | handwritten answer on p297 |
 | 4 | 2.5 | 14 | assign | Assignment: optimal value | B |
 | 5 | 2 | 15 | dom | Which outcome vectors are dominated (min)? | A, C |
@@ -644,7 +644,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | 6b | 2 | 15 | achv | Achievement function with given λ, ρ, z⁰: which vector is optimal? | C |
 | 7 | 1.5 | 15,9 | moknap | Bi-objective knapsack DP: labels of a state | A, B |
 | 8 | 2 | 16 | meta | Constructive / improvement / metaheuristic statements | A |
-| 9 | 2 | 16 | neigh | Knapsack swap neighbourhood: list neighbours | — (open) |
+| 9 | 2 | 16 | neigh | Knapsack swap neighbourhood: list neighbours | handwritten p300 (capacity 9) |
 
 ## 3. Summary
 
@@ -736,7 +736,7 @@ Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = ne
 
 ## 4. What I couldn't read or settle
 
-- **No official answers:** the two 2015 re-dos (typed, blank answer spaces). The three typed 2025 papers do have keys: letters handwritten in each cover's answer table (p283, p289, p295) and short written answers on p290–291 (found 2026-12-05; vector handwriting the text layer misses). Open computation items marked "—" in those tables have no official answer.
+- **No official answers:** the two 2015 re-dos (typed, blank answer spaces). The three typed 2025 papers do have keys: letters handwritten in each cover's answer table (p283, p289, p295) and short written answers on p290–291 (found 2026-12-05; vector handwriting the text layer misses). The MAP 2s also have handwritten answers to open questions 2 and 9 (p284, p288, p296, p300).
 - **Pointer-only "answers"** ("see lectures", "see past exams", "same as the partial"): 2013-p2 3.2; 2014-r2 3.2; 2014-p2 1.1, 3.1, 3.2, 4.1; 2015-p2 3.2; 2016-r2 3.2; 2017-r2 4.1; 2018-r2 4; 2019-p2 1.1, 3.2, 4; all of 2020-r1; 2020-r2 1.1, 3.2, 4; 2021 exam I.1 in versions A/B (answered in C).
 - **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1, 2023 MAP 2 III.1, 2023 MAP 2 re-do III.2, 2024 MAP 2 re-do III.3) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
 - **Handwritten B&B trees and tableaus (2014–2020):** only the LP and integer optima are recorded here. The node-by-node values need a zoomed render, and should be recomputed by script anyway (CLAUDE.md §1.4).

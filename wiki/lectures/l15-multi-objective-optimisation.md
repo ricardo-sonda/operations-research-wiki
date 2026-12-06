@@ -462,7 +462,7 @@ The older papers asked for a full bi-objective simplex run. January 2013 final, 
 
 ## Practice
 
-- **The 2025 MAP 2 groups (7.5 points each), all worked above.** October 2025: Q5 in section 2, Q6a in section 7, Q6b in section 8, Q7 in section 10. November 2025 re-do: Q5 in section 2, Q6a in section 8, Q6b in section 9, Q7 in section 10.
+- **The 2025 MAP 2 groups (7.5 points each), all worked above.** [[map2-2025-10-20#Q5|October 2025]]: Q5 in section 2, Q6a in section 7, Q6b in section 8, Q7 in section 10. [[map2-redo-2025-11-05#Q5|November 2025 re-do]]: Q5 in section 2, Q6a in section 8, Q6b in section 9, Q7 in section 10.
 - **October 2023 MAP 2, II.1–II.4:** [EXAMS p248–249] weighted-sum statements (ticked: it combines the objectives with weights; it finds supported vectors), then the check questions of sections 3, 2 and 6.
 - **The other 2022–2024 MAP 2s:** they repeat these types plus knapsack labels [EXAMS p218–223, p230–235, p251–255, p266–276].
 - **Exercises 12–16 (no official solutions):** efficient solutions of three bi-objective knapsacks, their criterion-space picture, their dynamic programming, then weights and ε-constraint runs for two bi-objective LPs [EXR p8].

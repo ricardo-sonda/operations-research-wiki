@@ -10,7 +10,7 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 ## Missing or unclear
 
 - **A 2025 MAP question that's unbounded as printed.** The MAP 1 re-do's question 6 [EXAMS p292] is the 3 Oct 2025 MAP 1 question 6 [EXAMS p277–282] with both inequality signs reversed. As printed, the LP relaxation is unbounded, the re-do added "the problem is unbounded" as option (d), and the official key gives (d) [EXAMS p289]. Handled in [[l02-lp-models-and-graphical-method]].
-- **The 2025 answer keys are handwriting on the covers.** The three typed 2025 papers have the official letters handwritten in the answer table on each cover [EXAMS p283, p289, p295], and the MAP 1 re-do has written answers for its short questions [EXAMS p290–291]. Text extraction misses them, so read the page images. Open items marked "—" in a table (worked computations) have no official answer.
+- **The 2025 answer keys are handwriting on the covers.** The three typed 2025 papers have the official letters handwritten in the answer table on each cover [EXAMS p283, p289, p295], and the MAP 1 re-do has written answers for its short questions [EXAMS p290–291]. Text extraction misses them, so read the page images. The two MAP 2s also have handwritten answers to their open questions 2 and 9 [EXAMS p284, p288, p296, p300].
 - **Re-do details.** The plan only says "MAPs Re-Dos: 27/01/2027 (time TBA)" [PLAN p3]. Whether both MAPs can be re-done that day, and whether a re-do replaces the original grade, isn't stated. *Ask the lecturers.*
 - **No papers for 2018/19 or 2020/21** in the compilation.
 

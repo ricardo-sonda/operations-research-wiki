@@ -521,8 +521,8 @@ Try it on paper first. It's the same graph as the running example, with new numb
 
 **Feasible flows (MAP 2, 1.5–2 points every time).**
 
-- Exercise 11 of the exercise set, October 2025 MAP 2 question 3, and November 2024 MAP 2 re-do question II.4: worked in section 3.
-- November 2025 MAP 2 re-do, question 3 (2 points): the 5-node network of the October 2025 question, now with bounds (1, 3) [0, 3], (2, 1) [0, 1], (2, 4) [0, 4], (3, 2) [0, 2], (3, 5) [0, 2], (4, 3) [0, 1], (4, 5) [0, 2], (5, 4) [0, 2], and supplies $b_1 = 0$, $b_2 = 2$, $b_3 = -2$, $b_4 = b_5 = 0$. Give a feasible flow if one exists.
+- Exercise 11 of the exercise set, [[map2-2025-10-20#Q3|October 2025 MAP 2 question 3]], and November 2024 MAP 2 re-do question II.4: worked in section 3.
+- [[map2-redo-2025-11-05#Q3|November 2025 MAP 2 re-do, question 3]] (2 points): the 5-node network of the October 2025 question, now with bounds (1, 3) [0, 3], (2, 1) [0, 1], (2, 4) [0, 4], (3, 2) [0, 2], (3, 5) [0, 2], (4, 3) [0, 1], (4, 5) [0, 2], (5, 4) [0, 2], and supplies $b_1 = 0$, $b_2 = 2$, $b_3 = -2$, $b_4 = b_5 = 0$. Give a feasible flow if one exists.
 
 > [!success]- Official answer, worked out
 >

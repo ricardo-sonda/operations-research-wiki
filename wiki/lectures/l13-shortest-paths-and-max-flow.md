@@ -367,7 +367,7 @@ Try it on paper first.
 
 **Label of node 6 (MAP 2, 2.5 points, seven of the last eight MAP 2s).**
 
-- October 2025 MAP 2, question 1: worked in section 1.
+- [[map2-2025-10-20#Q1|October 2025 MAP 2, question 1]]: worked in section 1.
 - October 2024 MAP 2, question II.1: same six-node shape with arcs (1, 2) 5, (1, 3) 3, (3, 2) 3, (2, 4) 2, (3, 4) 6, (3, 5) 2, (4, 5) 1, (5, 4) 2, (4, 6) 2, (5, 6) 4. Options $[4, 8]$, $[4, 9]$, $[5, 8]$, $[5, 9]$.
 
 > [!success]- Official answer
@@ -387,11 +387,11 @@ Try it on paper first.
 - January 2018 re-do, question 2.2 (Bellman–Ford) [EXAMS p156–162].
 - Negative cycles: October 2024 MAP 2, II.4, in section 2.
 
-**Sensitivity.** November 2025 MAP 2 re-do, question 2: worked in section 3.
+**Sensitivity.** [[map2-redo-2025-11-05#Q2|November 2025 MAP 2 re-do, question 2]]: worked in section 3.
 
 **Maximum flow and minimum cut.**
 
-- October 2025 MAP 2, question 2: [[l13-shortest-paths-and-max-flow#Putting it together]]. November 2025 re-do, question 1: section 5.
+- [[map2-2025-10-20#Q2|October 2025 MAP 2, question 2]]: [[l13-shortest-paths-and-max-flow#Putting it together]]. [[map2-redo-2025-11-05#Q1|November 2025 re-do, question 1]]: section 5.
 - November 2024 MAP 2 re-do, question II.3 (2.5 points): write all the arcs of the minimum cut from 1 to 6, with capacities (1, 2) 3, (1, 3) 4, (3, 2) 1, (2, 4) 1, (3, 4) 1, (3, 5) 2, (4, 5) 3, (4, 6) 5, (5, 6) 4.
 
 > [!success]- Official answer
