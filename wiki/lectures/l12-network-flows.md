@@ -540,7 +540,7 @@ Try it on paper first. It's the same graph as the running example, with new numb
 
 **Network simplex iterations (older open questions, 4–5 points).**
 
-- November 2012, question 4.1: worked in [[#Putting it together]].
+- November 2012, question 4.1: worked in [[l12-network-flows#Putting it together]].
 - January 2014 re-do, question 4.1 (4 points): the 2012 graph, bounds and initial flow, with costs (1, 2) 9, (1, 3) 6, (2, 3) 9, (2, 4) 2, (3, 4) 8, (3, 5) 6, (4, 5) 3. Check optimality and do one iteration.
 
 > [!success]- Official answer, worked out

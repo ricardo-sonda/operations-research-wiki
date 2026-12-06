@@ -151,7 +151,7 @@ Now a subproblem can be discarded for good, or pruned, for one of three reasons.
 
 1. **Pruning by infeasibility:** the subproblem's LP has no solution, so it contains no integer solution either. P3 is pruned this way.
 2. **Pruning by integrality:** the subproblem's LP optimum is already an integer point. It's the best integer point in that subproblem, so there's nothing left to split. If it beats the incumbent, it becomes the new incumbent.
-3. **Pruning by bound:** $z^{UB} \le z^{LB}$. Nothing in the subproblem can beat the incumbent, so there is no point in looking inside. (The slides first word this rule as "lower than", but their algorithm, and every tree here, prunes on a tie too. [[#Putting it together]] says when a tie matters.)
+3. **Pruning by bound:** $z^{UB} \le z^{LB}$. Nothing in the subproblem can beat the incumbent, so there is no point in looking inside. (The slides first word this rule as "lower than", but their algorithm, and every tree here, prunes on a tie too. [[l10-branch-and-bound#Putting it together]] says when a tie matters.)
 
 A subproblem that survives all three rules is an **active subproblem**: it waits in a list to be branched later.
 
@@ -539,7 +539,7 @@ From 2012 to 2020, every first partial and first re-do in the compilation, and t
 |---|---|---|---|---|
 | 2012 1st partial, 2.1, p3–4 | $5x_1 + 4x_2$; $3x_1 + 4x_2 \le 11$ | (only $x_1$ fractional) | $(\tfrac{11}{3}, 0)$, $\tfrac{55}{3}$ | $(3, 0)$, 15 |
 | 2013 final, A2.1, p19–20 | $x_1 + 1.5x_2$; $2x_1 + x_2 \le 10$, $1.5x_1 + 3x_2 \le 20$ | $x_2$ | $(\tfrac{20}{9}, \tfrac{50}{9})$, $\tfrac{95}{9}$ | $(1, 6)$, 10 |
-| 2013 1st partial, 2.1, p34–35 | see [[#Putting it together]] | $x_1$ | $(\tfrac{19}{4}, \tfrac{41}{12})$, $\tfrac{245}{6}$ | $(3, 4)$ and $(4, 3)$, 35 |
+| 2013 1st partial, 2.1, p34–35 | see [[l10-branch-and-bound#Putting it together]] | $x_1$ | $(\tfrac{19}{4}, \tfrac{41}{12})$, $\tfrac{245}{6}$ | $(3, 4)$ and $(4, 3)$, 35 |
 | Jan 2014 re-do, 2.1, p49–50 | $5x_1 + 8x_2$; $x_1 + x_2 \le 6$, $5x_1 + 9x_2 \le 45$ | $x_2$ | $(\tfrac94, \tfrac{15}{4})$, $\tfrac{165}{4}$ | $(0, 5)$, 40 |
 | 2014 1st partial, 2.1, p61–62 | $6x_1 + 5x_2$; $3x_1 + 2x_2 \le 12$, $9x_1 + 11x_2 \le 45$ | $x_1$ | $(\tfrac{14}{5}, \tfrac95)$, $\tfrac{129}{5}$ | $(4, 0)$, 24 |
 | 2015 1st re-do, 2.1, p75 | $12x_1 + 10x_2$; $9x_1 + 6x_2 \le 36$, $9x_1 + 11x_2 \le 45$ | $x_1$ | $(\tfrac{14}{5}, \tfrac95)$, $\tfrac{258}{5}$ | $(4, 0)$, 48 (Claude; no official answer) |

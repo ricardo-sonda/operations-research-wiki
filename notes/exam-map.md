@@ -707,6 +707,12 @@ Counts are questions (sub-questions) of each type. 'Last seen' lists the three m
 | neigh | Knapsack neighbourhood: list neighbours, local optimum? | 0 | 6 | 6 / 6 / 11 | 2025-m2r, 2025-m2, 2024-m2r |
 | meta | Metaheuristic concepts (SA, TS, GA, Gray code, intensification/diversification) | 6 | 14 | 4 / 4 / 6.5 | 2025-m2r, 2024-m2r, 2023-m2r |
 
+### 3.2a Codes → patterns in `wiki/exam-patterns.md` (2026-12-06)
+
+P1 model, other · P2 logic (rules between binaries) · P3 logic (big-M switches, min-max: 2022-m1 Q4, 2022-m1r 1a–b, 2023-m1r Q5, 2024-m1r Q4, 2025-m1 1c, 2025-m1r Q3) · P4 intvar · P5 lptheory · P6 dp · P7 lpgraph · P8 bb · P9 cut · P10 sp · P11 maxflow · P12 bounds, nettheory · P13 assign, transp, mst · P14 dom · P15 supp, achv (MCQ) · P16 moknap, monet, mosp (MCQ) · P17 neigh · P18 constr, meta. Retired: R1 gomory · R2 prep · R3 mcnf and full transportation/Hungarian runs · R4 molp and full monet/mosp runs · R5 essays (achv, supp, meta) and CPLEX questions.
+
+Correction: 2025-m2 Q2 (p284) and 2025-m2r Q9 (p300) have handwritten official answers; p288 and p296 probably do too. Look at the page images.
+
 ### 3.3 What the MAPs ask (2022–2025, 16 papers incl. re-dos)
 
 Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = networks + multi-objective + heuristics), counted over all 16 MAP papers (the cut questions in the 2022 and 2024 MAP 2s count under MAP 1 topics). Ranked by number of papers, then points.

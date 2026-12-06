@@ -99,7 +99,7 @@ Look at the two halves. The bottom row didn't change, and every entry is $\ge 0$
 > [!question]- Check yourself: add $x_2 \le 2$ instead of $x_1 + 2x_2 \le 8$
 > The old optimum has $x_2 = 3 > 2$, so it's cut off. With slack $x_5$: $x_5 = 2 - x_2 = 2 - (3 - x_4) = -1 + x_4$. The new row is $(0, 0, 0, -1, 1 \mid -1)$. Shortcut check: $(0, 1, 0, 0, 1 \mid 2) - 1 \times (0, 1, 0, 1, 0 \mid 3) = (0, 0, 0, -1, 1 \mid -1)$. ✓ And if the new constraint were $x_1 \le 4$? Then $3 \le 4$ holds, and the old optimum stays optimal.
 
-**How the MAP asks this:** not on its own. It's the first half of Exercise 9 ([[#Putting it together]]), and of every older exam question in sections 5 and 6.
+**How the MAP asks this:** not on its own. It's the first half of Exercise 9 ([[l06-dual-simplex-and-reoptimisation#Putting it together]]), and of every older exam question in sections 5 and 6.
 
 *Sources: [LPR p111–112], [W12 p74–75]*
 
@@ -207,7 +207,7 @@ Notice the 0 under the nonbasic $x_3$. As in Chapter 4, section 4, that signals 
 > [!question]- Check yourself: finish the $x_2 \le 2$ example from section 1
 > The new row is $(0, 0, 0, -1, 1 \mid -1)$. $x_5$ leaves. Only $x_4$ has a negative entry, with ratio $1/1 = 1$, so $x_4$ enters. After the pivot: $x_1$ row $(1, 0, 1, 0, -1 \mid 4)$, $x_2$ row $(0, 1, 0, 0, 1 \mid 2)$, $x_4$ row $(0, 0, 0, 1, -1 \mid 1)$, bottom row $(0, 0, 1, 0, 1 \mid 8)$. So $x = (4, 2)$ with $z = 8$, and this time the optimum is unique (the nonbasic $x_3$ and $x_5$ both have positive bottom-row entries).
 
-**How the MAP asks this:** the 2022 MAP 1 multiple choice pairs each simplex method with its situation (see [[#Practice]]). The 2012–2020 papers ask for the full pivot, as in section 6.
+**How the MAP asks this:** the 2022 MAP 1 multiple choice pairs each simplex method with its situation (see [[l06-dual-simplex-and-reoptimisation#Practice]]). The 2012–2020 papers ask for the full pivot, as in section 6.
 
 *Sources: [LPR p112, p114], [W12 p75, p77], [EXAMS p36]*
 
@@ -468,7 +468,7 @@ This is Exercises 9 and 10 of the Weeks 1–2 set, continuing Chapter 4's [[l04-
 ## Practice
 
 - **Warm-up:** the check questions in sections 1 and 3 (adding $x_2 \le 2$), and section 5's infeasible branch.
-- **Full run:** Exercises 9–10 in [[#Putting it together]] [W12 p101–102].
+- **Full run:** Exercises 9–10 in [[l06-dual-simplex-and-reoptimisation#Putting it together]] [W12 p101–102].
 - **Past MAP, multiple choice.** Besides October 2024 (section 2), two more papers ask the same idea:
 
 > [!question] Past MAP: October 2022, MAP 1, question II.1 (1.5 points)

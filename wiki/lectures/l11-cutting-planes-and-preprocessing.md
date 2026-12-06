@@ -74,7 +74,7 @@ Maximise $x_1 + 4x_2$ subject to $2x_1 + 3x_2 \le 11$ and $x_1 + x_2 \le 5$, $x_
 >
 > *Official answers:* (b) valid but not a cut; (c) $x_1 + x_2 \le 2$ and $x_1 \le 1$ [EXAMS p219–220]. *Why (Claude):* the integer points are $(0,0), (1,0), (0,1), (1,1), (0,2)$. The largest $-2x_1 + x_2$ among them is 2, at $(0,2)$, so it's valid. At the LP optimum it's $-\tfrac{10}{3} \le 2$, so it isn't a cut. The hull's corners are $(0,0), (1,0), (1,1), (0,2)$, which gives $x_1 \le 1$ and $x_1 + x_2 \le 2$.
 
-**How the MAP asks this:** "valid and/or a cut?" in three MAP papers and "the constraints of the convex hull are…" in four, since 2022, about 2 points each. See [[#Practice]].
+**How the MAP asks this:** "valid and/or a cut?" in three MAP papers and "the constraints of the convex hull are…" in four, since 2022, about 2 points each. See [[l11-cutting-planes-and-preprocessing#Practice]].
 
 *Sources: [W78 p36–39], [EXAMS p219–220, p231–232]*
 
@@ -112,7 +112,7 @@ Two practical notes. A $\ge$ constraint must first be multiplied by $-1$ to make
 >
 > **Answer: (a)**, with (c) also accepted (official) [EXAMS p220]. *Why (Claude):* combining gives $(-2 + 2)x_1 + (1 + \tfrac43)x_2 \le 2 + \tfrac{10}{3}$, that is $\tfrac73 x_2 \le \tfrac{16}{3}$, which is option (b), stopped after step 1. Rounding $\tfrac73$ down to 2 gives $2x_2 \le \tfrac{16}{3}$, and rounding the right side gives $2x_2 \le 5$. Option (c) follows by one more round (multiplier $\tfrac12$): $x_2 \le 2.5$, so $x_2 \le 2$.
 
-**How the MAP asks this:** "present a valid inequality and justify" (2.5 points in the November 2025 MAP 1 re-do), "which inequality does the procedure give with these multipliers?", or "what is the method used for?". See [[#Practice]].
+**How the MAP asks this:** "present a valid inequality and justify" (2.5 points in the November 2025 MAP 1 re-do), "which inequality does the procedure give with these multipliers?", or "what is the method used for?". See [[l11-cutting-planes-and-preprocessing#Practice]].
 
 *Sources: [W78 p40–43], [EXAMS p220, p274]*
 
@@ -213,7 +213,7 @@ One cut moves the LP optimum but rarely makes it integer. So you repeat: add a c
 >
 > *Answer (Claude):* it isn't feasible at all: $3 \cdot 2 - 5 \cdot 1 = 1 > 0$ breaks the first constraint. No integer point has $x_1 = 2$, which is why cut 3, $x_1 \le 1$, is valid.
 
-**How the MAP asks this:** not as a full run. MAP 1 asks for the LP optimum from a figure and then for one cut (see [[#Putting it together]]).
+**How the MAP asks this:** not as a full run. MAP 1 asks for the LP optimum from a figure and then for one cut (see [[l11-cutting-planes-and-preprocessing#Putting it together]]).
 
 *Sources: [W78 p49–57]*
 
@@ -258,7 +258,7 @@ The official handwritten answer has the same cut, the same entering and leaving 
 >
 > *Answer (Claude):* yes, $\hat b = \tfrac12$ is fractional. $f(-\tfrac12) = \tfrac12$ and $f(1) = 0$, so the cut is again $\tfrac12 s_1 \ge \tfrac12$, the same $x_1 + x_2 \le 3$.
 
-**How the MAP asks this:** it hasn't since the MAPs began. The same instance came back in the October 2019 partial and the January 2020 re-do [EXAMS p167], [EXAMS p179]; the other papers are in [[#Practice]].
+**How the MAP asks this:** it hasn't since the MAPs began. The same instance came back in the October 2019 partial and the January 2020 re-do [EXAMS p167], [EXAMS p179]; the other papers are in [[l11-cutting-planes-and-preprocessing#Practice]].
 
 *Sources: [EXAMS p141, p167, p179]*
 

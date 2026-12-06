@@ -189,7 +189,7 @@ When a state has two candidates, write both next to it and cross out the smaller
 > [!question]- Check yourself: if item 4 were worth 3 instead of 6, what would the labels of $4^4$, $4^5$ and $t$ be, and what's the new optimum?
 > Only the last layer changes. At $4^4$, skipping from $3^4$ gives 9 and taking from $3^0$ gives $0 + 3 = 3$, so $[3^4, 9]$. At $4^5$, skipping from $3^5$ gives 5 and taking from $3^1$ gives $5 + 3 = 8$, so $[3^1, 8]$. The best in the last layer is now 9, so $t$ gets $[4^4, 9]$. Tracing back, $t \leftarrow 4^4 \leftarrow 3^4 \leftarrow 2^3 \leftarrow 1^3 \leftarrow s$: take items 1 and 3, weight 4, value 9.
 
-**How the MAP asks this:** four MAP 1s asked for one label, such as "what is the label of state $4^4$?", with four [predecessor, value] options [EXAMS p215, p227, p239, p244]. All four are in [[#Practice]].
+**How the MAP asks this:** four MAP 1s asked for one label, such as "what is the label of state $4^4$?", with four [predecessor, value] options [EXAMS p215, p227, p239, p244]. All four are in [[l09-knapsack-and-dynamic-programming#Practice]].
 
 *Sources: [W56 p23–24]*
 
@@ -246,7 +246,7 @@ Option (c) has the largest value. Way 1 confirms that 22 is the best of all choi
 >
 > *Source: [EXAMS p277, p279]*
 
-**How the MAP asks this:** four MAP 1s asked "which path is optimal?" [EXAMS p259, p264, p279, p291]. The two from 2024 are in [[#Practice]].
+**How the MAP asks this:** four MAP 1s asked "which path is optimal?" [EXAMS p259, p264, p279, p291]. The two from 2024 are in [[l09-knapsack-and-dynamic-programming#Practice]].
 
 *Sources: [EXAMS p289, p291–292]*
 
@@ -277,7 +277,7 @@ The capacity is 5, and the items are already sorted by ratio.
 - **Greedy.** Item 1 fits (2 used). Item 2 would need $2 + 4 = 6 > 5$, so stop. Solution $(1, 0, 0, 0, 0)$, value 8.
 - **Improved greedy.** Skip item 2 and go on. Item 3 fits (3 used). Item 4 would need $3 + 3 = 6$ and item 5 would need $3 + 5 = 8$, so both are skipped. Solution $(1, 0, 1, 0, 0)$, value 10.
 
-Neither is optimal. The best choice is items 1 and 4, which fill the bag exactly ($2 + 3 = 5$) for a value of 13; [[#Putting it together]] finds it by dynamic programming. The improved version took item 3 because it fit, and that one unit is exactly what later blocks item 4.
+Neither is optimal. The best choice is items 1 and 4, which fill the bag exactly ($2 + 3 = 5$) for a value of 13; [[l09-knapsack-and-dynamic-programming#Putting it together]] finds it by dynamic programming. The improved version took item 3 because it fit, and that one unit is exactly what later blocks item 4.
 
 **What just happened.** Greedy is fast and often decent, but it never undoes an early choice, so it can miss the optimum. That's the difference between a heuristic and the exact methods of sections 1–3.
 
@@ -346,7 +346,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 ## Practice
 
 - **Warm-up:** the check questions in sections 1–5.
-- **Exercise sheet, exercise 1.** Part (a) is solved in [[#Putting it together]]; parts (b) and (c) are below. Exercise 2 solves the same three instances by branch-and-bound, in [[l10-branch-and-bound|Chapter 10]].
+- **Exercise sheet, exercise 1.** Part (a) is solved in [[l09-knapsack-and-dynamic-programming#Putting it together]]; parts (b) and (c) are below. Exercise 2 solves the same three instances by branch-and-bound, in [[l10-branch-and-bound|Chapter 10]].
 
 > [!question] Exercise 1(b) and 1(c)
 > (b) Maximise $17x_1 + 10x_2 + 25x_3 + 17x_4$ subject to $5x_1 + 3x_2 + 8x_3 + 7x_4 \le 12$, $x_j \in \{0, 1\}$.

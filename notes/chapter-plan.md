@@ -94,3 +94,16 @@ Map every paper in `raw/exams/All_Exams_2012_2026.pdf` (300 pages; pages 1–46,
 2. Per paper, per question: number, points, chapter number from §A6, a one-line description, and the official answer if readable (for multiple choice, the ticked letters).
 3. A summary: how often each chapter's topics appear, split 2012–2015 vs 2016–2026, plus a list of recurring question types.
 Method: header strips and contact sheets first (`raw/_extracted/exams/All_Exams_2012_2026/sheet-NN.png`, 6 pages each), then `tools/extract.py --page` / `--pick` only where you need to read details. Don't edit any wiki file; no git.
+
+## D. Practice layer (past papers, patterns, study plan), started 2026-12-06
+
+All 16 chapters exist. Writers of practice pages follow §A1–§A2, §A4–§A5 and §A7 with these changes:
+- **Read first:** `CLAUDE.md` §3–§9 (page templates in §7, triage in §8), `notes/exam-map.md` (every paper and question, with chapter tags, pattern codes and official answers), and `wiki/exam-patterns.md` once it exists. You may skim one or two chapters for voice; don't read all sixteen.
+- **Allowed edits:** only the files your brief names, plus your own figure script. In particular you may add links to your new pages in `wiki/exam-patterns.md` ("Past questions" lists) and in the "Practice" section of the chapters your questions belong to, if your brief says so. No git.
+- **Past-paper pages** (`wiki/practice/exams/<kind>-<date>.md`, e.g. `map1-redo-2025-11-05.md`, `partial1-2012-11-05.md`): the CLAUDE.md §7 template, one `## QN` section per question (use the paper's own numbering, e.g. `## I.2` or `## Q5`). Frontmatter `type: exam` per §6. Paraphrase every question, keep every number, never copy wording; redraw figures as tables, Mermaid or a short description (never embed scans). Read the official answers from the page images (ticked boxes, cover tables, handwriting: text extraction misses them). Then explain **why** each option is right or wrong. If a chapter already works the question in full, keep the page's answer short and link that chapter section (`[[l13-shortest-paths-and-max-flow#3. ...|Chapter 13 §3]]`) instead of re-deriving it. Recompute every number with an exact-fraction script. Label corrections and disagreements "Claude:". Use inline citations `[EXAMS pN]`.
+- **Top of each past-paper page:** a short abstract callout: date, kind, duration, points, what it covers, which questions are worth doing first, and a link to [[exam-patterns]].
+- **Length:** no prose-word target; tables and folded answers are fine. `tools/readability.py` applies to lecture pages only; still keep paragraphs short.
+- **Self-check:** §A5 items 1, 2 and 4 (numbers, sources, `tools/check_links.py`, `bash site/build.sh`). Skip the reader pass.
+- Scratch dir: `/private/tmp/claude-501/s/920182008847/scratchpad/<job>/`.
+
+Order: (1) `exam-patterns.md` + `study-plan.md` + `practice/index.md`; (2) the 2025 papers; (3) 2024; (4) 2023; (5) 2022 MAPs and the 2021/2022 exams; (6) the 2012–2020 open-question papers (format to be decided with Ricardo: full pages or a compact index).

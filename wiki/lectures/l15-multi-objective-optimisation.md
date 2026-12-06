@@ -174,7 +174,7 @@ Every $\bar c^2_j \ge 0$, so $x^3 = (3, 3)$ with $z^3 = (-12, 9)$ is optimal for
 > [!question]- Check yourself: at the optimum of objective 1, two candidates have $(\bar c^1_j, \bar c^2_j) = (4, -6)$ and $(1, -2)$. Which enters?
 > The second. Its ratio is $2/1 = 2$, against $6/4 = 1.5$, even though the first has the more negative $\bar c^2_j$.
 
-**How the MAP asks this:** the February 2022 exam asked for the entering rule as a multiple-choice question (largest ratio with respect to objective 2) [EXAMS p204–211]. The 2012–2020 papers asked for a full run, like the 2013 final in [[#Putting it together]].
+**How the MAP asks this:** the February 2022 exam asked for the entering rule as a multiple-choice question (largest ratio with respect to objective 2) [EXAMS p204–211]. The 2012–2020 papers asked for a full run, like the 2013 final in [[l15-multi-objective-optimisation#Putting it together]].
 
 *Sources: [W1112 p17–18], [MOEX p5–7]*
 
@@ -466,7 +466,7 @@ The older papers asked for a full bi-objective simplex run. January 2013 final, 
 - **October 2023 MAP 2, II.1–II.4:** [EXAMS p248–249] weighted-sum statements (ticked: it combines the objectives with weights; it finds supported vectors), then the check questions of sections 3, 2 and 6.
 - **The other 2022–2024 MAP 2s:** they repeat these types plus knapsack labels [EXAMS p218–223, p230–235, p251–255, p266–276].
 - **Exercises 12–16 (no official solutions):** efficient solutions of three bi-objective knapsacks, their criterion-space picture, their dynamic programming, then weights and ε-constraint runs for two bi-objective LPs [EXR p8].
-- **Older open questions with official answers:** the 2013 final in [[#Putting it together]]; another bi-objective simplex run starting from $z_2$ [MOEX p6–7]; efficient sets of bi-objective LPs drawn by hand [MOEX p1–4]; bi-objective network simplex runs [MOEX p8–12].
+- **Older open questions with official answers:** the 2013 final in [[l15-multi-objective-optimisation#Putting it together]]; another bi-objective simplex run starting from $z_2$ [MOEX p6–7]; efficient sets of bi-objective LPs drawn by hand [MOEX p1–4]; bi-objective network simplex runs [MOEX p8–12].
 
 ## Slide map
 

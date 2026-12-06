@@ -376,7 +376,7 @@ The total is $190 + 120 + 35 = 345$, as in the notes. Period 3's demand of 5 is 
 >
 > **Answer: (d).** *Why (Claude):* stock in plus this period's production equals this period's demand plus stock out. Option (b) cancels $s_t$ and says nothing about stock; (a) and (c) mix up the periods.
 
-**How the MAP asks this:** this question, and the whole October 2025 MAP 1 modelling group in [[#Putting it together]].
+**How the MAP asks this:** this question, and the whole October 2025 MAP 1 modelling group in [[l07-building-milp-models#Putting it together]].
 
 *Sources: [CPX p13–16], [CPXN p10–12]*
 
@@ -588,7 +588,7 @@ The MAPs since 2022 rarely ask about the course's other standard models, so lear
 >
 > *Source: [EXAMS p258]*
 
-**How the MAP asks this:** rarely since 2022; older papers asked for full models ([[#Practice]]).
+**How the MAP asks this:** rarely since 2022; older papers asked for full models ([[l07-building-milp-models#Practice]]).
 
 *Sources: [W12 p80–91], [W56 p3–18], [MILPN p1–5], [RES p6]*
 
@@ -678,13 +678,13 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 
 | Paper | Story | Where it's taught |
 |---|---|---|
-| October 2022 MAP 1, Q1 and Q4 | Sudoku; makespan | [[#2. Feasibility problems when any objective works\|Section 2]] (worked), [[#7. One machine, many jobs scheduling\|section 7]] |
-| November 2022 re-do, Q1 and Q5 | Contiguous sequence (parts a–b are [[l08-modelling-tricks\|Chapter 8]]); TSP | Section 2, [[#6. Tours the travelling salesperson\|section 6]] (worked) |
-| October 2023 MAP 1, Q1, Q4, Q5 | Cutting stock; knapsack; just in time | [[#8. Cutting stock count patterns, not cuts\|Section 8]] (worked), sections 3 and 7 |
-| November 2023 re-do, Q1 and Q5 | Multiple knapsack with copies; sequencing big-M | [[#3. Knapsacks items, capacities and copies\|Section 3]] (worked), section 7 |
-| October 2024 MAP 1, Q1, Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[#4. Location open sites, then serve customers\|Section 4]], [[#5. Planning over time lot-sizing\|section 5]], [[#9. The rest of the catalogue\|section 9]] (all worked) |
+| October 2022 MAP 1, Q1 and Q4 | Sudoku; makespan | [[l07-building-milp-models#2. Feasibility problems when any objective works\|Section 2]] (worked), [[l07-building-milp-models#7. One machine, many jobs scheduling\|section 7]] |
+| November 2022 re-do, Q1 and Q5 | Contiguous sequence (parts a–b are [[l08-modelling-tricks\|Chapter 8]]); TSP | Section 2, [[l07-building-milp-models#6. Tours the travelling salesperson\|section 6]] (worked) |
+| October 2023 MAP 1, Q1, Q4, Q5 | Cutting stock; knapsack; just in time | [[l07-building-milp-models#8. Cutting stock count patterns, not cuts\|Section 8]] (worked), sections 3 and 7 |
+| November 2023 re-do, Q1 and Q5 | Multiple knapsack with copies; sequencing big-M | [[l07-building-milp-models#3. Knapsacks items, capacities and copies\|Section 3]] (worked), section 7 |
+| October 2024 MAP 1, Q1, Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[l07-building-milp-models#4. Location open sites, then serve customers\|Section 4]], [[l07-building-milp-models#5. Planning over time lot-sizing\|section 5]], [[l07-building-milp-models#9. The rest of the catalogue\|section 9]] (all worked) |
 | November 2024 re-do, Q1, Q4, Q5 | Generalised assignment; sequencing big-M; TSP | Section 3 (worked), sections 7 and 6 |
-| October 2025 MAP 1, Q1 | Lot-sizing with setups and capacity | [[#Putting it together]] (worked) |
+| October 2025 MAP 1, Q1 | Lot-sizing with setups and capacity | [[l07-building-milp-models#Putting it together]] (worked) |
 | November 2025 re-do, Q1 | Wi-Fi set covering | [[l01-how-or-works#3. The three parts of every model\|Chapter 1, section 3]] (worked) |
 
 - **Older open questions:** write the full model, then compare it with the handwritten answer.

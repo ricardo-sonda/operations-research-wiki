@@ -591,7 +591,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 |---|---|---|
 | 2012 1st partial, Q2.1, p3–4 | max $5x_1 + 4x_2$; $3x_1 + 4x_2 \le 11$ | $(\tfrac{11}{3}, 0)$, $z = \tfrac{55}{3}$ (official) |
 | 2013 final, Q2.1, p19–20 | max $x_1 + 1.5x_2$; $2x_1 + x_2 \le 10$, $1.5x_1 + 3x_2 \le 20$ | $(\tfrac{20}{9}, \tfrac{50}{9}) \approx (2.22, 5.56)$, $z = \tfrac{95}{9} \approx 10.56$ (official) |
-| 2013 1st partial, Q2.1, p34–35 | see [[#Putting it together]] | $(\tfrac{19}{4}, \tfrac{41}{12})$, $z = \tfrac{245}{6}$ (official) |
+| 2013 1st partial, Q2.1, p34–35 | see [[l02-lp-models-and-graphical-method#Putting it together]] | $(\tfrac{19}{4}, \tfrac{41}{12})$, $z = \tfrac{245}{6}$ (official) |
 | 2015 1st re-do, Q2.1, p75 | see the CPLEX check question in section 9 | $(2.8, 1.8)$, $z = 51.6$ (Claude, no official answer) |
 | 2025 MAP 1 re-do, Q7, p293 | see section 8 | $(\tfrac73, 0)$, $z = 7$, given in the paper's tree; the whole edge to $(\tfrac32, \tfrac54)$ ties |
 

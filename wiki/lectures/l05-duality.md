@@ -514,7 +514,7 @@ Tasks: (1) solve it graphically; (2) write the dual; (3) find the optimal dual s
 
 ## Practice
 
-- **Exercise R1, parts (a)–(e):** for each part, write the dual and find the dual solution with complementary slackness [EXR p1]. Part (a) is worked in [[#Putting it together exercise R1(a)|Putting it together]]; the other parts appear in the check questions.
+- **Exercise R1, parts (a)–(e):** for each part, write the dual and find the dual solution with complementary slackness [EXR p1]. Part (a) is worked in [[l05-duality#Putting it together exercise R1(a)|Putting it together]]; the other parts appear in the check questions.
 
 > [!success]- Official answers to R1, for checking
 >
@@ -532,7 +532,7 @@ Tasks: (1) solve it graphically; (2) write the dual; (3) find the optimal dual s
 
 - **Exercises 7 and 8:** from the Weeks 1–2 set, the general dual (section 2) and Exercise 6's dual solution (section 6).
 - **The slides' dual simplex follow-up questions:** section 5's first check question.
-- **Past MAP multiple choice (official answers on this page):** [[#3. Weak and strong duality|section 3]] (October 2023 II.1, November 2023 re-do II.1), [[#4. The four possible outcomes|section 4]] (October 2025 Q4), [[#5. Complementary slackness the dual solution for free|section 5]] (November 2022 re-do II.1), [[#6. Reading the dual solution from the optimal tableau|section 6]] (November 2024 re-do II.1).
+- **Past MAP multiple choice (official answers on this page):** [[l05-duality#3. Weak and strong duality|section 3]] (October 2023 II.1, November 2023 re-do II.1), [[l05-duality#4. The four possible outcomes|section 4]] (October 2025 Q4), [[l05-duality#5. Complementary slackness the dual solution for free|section 5]] (November 2022 re-do II.1), [[l05-duality#6. Reading the dual solution from the optimal tableau|section 6]] (November 2024 re-do II.1).
 - **Older open questions:** the transportation and assignment duals of section 2's MAP line [EXAMS p169], [EXAMS p181]. Try them after Chapter 14.
 
 ## Slide map

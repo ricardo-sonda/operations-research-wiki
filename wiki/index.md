@@ -24,6 +24,9 @@ A self-study wiki that replaces the IST course *Intermediate Operations Research
 ## Start here
 
 - **[[lectures/index|Chapters]]**: the course taught from scratch, one chapter per teaching unit. You've never had linear programming, so the first chapters build it up step by step.
+- **[[study-plan|Study plan]]**: what to learn first, how many hours, and a calendar up to the re-dos on 27 January.
+- **[[exam-patterns|Exam patterns]]**: the question types every MAP repeats, and how to attack each one.
+- **[[practice/index|Practice]]**: every past paper since 2012, mapped to the chapters.
 
 ## Housekeeping
 

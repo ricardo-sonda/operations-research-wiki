@@ -38,7 +38,7 @@ Every `[KEY pN]` citation in this wiki points to a course file listed here. `pN`
 
 ## Past papers (`raw/exams/All_Exams_2012_2026.pdf`, key EXAMS)
 
-All past papers are in one 300-page compilation, cited as `[EXAMS pN]`. Papers identified so far:
+All past papers are in one 300-page compilation, cited as `[EXAMS pN]`. The full list of all 45 papers, with what each covers, is on [[practice/index|the practice page]]. The main ones:
 
 | Pages | Paper | Format |
 |---|---|---|

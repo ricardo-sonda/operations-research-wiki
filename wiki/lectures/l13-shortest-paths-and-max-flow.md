@@ -391,7 +391,7 @@ Try it on paper first.
 
 **Maximum flow and minimum cut.**
 
-- October 2025 MAP 2, question 2: [[#Putting it together]]. November 2025 re-do, question 1: section 5.
+- October 2025 MAP 2, question 2: [[l13-shortest-paths-and-max-flow#Putting it together]]. November 2025 re-do, question 1: section 5.
 - November 2024 MAP 2 re-do, question II.3 (2.5 points): write all the arcs of the minimum cut from 1 to 6, with capacities (1, 2) 3, (1, 3) 4, (3, 2) 1, (2, 4) 1, (3, 4) 1, (3, 5) 2, (4, 5) 3, (4, 6) 5, (5, 6) 4.
 
 > [!success]- Official answer

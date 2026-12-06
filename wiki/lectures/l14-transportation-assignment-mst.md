@@ -165,7 +165,7 @@ In iteration 4, $\bar c_{11} = -2$, $\bar c_{22} = -1$, $\bar c_{31} = -6$, $\ba
 > [!question]- Check yourself: in the optimal table ($u = (0, 1, -2)$, $v = (5, 5, 4)$), for which costs $c_{33}$ would the plan stop being optimal?
 > $\bar c_{33} = -2 + 4 - c_{33} = 2 - c_{33}$, which turns positive when $c_{33} < 2$ (Claude).
 
-**How the MAP asks this:** the November 2023 re-do (1.5 points) asked why one multiplier can be fixed: one primal constraint is a linear combination of the others [EXAMS p253]. The February 2022 exam asked what the method rests on: duality. The older papers (2014–2017, 3.5–4.5 points) asked for full iterations, as in [[#Putting it together]].
+**How the MAP asks this:** the November 2023 re-do (1.5 points) asked why one multiplier can be fixed: one primal constraint is a linear combination of the others [EXAMS p253]. The February 2022 exam asked what the method rests on: duality. The older papers (2014–2017, 3.5–4.5 points) asked for full iterations, as in [[l14-transportation-assignment-mst#Putting it together]].
 
 *Sources: [W910 p50–52], [EXAMS p253]*
 
@@ -464,7 +464,7 @@ Try it on paper first.
 - December 2012 partial 2.1: rows (90, 75, 75, 80), (35, 85, 55, 65), (125, 95, 90, 105), (45, 110, 95, 115). Typed answer (1, 2), (2, 4), (3, 3), (4, 1), cost 275, after two rounds of step 4 [EXAMS p11]. Claude: (1, 4), (2, 3), (3, 2), (4, 1) also costs 275.
 - Handwritten runs: December 2014 partial 2.2 (cost 30), January 2016 re-do 2.2 (680), December 2016 partial 2.1 (222). January 2015 re-do 2.2 is unbalanced, with no official answer (Claude: add a dummy column of zeros, and a big cost $M$ for the forbidden pairing) [EXAMS p67–72, p81–88, p108–115, p122–127].
 
-**Transportation.** January 2014 re-do 2.2: [[#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: November 2023 re-do I.4 (section 2), February 2022 exam III.2 [EXAMS p204–211].
+**Transportation.** January 2014 re-do 2.2: [[l14-transportation-assignment-mst#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: November 2023 re-do I.4 (section 2), February 2022 exam III.2 [EXAMS p204–211].
 
 **Negative cycles (older papers).** December 2013 partial 2.1 (section 4). December 2014 partial 2.1: first cycle $(6, 3), (3, 2), (2, 6)$ of cost $-17$, $\Delta = 2$, cost 407 → 373 [EXAMS p67–72]. January 2016 re-do 2.1: not optimal, cycle $(4, 2), (2, 3), (3, 4)$ of cost $-7$ [EXAMS p108–115].
 
