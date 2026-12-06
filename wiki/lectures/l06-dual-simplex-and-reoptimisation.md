@@ -469,7 +469,7 @@ This is Exercises 9 and 10 of the Weeks 1–2 set, continuing Chapter 4's [[l04-
 
 - **Warm-up:** the check questions in sections 1 and 3 (adding $x_2 \le 2$), and section 5's infeasible branch.
 - **Full run:** Exercises 9–10 in [[l06-dual-simplex-and-reoptimisation#Putting it together]] [W12 p101–102].
-- **Past MAP, multiple choice.** Besides [[map1-2024-10-04#II.1|October 2024]] (section 2), two more papers ask the same idea:
+- **Past MAP, multiple choice.** Besides [[map1-2024-10-04#II.1|October 2024]] (section 2), two more papers ask the same idea (paper page: [[map1-2022-10-17#II.1|October 2022]]):
 
 > [!question] Past MAP: October 2022, MAP 1, question II.1 (1.5 points)
 > Which statements about linear programming are correct? (a) The primal simplex is used when the solution is feasible but not optimal. (b) The dual simplex is used when the solution is feasible but not optimal. (c) The primal simplex is used when the solution is optimal but not feasible. (d) The dual simplex is used when the solution is optimal but not feasible.

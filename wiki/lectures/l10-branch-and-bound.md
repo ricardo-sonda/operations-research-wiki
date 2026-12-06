@@ -508,11 +508,11 @@ $$
 
 ### Past MAPs: what happens to this subproblem?
 
-Every question is two-variable, drawn, with the tree state given. Sections 4 and 7 worked the 2022 MAP 1 root box and both 2025 papers (paper pages: [[map1-2025-10-03#Q7a|October 2025]], [[map1-redo-2025-11-05#Q7a|November 2025 re-do]]); here are the rest. Each maximises, with $x_1, x_2$ non-negative integers.
+Every question is two-variable, drawn, with the tree state given. Sections 4 and 7 worked the 2022 MAP 1 root box and both 2025 papers (paper pages: [[map1-2022-10-17#II.3b|October 2022]], [[map1-2025-10-03#Q7a|October 2025]], [[map1-redo-2025-11-05#Q7a|November 2025 re-do]]); here are the rest. Each maximises, with $x_1, x_2$ non-negative integers.
 
 | MAP, question, page | Objective; constraints | Root LP optimum | Subproblems asked |
 |---|---|---|---|
-| 2022 MAP 1 re-do, II.3, p228 | $x_1 + 8x_2$; $2x_1 + x_2 \le 4$, $x_1 + 2x_2 \le 3$ | $(0, \tfrac32)$, $z = 12$ | $x_2 \le 1$; $x_2 \ge 2$ |
+| [[map1-redo-2022-11-14#II.3a\|2022 MAP 1 re-do]], II.3, p228 | $x_1 + 8x_2$; $2x_1 + x_2 \le 4$, $x_1 + 2x_2 \le 3$ | $(0, \tfrac32)$, $z = 12$ | $x_2 \le 1$; $x_2 \ge 2$ |
 | [[map1-redo-2023-11-06#II.3a\|2023 MAP 1 re-do]], II.3, p245 | $x_1 + 4x_2$; $2x_1 + 3x_2 \le 11$, $x_1 + x_2 \le 5$ | $(0, \tfrac{11}{3})$, $z = \tfrac{44}{3}$ | $x_2 \le 3$; $x_2 \ge 4$ |
 | [[map1-2024-10-04#II.3a\|2024 MAP 1]], II.3, p260 | section 7's check question | $(\tfrac94, \tfrac32)$, $z = \tfrac{39}{4}$ | $x_1 \le 2$; $x_1 \ge 3$ |
 | [[map1-redo-2024-11-06#II.3a\|2024 MAP 1 re-do]], II.3, p265 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ | $x_2 \le 0$; $x_2 \ge 2$ |

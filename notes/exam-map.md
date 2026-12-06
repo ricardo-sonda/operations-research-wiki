@@ -39,9 +39,9 @@ Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. 
 | 27 | 2020-r2 | 181–185 | 2020-01-20 | 2nd re-do | 1h15 | open | handwritten/pointers | Section II shows only 2.2 |
 | 28 | 2021-exam | 186–203 | 2021-11-25 | exam (versions A pp186–191, B pp192–197, C pp198–203) | 1h15 | MCQ + 1 open | ticked boxes + handwritten | Same questions in A/B/C with permuted options; mapped from Version C (the only one with the I.1 answer) |
 | 29 | 2022-exam | 204–211 | 2022-02-23 | exam ("Part 1", Version A) | 1h | MCQ + 1 open | ticked boxes + handwritten |  |
-| 30 | 2022-m1 | 212–217 | 2022-10-17 | MAP 1 | 30m | MCQ + short | ticked boxes |  |
+| 30 | 2022-m1 | 212–217 | 2022-10-17 | MAP 1 | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 31 | 2022-m2 | 218–223 | 2022-10-31 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' (cuts) group |
-| 32 | 2022-m1r | 224–229 | 2022-11-14 | MAP 1 re-do | 30m | MCQ + short | ticked boxes |  |
+| 32 | 2022-m1r | 224–229 | 2022-11-14 | MAP 1 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 33 | 2022-m2r | 230–235 | 2022-11-14 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 34 | 2023-m1 | 236–240 | 2023-10-11 | MAP 1 | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 35 | 2023-m1r | 241–245 | 2023-11-06 | MAP 1 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |

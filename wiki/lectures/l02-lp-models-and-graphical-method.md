@@ -575,7 +575,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 
 | MAP, question, page | Points | Objective; constraints | LP-relaxation optimum |
 |---|---|---|---|
-| 2022 MAP 1, II.3a, p216 | 1.5 | $x_1 + 8x_2$; $2x_1 + x_2 \le 4$, $x_1 + 2x_2 \le 3$ | $(0, \tfrac32)$, $z = 12$ (official) |
+| [[map1-2022-10-17#II.3a\|2022 MAP 1, II.3a]], p216 | 1.5 | $x_1 + 8x_2$; $2x_1 + x_2 \le 4$, $x_1 + 2x_2 \le 3$ | $(0, \tfrac32)$, $z = 12$ (official) |
 | 2022 MAP 2, I.1a, p219 | 1 | $4x_1 + x_2$; $3x_1 + 2x_2 \le 5$, $x_1 + x_2 \le 2$ | $(\tfrac53, 0)$, $z = \tfrac{20}{3}$ (official) |
 | 2022 MAP 2 re-do, I.1a, p231 | 1 | $x_1 + 4x_2$; $2x_1 + 3x_2 \le 11$, $x_1 + x_2 \le 5$ | $(0, \tfrac{11}{3})$, $z = \tfrac{44}{3}$ (official) |
 | [[map2-2024-10-22#I.1a\|2024 MAP 2, I.1a]], p267 | 1 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |

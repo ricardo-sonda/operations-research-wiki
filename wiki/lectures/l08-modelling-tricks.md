@@ -541,8 +541,8 @@ This is the form of the official answer to the 2015 question. Claude checked it 
 
 | Paper | Item | Where it's taught |
 |---|---|---|
-| October 2022 MAP 1, Q2, Q3, Q5 | binary expansion; at most $k$; CNF rules | [[l08-modelling-tricks#3. Integer and discrete values from binaries\|Section 3]], [[l08-modelling-tricks#1. Rules between yes/no decisions\|section 1]] |
-| November 2022 re-do, Q1a–b, Q2, Q4 | consecutive ones with big-M; $xyz$; "$k$ if $i$ and $j$" | [[l08-modelling-tricks#4. Big-M: switching a constraint on and off\|Section 4]] (worked), [[l08-modelling-tricks#2. Products of binary variables\|section 2]], section 1 (worked) |
+| [[map1-2022-10-17\|October 2022 MAP 1]], Q2, Q3, Q5 | binary expansion; at most $k$; CNF rules | [[l08-modelling-tricks#3. Integer and discrete values from binaries\|Section 3]], [[l08-modelling-tricks#1. Rules between yes/no decisions\|section 1]] |
+| [[map1-redo-2022-11-14\|November 2022 re-do]], Q1a–b, Q2, Q4 | consecutive ones with big-M; $xyz$; "$k$ if $i$ and $j$" | [[l08-modelling-tricks#4. Big-M: switching a constraint on and off\|Section 4]] (worked), [[l08-modelling-tricks#2. Products of binary variables\|section 2]], section 1 (worked) |
 | [[map1-2023-10-11\|October 2023 MAP 1]], Q2, Q3 | product of $n$ binaries; $z = 0$ if $x = y = 0$ | Section 2 (worked) |
 | [[map1-redo-2023-11-06\|November 2023 re-do]], Q2, Q3, Q4 | $z = 1$ if $x = y = 1$; $x \in \{2, 3, 4, 7\}$; at most $k$ | Sections 2, 3 (worked) and 1 |
 | [[map1-2024-10-04\|October 2024 MAP 1]], Q2, Q3 | $[0, 2] \cup [4, 7.5]$; exactly $k$ | Section 3 (worked), section 1 |

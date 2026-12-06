@@ -64,8 +64,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2024-10-04#Q1a|2024 MAP 1 Q1a]]–[[map1-2024-10-04#Q1c|c]]: capacitated facility location [EXAMS p257]; [[map1-2024-10-04#Q4|Q4]]: lot-sizing inventory balance [EXAMS p258]
 - [[map1-redo-2023-11-06#Q1a|2023 MAP 1 re-do Q1a]]–[[map1-redo-2023-11-06#Q1c|c]]: multiple knapsack with copies; (c) explain why a constraint is needed [EXAMS p242]
 - [[map1-2023-10-11#Q1a|2023 MAP 1 Q1a]]–[[map1-2023-10-11#Q1c|c]]: cutting stock [EXAMS p237]; [[map1-2023-10-11#Q4|Q4]]: pick the knapsack model; [[map1-2023-10-11#Q5|Q5]]: just-in-time earliness and tardiness [EXAMS p238]
-- 2022 MAP 1 re-do Q1c: "any objective works?" for the contiguous-ones problem [EXAMS p225]; Q3: parts of a decision-making process; Q5: TSP and subtour statements [EXAMS p226]
-- 2022 MAP 1 Q1a–c: Sudoku [EXAMS p213]
+- [[map1-redo-2022-11-14#Q1c|2022 MAP 1 re-do Q1c]]: "any objective works?" for the contiguous-ones problem [EXAMS p225]; [[map1-redo-2022-11-14#Q3|Q3]]: parts of a decision-making process; [[map1-redo-2022-11-14#Q5|Q5]]: TSP and subtour statements [EXAMS p226]
+- [[map1-2022-10-17#Q1a|2022 MAP 1 Q1a]]–[[map1-2022-10-17#Q1c|c]]: Sudoku [EXAMS p213]
 - Older papers asked for whole models: see [[l07-building-milp-models#Practice|Chapter 7's practice list]].
 
 ## P2 Rules between binary variables
@@ -94,8 +94,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2024-10-04#Q3|2024 MAP 1 Q3]]: exactly $k$ of $n$; [[map1-2024-10-04#Q5|Q5]]: purpose of the satisfiability problem [EXAMS p258]
 - [[map1-redo-2023-11-06#Q2|2023 MAP 1 re-do Q2]]: $z = 1$ if $x = y = 1$; [[map1-redo-2023-11-06#Q4|Q4]]: at most $k$ items [EXAMS p243]
 - [[map1-2023-10-11#Q2|2023 MAP 1 Q2]]: product of $n$ binaries; [[map1-2023-10-11#Q3|Q3]]: $z = 0$ if $x = y = 0$ [EXAMS p238]
-- 2022 MAP 1 re-do Q2: linearise $xyz$ [EXAMS p225]; Q4: item $k$ if items $i$ and $j$ [EXAMS p226]
-- 2022 MAP 1 Q3: at most $k$ items; Q5: CNF transformation rules [EXAMS p214]
+- [[map1-redo-2022-11-14#Q2|2022 MAP 1 re-do Q2]]: linearise $xyz$ [EXAMS p225]; [[map1-redo-2022-11-14#Q4|Q4]]: item $k$ if items $i$ and $j$ [EXAMS p226]
+- [[map1-2022-10-17#Q3|2022 MAP 1 Q3]]: at most $k$ items; [[map1-2022-10-17#Q5|Q5]]: CNF transformation rules [EXAMS p214]
 - Also in the February 2022 exam: product of $n$ binaries, and $xy$ via CNF [EXAMS p204–211].
 
 ## P3 Big-M switches and min-max
@@ -121,8 +121,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q1c|2025 MAP 1 Q1c]]: big-M link between production and setup, and the value of M [EXAMS p278]
 - [[map1-redo-2024-11-06#Q4|2024 MAP 1 re-do Q4]]: sequencing with setups, which big-M rows are correct [EXAMS p263]
 - [[map1-redo-2023-11-06#Q5|2023 MAP 1 re-do Q5]]: sequencing with setups [EXAMS p243]
-- 2022 MAP 1 re-do Q1a–b: $p$ contiguous ones, the auxiliary binaries and the big-M pair [EXAMS p225]
-- 2022 MAP 1 Q4: linearising the makespan [EXAMS p214]
+- [[map1-redo-2022-11-14#Q1a|2022 MAP 1 re-do Q1a]]–[[map1-redo-2022-11-14#Q1b|b]]: $p$ contiguous ones, the auxiliary binaries and the big-M pair [EXAMS p225]
+- [[map1-2022-10-17#Q4|2022 MAP 1 Q4]]: linearising the makespan [EXAMS p214]
 
 ## P4 Integer values from binaries
 
@@ -145,7 +145,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-redo-2024-11-06#Q2|2024 MAP 1 re-do Q2]]: what $x = y_1 + 2y_2 + \dots + 5y_5$ with $\sum y = 1$ is [EXAMS p263]
 - [[map1-2024-10-04#Q2|2024 MAP 1 Q2]]: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
 - [[map1-redo-2023-11-06#Q3|2023 MAP 1 re-do Q3]]: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
-- 2022 MAP 1 Q2: binary expansion of $0 \le x \le u$ [EXAMS p214]
+- [[map1-2022-10-17#Q2|2022 MAP 1 Q2]]: binary expansion of $0 \le x \le u$ [EXAMS p214]
 - Also: $x \in \{0, 1, 2, 3\}$ in the November 2021 exam [EXAMS p198–203].
 
 ## P5 LP theory statements
@@ -173,8 +173,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2024-10-04#II.1|2024 MAP 1 II.1]]: when a dual-simplex iteration is done [EXAMS p259]
 - [[map1-redo-2023-11-06#II.1|2023 MAP 1 re-do II.1]]: duality statements [EXAMS p244]
 - [[map1-2023-10-11#II.1|2023 MAP 1 II.1]]: weak and strong duality [EXAMS p239]
-- 2022 MAP 1 re-do II.1: what complementary slackness is used for [EXAMS p227]
-- 2022 MAP 1 II.1: primal against dual simplex [EXAMS p215]
+- [[map1-redo-2022-11-14#II.1|2022 MAP 1 re-do II.1]]: what complementary slackness is used for [EXAMS p227]
+- [[map1-2022-10-17#II.1|2022 MAP 1 II.1]]: primal against dual simplex [EXAMS p215]
 - Also: "when is the dual simplex used?" in the November 2021 exam [EXAMS p201].
 
 ## P6 Knapsack DP graph
@@ -201,8 +201,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2024-10-04#II.2|2024 MAP 1 II.2]]: optimal path [EXAMS p259]
 - [[map1-redo-2023-11-06#II.2|2023 MAP 1 re-do II.2]]: label of $t$ [EXAMS p244]
 - [[map1-2023-10-11#II.2|2023 MAP 1 II.2]]: label of $4^4$ [EXAMS p239]
-- 2022 MAP 1 re-do II.2: label of $4^4$ [EXAMS p227]
-- 2022 MAP 1 II.2: label of $4^3$ [EXAMS p215]
+- [[map1-redo-2022-11-14#II.2|2022 MAP 1 re-do II.2]]: label of $4^4$ [EXAMS p227]
+- [[map1-2022-10-17#II.2|2022 MAP 1 II.2]]: label of $4^3$ [EXAMS p215]
 - Older full solves: [[l09-knapsack-and-dynamic-programming#Practice|Chapter 9's practice list]].
 
 ## P7 LP optimum from a drawing
@@ -229,7 +229,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-2024-10-22#I.1a|2024 MAP 2 I.1a]] [EXAMS p267]
 - 2022 MAP 2 re-do I.1a [EXAMS p231]
 - 2022 MAP 2 I.1a [EXAMS p219]
-- 2022 MAP 1 II.3a [EXAMS p216]
+- [[map1-2022-10-17#II.3a|2022 MAP 1 II.3a]] [EXAMS p216]
 
 ## P8 Branch-and-bound subproblems
 
@@ -256,8 +256,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-redo-2024-11-06#II.3a|2024 MAP 1 re-do II.3a]]–[[map1-redo-2024-11-06#II.3b|b]] [EXAMS p265]
 - [[map1-2024-10-04#II.3a|2024 MAP 1 II.3a]]–[[map1-2024-10-04#II.3b|b]] [EXAMS p260]
 - [[map1-redo-2023-11-06#II.3a|2023 MAP 1 re-do II.3a]]–[[map1-redo-2023-11-06#II.3b|b]] [EXAMS p245]
-- 2022 MAP 1 re-do II.3a–b [EXAMS p228]
-- 2022 MAP 1 II.3b: fill in the root node's box [EXAMS p216]
+- [[map1-redo-2022-11-14#II.3a|2022 MAP 1 re-do II.3a]]–[[map1-redo-2022-11-14#II.3b|b]] [EXAMS p228]
+- [[map1-2022-10-17#II.3b|2022 MAP 1 II.3b]]: fill in the root node's box [EXAMS p216]
 - Older papers drew the whole tree: [[l10-branch-and-bound#Practice|Chapter 10's practice list]].
 
 ## P9 Valid inequalities and cuts

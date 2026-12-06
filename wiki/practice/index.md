@@ -35,9 +35,9 @@ Multiple choice with tick boxes (in 2025, letters copied into a table on the cov
 | 25 Oct 2023 | MAP 2 | 246–250 | ticked boxes, handwritten | [[map2-2023-10-25\|MAP 2 2023]] |
 | 11 Oct 2023 | MAP 1 | 236–240 | ticked boxes, handwritten | [[map1-2023-10-11\|MAP 1 2023]] |
 | 14 Nov 2022 | MAP 2 re-do (with a "solving MILP" group) | 230–235 | ticked boxes, handwritten | coming |
-| 14 Nov 2022 | MAP 1 re-do | 224–229 | ticked boxes | coming |
+| 14 Nov 2022 | MAP 1 re-do | 224–229 | ticked boxes, handwritten | [[map1-redo-2022-11-14\|MAP 1 re-do 2022]] |
 | 31 Oct 2022 | MAP 2 (with a "solving MILP" group, no heuristics) | 218–223 | ticked boxes, handwritten | coming |
-| 17 Oct 2022 | MAP 1 | 212–217 | ticked boxes | coming |
+| 17 Oct 2022 | MAP 1 | 212–217 | ticked boxes, handwritten | [[map1-2022-10-17\|MAP 1 2022]] |
 
 ## The single exams, 2021–2022
 
