@@ -448,7 +448,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 > [!question] Two full solves and a statement question
 > 1. December 2012 2nd partial, question 2.2 (3.5 points): values 9, 8, 5, 6; weights 1, 4, 2, 3; capacity 5.
 > 2. December 2015 2nd partial, question 2.2 (4 points): values 5, 6, 8, 9; weights 4, 1, 3, 3; capacity 5.
-> 3. February 2022 exam, question II.5 (1 point): when a knapsack is solved by dynamic programming, (a) the objects don't help to define the process, (b) the states of each layer are defined with the number of objects, (c) dynamic programming can't solve the problem, or (d) all are wrong?
+> 3. [[final-2022-02-23#II.5|February 2022 exam, question II.5]] (1 point): when a knapsack is solved by dynamic programming, (a) the objects don't help to define the process, (b) the states of each layer are defined with the number of objects, (c) dynamic programming can't solve the problem, or (d) all are wrong?
 
 > [!success]- Official answers
 >

@@ -550,6 +550,7 @@ This is the form of the official answer to the 2015 question. Claude checked it 
 | [[map1-2025-10-03\|October 2025 MAP 1]], Q1c, Q2, Q3 | $M = C$; integer by one switch per value; $y_1 \le y_2 + y_3$ | Sections 4, 3 and 1 (all worked) |
 | [[map1-redo-2025-11-05\|November 2025 re-do]], Q1c, Q2, Q3 | neighbour rule; $xyz$; a value for M | Sections 1, 2 and 4 (worked) |
 
+- **The 2021 and 2022 exams:** [[final-2021-11-25#II.1|November 2021]] II.1–II.3 (sections 3, 6 and 7) and [[final-2022-02-23#II.1|February 2022]] II.1–II.3 (sections 2 and 7), worked on the paper pages.
 - **Older open questions:** write the model, then compare with the official answer.
 
 | Paper | Question | Page in EXAMS |

@@ -66,6 +66,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2023-10-11#Q1a|2023 MAP 1 Q1a]]–[[map1-2023-10-11#Q1c|c]]: cutting stock [EXAMS p237]; [[map1-2023-10-11#Q4|Q4]]: pick the knapsack model; [[map1-2023-10-11#Q5|Q5]]: just-in-time earliness and tardiness [EXAMS p238]
 - [[map1-redo-2022-11-14#Q1c|2022 MAP 1 re-do Q1c]]: "any objective works?" for the contiguous-ones problem [EXAMS p225]; [[map1-redo-2022-11-14#Q3|Q3]]: parts of a decision-making process; [[map1-redo-2022-11-14#Q5|Q5]]: TSP and subtour statements [EXAMS p226]
 - [[map1-2022-10-17#Q1a|2022 MAP 1 Q1a]]–[[map1-2022-10-17#Q1c|c]]: Sudoku [EXAMS p213]
+- Also, written out in full: bin packing with a profit objective in the [[final-2021-11-25#I.1|November 2021 exam I.1]] [EXAMS p199]; capacitated location with a minimum throughput in the [[final-2022-02-23#I.1|February 2022 exam I.1]] [EXAMS p205]
 - Older papers asked for whole models: see [[l07-building-milp-models#Practice|Chapter 7's practice list]].
 
 ## P2 Rules between binary variables
@@ -96,7 +97,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2023-10-11#Q2|2023 MAP 1 Q2]]: product of $n$ binaries; [[map1-2023-10-11#Q3|Q3]]: $z = 0$ if $x = y = 0$ [EXAMS p238]
 - [[map1-redo-2022-11-14#Q2|2022 MAP 1 re-do Q2]]: linearise $xyz$ [EXAMS p225]; [[map1-redo-2022-11-14#Q4|Q4]]: item $k$ if items $i$ and $j$ [EXAMS p226]
 - [[map1-2022-10-17#Q3|2022 MAP 1 Q3]]: at most $k$ items; [[map1-2022-10-17#Q5|Q5]]: CNF transformation rules [EXAMS p214]
-- Also in the February 2022 exam: product of $n$ binaries, and $xy$ via CNF [EXAMS p204–211].
+- Also in the February 2022 exam: product of $n$ binaries ([[final-2022-02-23#II.1|II.1]]), and $xy$ via CNF ([[final-2022-02-23#II.2|II.2]]) [EXAMS p206].
 
 ## P3 Big-M switches and min-max
 
@@ -114,7 +115,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - M too small cuts off feasible points; the course's answers take the tightest safe value: the capacity $C$ in the lot-sizing link $x_t \le M y_t$, and $b + c$ in the 2025 re-do [EXAMS p278], [EXAMS p291].
 - $Z \ge C_j$, not $Z \le C_j$: minimising pushes $Z$ down onto the largest $C_j$ [EXAMS p214].
 - Sequencing options differ only in the sign of the M term or a missing $p_j$ or setup time. In 2024 two of the four rows were correct [EXAMS p263].
-- Older papers asked for absolute values ($|t| = \max\{t, -t\}$, [[l08-modelling-tricks#7. Absolute values|Chapter 8 §7]]) and min-min objectives. The November 2021 and February 2022 exams each had an L1-norm statement question, and 2021 one on min-min objectives [EXAMS p198–211].
+- Older papers asked for absolute values ($|t| = \max\{t, -t\}$, [[l08-modelling-tricks#7. Absolute values|Chapter 8 §7]]) and min-min objectives. The November 2021 and February 2022 exams each had an L1-norm statement question ([[final-2021-11-25#II.3|2021 II.3]], [[final-2022-02-23#II.3|2022 II.3]]), and 2021 one on min-min objectives ([[final-2021-11-25#II.2|2021 II.2]]) [EXAMS p200], [EXAMS p206].
 
 **Past questions:**
 - [[map1-redo-2025-11-05#Q3|2025 MAP 1 re-do Q3]]: suggest a value for M [EXAMS p291]
@@ -146,7 +147,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2024-10-04#Q2|2024 MAP 1 Q2]]: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
 - [[map1-redo-2023-11-06#Q3|2023 MAP 1 re-do Q3]]: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
 - [[map1-2022-10-17#Q2|2022 MAP 1 Q2]]: binary expansion of $0 \le x \le u$ [EXAMS p214]
-- Also: $x \in \{0, 1, 2, 3\}$ in the November 2021 exam [EXAMS p198–203].
+- Also: $x \in \{0, 1, 2, 3\}$ in the [[final-2021-11-25#II.1|November 2021 exam II.1]] [EXAMS p200].
 
 ## P5 LP theory statements
 
@@ -175,7 +176,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2023-10-11#II.1|2023 MAP 1 II.1]]: weak and strong duality [EXAMS p239]
 - [[map1-redo-2022-11-14#II.1|2022 MAP 1 re-do II.1]]: what complementary slackness is used for [EXAMS p227]
 - [[map1-2022-10-17#II.1|2022 MAP 1 II.1]]: primal against dual simplex [EXAMS p215]
-- Also: "when is the dual simplex used?" in the November 2021 exam [EXAMS p201].
+- Also: "when is the dual simplex used?" in the [[final-2021-11-25#II.5|November 2021 exam II.5]] [EXAMS p201].
 
 ## P6 Knapsack DP graph
 
@@ -203,6 +204,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2023-10-11#II.2|2023 MAP 1 II.2]]: label of $4^4$ [EXAMS p239]
 - [[map1-redo-2022-11-14#II.2|2022 MAP 1 re-do II.2]]: label of $4^4$ [EXAMS p227]
 - [[map1-2022-10-17#II.2|2022 MAP 1 II.2]]: label of $4^3$ [EXAMS p215]
+- Also: a statement question on the layers in the [[final-2022-02-23#II.5|February 2022 exam II.5]] [EXAMS p207]
 - Older full solves: [[l09-knapsack-and-dynamic-programming#Practice|Chapter 9's practice list]].
 
 ## P7 LP optimum from a drawing
@@ -287,7 +289,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2023-10-11#II.3a|2023 MAP 1 II.3a]]–[[map1-2023-10-11#II.3b|b]]: valid and/or a cut; convex hull [EXAMS p240]
 - [[map2-redo-2022-11-14#I.1b|2022 MAP 2 re-do I.1b]]: valid and/or a cut [EXAMS p231]; [[map2-redo-2022-11-14#I.1c|I.1c]]: convex hull [EXAMS p232]
 - [[map2-2022-10-31#I.1b|2022 MAP 2 I.1b]]: valid and/or a cut [EXAMS p219]; [[map2-2022-10-31#I.1c|I.1c]]: convex hull; [[map2-2022-10-31#I.1d|I.1d]]: Chvátal–Gomory with given multipliers [EXAMS p220]
-- Also: "what is a cut?" in the November 2021 exam [EXAMS p201]; "branch-and-bound plus cuts is called…" in the February 2022 exam ([[l11-cutting-planes-and-preprocessing#6. Branch-and-cut|Chapter 11 §6]]) [EXAMS p204–211].
+- Also: "what is a cut?" in the [[final-2021-11-25#II.4|November 2021 exam II.4]] [EXAMS p201]; "branch-and-bound plus cuts is called…" in the [[final-2022-02-23#II.4|February 2022 exam II.4]] ([[l11-cutting-planes-and-preprocessing#6. Branch-and-cut|Chapter 11 §6]]) [EXAMS p207].
 
 ## P10 Shortest-path labels
 
@@ -315,7 +317,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-2023-10-25#I.1|2023 MAP 2 I.1]]: label of node 6 [EXAMS p247]
 - [[map2-redo-2022-11-14#II.1|2022 MAP 2 re-do II.1]]: label of node 6 [EXAMS p232]
 - [[map2-2022-10-31#II.1|2022 MAP 2 II.1]]: label of node 6 [EXAMS p220]
-- Also: Bellman–Ford statements in the November 2021 exam, Dijkstra statements in the February 2022 exam [EXAMS p198–203], [EXAMS p208].
+- Also: Bellman–Ford statements in the [[final-2021-11-25#III.1|November 2021 exam III.1]], Dijkstra statements in the [[final-2022-02-23#III.3|February 2022 exam III.3]] [EXAMS p201], [EXAMS p208].
 
 ## P11 Maximum flow and minimum cut
 
@@ -340,7 +342,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-redo-2024-11-06#II.3|2024 MAP 2 re-do II.3]]: arcs of the minimum cut [EXAMS p275]
 - [[map2-2023-10-25#I.3|2023 MAP 2 I.3]]: value of the minimum cut [EXAMS p248]
 - [[map2-redo-2022-11-14#II.2|2022 MAP 2 re-do II.2]]: value of the minimum cut [EXAMS p232]
-- Also: Ford–Fulkerson statements in the February 2022 exam [EXAMS p207].
+- Also: Ford–Fulkerson statements in the [[final-2022-02-23#III.1|February 2022 exam III.1]] [EXAMS p207].
 
 ## P12 Feasible flow with bounds
 
@@ -395,7 +397,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-2024-10-22#II.2|2024 MAP 2 II.2]]: assignment, optimal value [EXAMS p268]
 - [[map2-redo-2023-11-06#I.3|2023 MAP 2 re-do I.3]]: assignment, optimal value; [[map2-redo-2023-11-06#I.4|I.4]]: why one multiplier can be fixed [EXAMS p253]
 - [[map2-2022-10-31#II.3|2022 MAP 2 II.3]]: minimum spanning tree cost [EXAMS p221]; [[map2-2022-10-31#II.4|II.4]]: adapt Kruskal to a maximum spanning tree [EXAMS p222]
-- Also: Hungarian and Kruskal statements in the November 2021 exam, Dantzig's method in the February 2022 exam [EXAMS p198–211].
+- Also: Hungarian and Kruskal statements in the November 2021 exam ([[final-2021-11-25#III.2|III.2]], [[final-2021-11-25#III.3|III.3]]), Dantzig's method in the [[final-2022-02-23#III.2|February 2022 exam III.2]] [EXAMS p201–202], [EXAMS p208].
 
 ## P14 Dominance and dominating cones
 
@@ -449,7 +451,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-2023-10-25#II.1|2023 MAP 2 II.1]]: weighted-sum statements [EXAMS p248]; [[map2-2023-10-25#II.4|II.4]]: which vectors are unsupported? [EXAMS p249]
 - [[map2-redo-2022-11-14#III.1|2022 MAP 2 re-do III.1]]: unsupported vectors and ε-constraint statements [EXAMS p233]
 - [[map2-2022-10-31#III.1|2022 MAP 2 III.1]]: which vectors are unsupported? [EXAMS p222]; [[map2-2022-10-31#III.3|III.3]]: ε-constraint statements [EXAMS p223]
-- Also: ε-constraint statements in the November 2021 exam, achievement functions in the February 2022 exam [EXAMS p186–211].
+- Also: ε-constraint statements in the [[final-2021-11-25#IV.2|November 2021 exam IV.2]], achievement functions in the [[final-2022-02-23#IV.2|February 2022 exam IV.2]] [EXAMS p202], [EXAMS p209].
 
 ## P16 Multi-objective labels and rules
 
@@ -473,7 +475,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-2024-10-22#III.2|2024 MAP 2 III.2]]: bi-objective network flow, which arc enters [EXAMS p270]; [[map2-2024-10-22#III.4|III.4]]: when a label becomes permanent [EXAMS p271]
 - [[map2-redo-2022-11-14#III.2|2022 MAP 2 re-do III.2]]: labels of a state [EXAMS p234]
 - [[map2-2022-10-31#III.2|2022 MAP 2 III.2]]: labels of a state [EXAMS p223]
-- Also: entering rules in the November 2021 and February 2022 exams [EXAMS p186–211].
+- Also: entering rules in the [[final-2021-11-25#IV.1|November 2021]] (network simplex) and [[final-2022-02-23#IV.1|February 2022]] (simplex) exams, IV.1 [EXAMS p202], [EXAMS p208].
 
 ## P17 Knapsack neighbourhoods
 
@@ -525,7 +527,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map2-redo-2023-11-06#III.1|2023 MAP 2 re-do III.1]]: nearest-neighbour tour from city 1 [EXAMS p254]; [[map2-redo-2023-11-06#III.3|III.3]]: diversification and intensification [EXAMS p255]
 - [[map2-2023-10-25#III.2|2023 MAP 2 III.2]]: what a constructive heuristic is [EXAMS p250]
 - [[map2-redo-2022-11-14#IV.2|2022 MAP 2 re-do IV.2]]: what crossover is [EXAMS p235]
-- Also: simulated annealing, tabu search and Gray code statements in the November 2021 exam [EXAMS p191], [EXAMS p198–203]; genetic algorithms and Gray code in the February 2022 exam [EXAMS p204–211].
+- Also: simulated annealing, tabu search and Gray code statements in the November 2021 exam ([[final-2021-11-25#V.1|V.1]], [[final-2021-11-25#V.2|V.2]]) [EXAMS p191], [EXAMS p203]; genetic algorithms and Gray code in the February 2022 exam ([[final-2022-02-23#V.1|V.1]], [[final-2022-02-23#V.2|V.2]]) [EXAMS p209].
 
 ## Retired since 2022
 

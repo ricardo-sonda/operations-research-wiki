@@ -16,6 +16,7 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Contradictions
 
+- **2021 exam, question II.4: the versions' keys disagree.** Version A ticks "a cut can always be obtained with Gomory's method" [EXAMS p189], but Version B leaves "a cut can be obtained with Gomory's method for some problems" unticked [EXAMS p195]. Handled on [[final-2021-11-25]].
 - **Project page limit.** The upload rules say the report has "at most 20" pages [PROJ p1], but the contents section says "at most 15" [PROJ p2]. Plan for 15 to be safe.
 
 ## Slips in the slides and solutions

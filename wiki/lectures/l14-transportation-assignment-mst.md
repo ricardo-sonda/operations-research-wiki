@@ -460,17 +460,17 @@ Try it on paper first.
 
 **Hungarian, statements and full runs.**
 
-- [[map2-redo-2024-11-06#II.2|November 2024 re-do II.2]] (section 3); 2021 exam III.2: at most one framed zero per row and column [EXAMS p198–203].
+- [[map2-redo-2024-11-06#II.2|November 2024 re-do II.2]] (section 3); [[final-2021-11-25#III.2|2021 exam III.2]]: at most one framed zero per row and column [EXAMS p198–203].
 - December 2012 partial 2.1: rows (90, 75, 75, 80), (35, 85, 55, 65), (125, 95, 90, 105), (45, 110, 95, 115). Typed answer (1, 2), (2, 4), (3, 3), (4, 1), cost 275, after two rounds of step 4 [EXAMS p11]. Claude: (1, 4), (2, 3), (3, 2), (4, 1) also costs 275.
 - Handwritten runs: December 2014 partial 2.2 (cost 30), January 2016 re-do 2.2 (680), December 2016 partial 2.1 (222). January 2015 re-do 2.2 is unbalanced, with no official answer (Claude: add a dummy column of zeros, and a big cost $M$ for the forbidden pairing) [EXAMS p67–72, p81–88, p108–115, p122–127].
 
-**Transportation.** January 2014 re-do 2.2: [[l14-transportation-assignment-mst#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: [[map2-redo-2023-11-06#I.4|November 2023 re-do I.4]] (section 2), February 2022 exam III.2 [EXAMS p204–211].
+**Transportation.** January 2014 re-do 2.2: [[l14-transportation-assignment-mst#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: [[map2-redo-2023-11-06#I.4|November 2023 re-do I.4]] (section 2), [[final-2022-02-23#III.2|February 2022 exam III.2]] [EXAMS p204–211].
 
 **Negative cycles (older papers).** December 2013 partial 2.1 (section 4). December 2014 partial 2.1: first cycle $(6, 3), (3, 2), (2, 6)$ of cost $-17$, $\Delta = 2$, cost 407 → 373 [EXAMS p67–72]. January 2016 re-do 2.1: not optimal, cycle $(4, 2), (2, 3), (3, 4)$ of cost $-7$ [EXAMS p108–115].
 
 **Minimum spanning tree.** [[map2-2025-10-20#Q4|October 2025 Q4]] (section 5); [[map2-2022-10-31#II.3|October 2022]] II.3–II.4 (checks in section 5).
 
-**Older minimum spanning tree questions.** January 2013 final A4.1: edges {1, 2} 1, {1, 3} 1, {2, 3} 1, {2, 4} 2, {3, 4} 8, {3, 5} 9, {4, 5} 4; typed answer {1, 2}, {1, 3}, {2, 4}, {4, 5}, cost 8, plus the binary model [NFEX p8]. Claude: its triangle constraint printed as $x_{35} + x_{35} + x_{45} \le 2$ should read $x_{34} + x_{35} + x_{45} \le 2$. 2021 exam III.3: Kruskal solves the MST [EXAMS p198–203]. Exercise 10 of the sheet: three MST instances, no solutions [EXR p6].
+**Older minimum spanning tree questions.** January 2013 final A4.1: edges {1, 2} 1, {1, 3} 1, {2, 3} 1, {2, 4} 2, {3, 4} 8, {3, 5} 9, {4, 5} 4; typed answer {1, 2}, {1, 3}, {2, 4}, {4, 5}, cost 8, plus the binary model [NFEX p8]. Claude: its triangle constraint printed as $x_{35} + x_{35} + x_{45} \le 2$ should read $x_{34} + x_{35} + x_{45} \le 2$. [[final-2021-11-25#III.3|2021 exam III.3]]: Kruskal solves the MST [EXAMS p198–203]. Exercise 10 of the sheet: three MST instances, no solutions [EXR p6].
 
 ## Slide map
 

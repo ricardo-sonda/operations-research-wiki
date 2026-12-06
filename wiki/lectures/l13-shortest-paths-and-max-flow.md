@@ -378,7 +378,7 @@ Try it on paper first.
 
 - [[map2-redo-2024-11-06#II.1|November 2024 MAP 2 re-do, question II.1]]: the same network with the two arcs between 4 and 5 swapped, (4, 5) cost 2 and (5, 4) cost 1. Answer (a) $[4, 8]$: node 4 now gets $5 + 1 = 6$ from node 5, and node 6 gets $6 + 2 = 8$ [EXAMS p274].
 - [[map2-2023-10-25#I.1|October 2023 MAP 2]] (I.1, answer (b) $[5, 12]$) and [[map2-redo-2023-11-06#I.1|November 2023 re-do]] (I.1, answer (d) $[5, 9]$), worked on their pages, and the two 2022 MAP 2s ([[map2-2022-10-31#II.1|October]] and [[map2-redo-2022-11-14#II.1|November re-do]], II.1) [EXAMS p218–223, p230–235, p247, p252].
-- Statements: February 2022 exam, question III.3. Of four claims about Dijkstra, only "it uses temporary and permanent labels" is true; it doesn't solve min-cost flow, assignment or max flow [EXAMS p208].
+- Statements: [[final-2022-02-23#III.3|February 2022 exam, question III.3]]. Of four claims about Dijkstra, only "it uses temporary and permanent labels" is true; it doesn't solve min-cost flow, assignment or max flow [EXAMS p208]. Bellman–Ford statements: [[final-2021-11-25#III.1|November 2021 III.1]].
 
 **Bellman–Ford and Dijkstra by hand (older open questions, 3.5–4 points).**
 
@@ -401,7 +401,7 @@ Try it on paper first.
 > **Answer: (2, 4), (3, 4), (3, 5)** (handwritten). That's $S = \{1, 2, 3\}$, capacity $1 + 1 + 2 = 4$. A flow of 4: 1 along $1 \to 2 \to 4 \to 6$, 1 along $1 \to 3 \to 4 \to 6$, 2 along $1 \to 3 \to 5 \to 6$ (Claude).
 
 - [[map2-2023-10-25#I.3|October 2023 MAP 2, I.3]] (worked on its page), and [[map2-redo-2022-11-14#II.2|November 2022 re-do, II.2]]: value of the minimum cut, both answer (a) 4 [EXAMS p230–235, p246–250].
-- Statements: February 2022 exam, III.1: the maximum flow equals the capacity of the *minimum* cut (not "maximum cut", not "minimum flow") [EXAMS p207].
+- Statements: [[final-2022-02-23#III.1|February 2022 exam, III.1]]: the maximum flow equals the capacity of the *minimum* cut (not "maximum cut", not "minimum flow") [EXAMS p207].
 - January 2013 final, B2.1 (2 points), solved in the exercise set: Ford–Fulkerson from a given flow on a seven-node network. One augmenting path $1 \to 2 \to 5 \to 7$ with $\Delta = 4$ takes the flow to 15, and the cut (2, 5), (4, 5), (6, 5), (6, 7) has capacity $4 + 4 + 1 + 6 = 15$ [NFEX p3–4].
 - Older open Ford–Fulkerson questions: December 2013 partial 2.2, January 2017 re-do 2.1, January 2018 re-do 2.1 [EXAMS p40–46, p128–132, p156–162].
 

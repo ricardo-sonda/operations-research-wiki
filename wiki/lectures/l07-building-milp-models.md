@@ -697,8 +697,8 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 | January 2016 re-do (2nd partial) | TSP | p108 |
 | December 2016 2nd partial | Set covering: 6 elements, 7 weighted subsets | p122 |
 | January 2017 re-do (1st partial) | Facility location with $M = \sum_j d_j$ | p133 |
-| November 2021 exam, version C | Bin packing, then a profit objective | p199 |
-| February 2022 exam | Facility location with a minimum throughput | p205 |
+| [[final-2021-11-25#I.1\|November 2021 exam]], version C | Bin packing, then a profit objective | p199 |
+| [[final-2022-02-23#I.1\|February 2022 exam]] | Facility location with a minimum throughput | p205 |
 
 ## Slide map
 

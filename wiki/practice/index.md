@@ -45,10 +45,10 @@ One multiple-choice booklet covering the whole course, plus one open modelling q
 
 | Date | Kind | Duration | Pages | Official answers | Page |
 |---|---|---|---|---|---|
-| 23 Feb 2022 | exam ("Part 1", version A) | 1h | 204–211 | ticked boxes, handwritten | coming |
-| 25 Nov 2021 | exam, versions A (p186–191), B (p192–197) and C (p198–203) | 1h15 | 186–203 | ticked boxes, handwritten; version C is the only one with the open question answered | coming |
+| 23 Feb 2022 | exam ("Part 1", version A) | 1h | 204–211 | ticked boxes, handwritten | [[final-2022-02-23\|Exam February 2022]] |
+| 25 Nov 2021 | exam, versions A (p186–191), B (p192–197) and C (p198–203) | 1h15 | 186–203 | ticked boxes, handwritten; version C is the only one with the open question answered | [[final-2021-11-25\|Exam November 2021]] |
 
-The three 2021 versions ask the same questions with the options reordered, and some statements negated, so compare wording, not letters.
+The three 2021 versions ask the same questions with the options reordered and several reworded, some negated, so compare wording, not letters. The paper's page follows version C and notes the A and B keys.
 
 ## Partials and re-dos, 2012–2020 (open questions)
 
