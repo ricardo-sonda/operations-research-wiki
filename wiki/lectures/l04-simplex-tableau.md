@@ -420,7 +420,7 @@ The exercise set follows this with three more questions on the same LP: find its
 - **Warm-up:** the check questions in sections 2 and 5.
 - **Multiple choice:** the two questions in section 6.
 - **Full run:** Exercise 6 in [[l04-simplex-tableau#Putting it together]].
-- **Past MAP, direct question.** In the November 2025 MAP 1 re-do, question 4 (2 points), you're given a linear program in standard maximisation form and asked whether the simplex method can start (a) immediately, (b) after adding a non-negative variable to each constraint, (c) after subtracting a non-negative variable from each constraint, or (d) none of these [EXAMS p291].
+- **Past MAP, direct question.** In the [[map1-redo-2025-11-05#Q4|November 2025 MAP 1 re-do]], question 4 (2 points), you're given a linear program in standard maximisation form and asked whether the simplex method can start (a) immediately, (b) after adding a non-negative variable to each constraint, (c) after subtracting a non-negative variable from each constraint, or (d) none of these [EXAMS p291].
 
 > [!success]- Official answer, worked out
 >

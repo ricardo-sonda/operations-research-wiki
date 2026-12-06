@@ -51,7 +51,7 @@ Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. 
 | 39 | 2024-m1r | 261–265 | 2024-11-06 | MAP 1 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 40 | 2024-m2 | 266–271 | 2024-10-22 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' group; no heuristics |
 | 41 | 2024-m2r | 272–276 | 2024-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
-| 42 | 2025-m1 | 277–282 | 2025-10-03 | MAP 1 | 30m | MCQ + short | answer table on cover + handwritten | Boxes not ticked; letters written in the cover table |
+| 42 | 2025-m1 | 277–282 | 2025-10-03 | MAP 1 (Version A) | 30m | MCQ + short | answer table on cover + handwritten | Boxes not ticked; letters written in the cover table |
 | 43 | 2025-m2 | 283–288 | 2025-10-20 | MAP 2 (Version A) | 30m | MCQ + short | answer table on cover (hw letters) |  |
 | 44 | 2025-m1r | 289–294 | 2025-11-05 | MAP 1 re-do (Version A) | 30m | MCQ + short | answer table on cover + hw short answers p290–291 |  |
 | 45 | 2025-m2r | 295–300 | 2025-11-05 | MAP 2 re-do (Version A) | 30m | MCQ + short | answer table on cover (hw letters) |  |

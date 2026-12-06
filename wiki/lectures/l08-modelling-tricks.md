@@ -547,8 +547,8 @@ This is the form of the official answer to the 2015 question. Claude checked it 
 | November 2023 re-do, Q2, Q3, Q4 | $z = 1$ if $x = y = 1$; $x \in \{2, 3, 4, 7\}$; at most $k$ | Sections 2, 3 (worked) and 1 |
 | October 2024 MAP 1, Q2, Q3 | $[0, 2] \cup [4, 7.5]$; exactly $k$ | Section 3 (worked), section 1 |
 | November 2024 re-do, Q2, Q3 | $\sum_i i\,y_i$ with $\sum y = 1$; $z \le nx$, $z \le ny$ | Sections 3 and 2 |
-| October 2025 MAP 1, Q1c, Q2, Q3 | $M = C$; integer by one switch per value; $y_1 \le y_2 + y_3$ | Sections 4, 3 and 1 (all worked) |
-| November 2025 re-do, Q1c, Q2, Q3 | neighbour rule; $xyz$; a value for M | Sections 1, 2 and 4 (worked) |
+| [[map1-2025-10-03\|October 2025 MAP 1]], Q1c, Q2, Q3 | $M = C$; integer by one switch per value; $y_1 \le y_2 + y_3$ | Sections 4, 3 and 1 (all worked) |
+| [[map1-redo-2025-11-05\|November 2025 re-do]], Q1c, Q2, Q3 | neighbour rule; $xyz$; a value for M | Sections 1, 2 and 4 (worked) |
 
 - **Older open questions:** write the model, then compare with the official answer.
 

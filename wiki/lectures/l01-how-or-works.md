@@ -350,7 +350,7 @@ flowchart LR
 
 ## Practice
 
-- The check questions in sections 3–5, especially the two 2025 MAP 1 re-do questions in section 3.
+- The check questions in sections 3–5, especially the two 2025 MAP 1 re-do questions in section 3 (the whole paper: [[map1-redo-2025-11-05|MAP 1 re-do, November 2025]]).
 - The real practice starts in Chapter 2. Once the past-paper pages exist, sit a full 30-minute MAP after each MAP's chapters.
 
 ## Slide map

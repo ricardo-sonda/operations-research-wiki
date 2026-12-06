@@ -58,8 +58,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - One 2022 item asked for the parts of a decision-making process ([[l01-how-or-works#2. From a messy situation to a recommendation|Chapter 1 §2]]) [EXAMS p226].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q1a–b: Wi-Fi hotspots as a set cover, variables and covering constraints [EXAMS p290]
-- 2025 MAP 1 Q1a–b: lot-sizing with setups, meaning of the variables and the period-2 demand constraint [EXAMS p278]
+- [[map1-redo-2025-11-05#Q1a|2025 MAP 1 re-do Q1a]]–[[map1-redo-2025-11-05#Q1b|b]]: Wi-Fi hotspots as a set cover, variables and covering constraints [EXAMS p290]
+- [[map1-2025-10-03#Q1a|2025 MAP 1 Q1a]]–[[map1-2025-10-03#Q1b|b]]: lot-sizing with setups, meaning of the variables and the period-2 demand constraint [EXAMS p278]
 - 2024 MAP 1 re-do Q1a–c: generalised assignment, variables, bin capacity, write the objective [EXAMS p262]; Q5: TSP statements [EXAMS p263]
 - 2024 MAP 1 Q1a–c: capacitated facility location [EXAMS p257]; Q4: lot-sizing inventory balance [EXAMS p258]
 - 2023 MAP 1 re-do Q1a–c: multiple knapsack with copies; (c) explain why a constraint is needed [EXAMS p242]
@@ -88,8 +88,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - In 2022 the lecturer accepted a second option for $xyz$ [EXAMS p225]. When two options look equivalent, test both on the 0/1 table.
 
 **Past questions:**
-- 2025 MAP 1 re-do Q1c: if site $j$ is open, at least one neighbouring site is open [EXAMS p290]; Q2: linearise $xyz$ [EXAMS p291]
-- 2025 MAP 1 Q3: if $y_1 = 1$ then $y_2$ or $y_3$ [EXAMS p279]
+- [[map1-redo-2025-11-05#Q1c|2025 MAP 1 re-do Q1c]]: if site $j$ is open, at least one neighbouring site is open [EXAMS p290]; [[map1-redo-2025-11-05#Q2|Q2]]: linearise $xyz$ [EXAMS p291]
+- [[map1-2025-10-03#Q3|2025 MAP 1 Q3]]: if $y_1 = 1$ then $y_2$ or $y_3$ [EXAMS p279]
 - 2024 MAP 1 re-do Q3: $z = 0$ if $x = 0$ or $y = 0$, with integer $z \le n$ [EXAMS p263]
 - 2024 MAP 1 Q3: exactly $k$ of $n$; Q5: purpose of the satisfiability problem [EXAMS p258]
 - 2023 MAP 1 re-do Q2: $z = 1$ if $x = y = 1$; Q4: at most $k$ items [EXAMS p243]
@@ -117,8 +117,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - Older papers asked for absolute values ($|t| = \max\{t, -t\}$, [[l08-modelling-tricks#7. Absolute values|Chapter 8 §7]]) and min-min objectives. The November 2021 and February 2022 exams each had an L1-norm statement question, and 2021 one on min-min objectives [EXAMS p198–211].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q3: suggest a value for M [EXAMS p291]
-- 2025 MAP 1 Q1c: big-M link between production and setup, and the value of M [EXAMS p278]
+- [[map1-redo-2025-11-05#Q3|2025 MAP 1 re-do Q3]]: suggest a value for M [EXAMS p291]
+- [[map1-2025-10-03#Q1c|2025 MAP 1 Q1c]]: big-M link between production and setup, and the value of M [EXAMS p278]
 - 2024 MAP 1 re-do Q4: sequencing with setups, which big-M rows are correct [EXAMS p263]
 - 2023 MAP 1 re-do Q5: sequencing with setups [EXAMS p243]
 - 2022 MAP 1 re-do Q1a–b: $p$ contiguous ones, the auxiliary binaries and the big-M pair [EXAMS p225]
@@ -141,7 +141,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - Two correct options are common: both interval formulations were ticked in 2024, and two of the four expansions in 2025 [EXAMS p258], [EXAMS p277–278].
 
 **Past questions:**
-- 2025 MAP 1 Q2: integer $0 \le x \le u$ with binaries [EXAMS p278]
+- [[map1-2025-10-03#Q2|2025 MAP 1 Q2]]: integer $0 \le x \le u$ with binaries [EXAMS p278]
 - 2024 MAP 1 re-do Q2: what $x = y_1 + 2y_2 + \dots + 5y_5$ with $\sum y = 1$ is [EXAMS p263]
 - 2024 MAP 1 Q2: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
 - 2023 MAP 1 re-do Q3: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
@@ -167,8 +167,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - "Standard maximisation form" is ambiguous between the textbook and the slides; the 2025 key took the textbook reading, add a slack to each constraint ([[l04-simplex-tableau#Practice|Chapter 4's practice]]) [EXAMS p291].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q4: can the simplex start on an LP in standard maximisation form? [EXAMS p291]
-- 2025 MAP 1 Q4: primal–dual statements for a max primal [EXAMS p279]
+- [[map1-redo-2025-11-05#Q4|2025 MAP 1 re-do Q4]]: can the simplex start on an LP in standard maximisation form? [EXAMS p291]
+- [[map1-2025-10-03#Q4|2025 MAP 1 Q4]]: primal–dual statements for a max primal [EXAMS p279]
 - 2024 MAP 1 re-do II.1: reading the dual from an optimal primal tableau [EXAMS p264]
 - 2024 MAP 1 II.1: when a dual-simplex iteration is done [EXAMS p259]
 - 2023 MAP 1 re-do II.1: duality statements [EXAMS p244]
@@ -195,8 +195,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - A take arc into $j^k$ comes from $(j-1)^{k - w_j}$; an option naming any other predecessor is impossible (Claude).
 
 **Past questions:**
-- 2025 MAP 1 re-do Q5: optimal path [EXAMS p291]
-- 2025 MAP 1 Q5: optimal path [EXAMS p279]
+- [[map1-redo-2025-11-05#Q5|2025 MAP 1 re-do Q5]]: optimal path [EXAMS p291]
+- [[map1-2025-10-03#Q5|2025 MAP 1 Q5]]: optimal path [EXAMS p279]
 - 2024 MAP 1 re-do II.2: optimal path [EXAMS p264]
 - 2024 MAP 1 II.2: optimal path [EXAMS p259]
 - 2023 MAP 1 re-do II.2: label of $t$ [EXAMS p244]
@@ -223,8 +223,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - The same instances recur: max $2x_1 + 5x_2$ on $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ gives $(\tfrac35, \tfrac85)$ in three papers [EXAMS p265], [EXAMS p267], [EXAMS p280].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q6a [EXAMS p292]
-- 2025 MAP 1 Q6a [EXAMS p280]
+- [[map1-redo-2025-11-05#Q6a|2025 MAP 1 re-do Q6a]] [EXAMS p292]
+- [[map1-2025-10-03#Q6a|2025 MAP 1 Q6a]] [EXAMS p280]
 - 2024 MAP 2 re-do I.1a [EXAMS p273]
 - 2024 MAP 2 I.1a [EXAMS p267]
 - 2022 MAP 2 re-do I.1a [EXAMS p231]
@@ -251,8 +251,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - An objective parallel to a constraint makes a whole edge optimal; the paper reports one end [EXAMS p293].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q7a–b [EXAMS p293–294]
-- 2025 MAP 1 Q7a–b (a minimisation) [EXAMS p281–282]
+- [[map1-redo-2025-11-05#Q7a|2025 MAP 1 re-do Q7a]]–[[map1-redo-2025-11-05#Q7b|b]] [EXAMS p293–294]
+- [[map1-2025-10-03#Q7a|2025 MAP 1 Q7a]]–[[map1-2025-10-03#Q7b|b]] (a minimisation) [EXAMS p281–282]
 - 2024 MAP 1 re-do II.3a–b [EXAMS p265]
 - 2024 MAP 1 II.3a–b [EXAMS p260]
 - 2023 MAP 1 re-do II.3a–b [EXAMS p245]
@@ -280,8 +280,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - In 2022 the lecturer accepted two answers: the procedure's $2x_2 \le 5$ and the tighter $x_2 \le 2$ [EXAMS p220].
 
 **Past questions:**
-- 2025 MAP 1 re-do Q6b: present a valid inequality [EXAMS p292]
-- 2025 MAP 1 Q6b: present a cut [EXAMS p280]
+- [[map1-redo-2025-11-05#Q6b|2025 MAP 1 re-do Q6b]]: present a valid inequality [EXAMS p292]
+- [[map1-2025-10-03#Q6b|2025 MAP 1 Q6b]]: present a cut [EXAMS p280]
 - 2024 MAP 2 re-do I.1b: present a cut [EXAMS p273]; I.1c: what Chvátal–Gomory is for [EXAMS p274]
 - 2024 MAP 2 I.1b: give a valid inequality [EXAMS p267]; I.1c: convex hull [EXAMS p268]
 - 2023 MAP 1 II.3a–b: valid and/or a cut; convex hull [EXAMS p240]

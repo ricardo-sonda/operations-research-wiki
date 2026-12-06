@@ -580,8 +580,8 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 | 2022 MAP 2 re-do, I.1a, p231 | 1 | $x_1 + 4x_2$; $2x_1 + 3x_2 \le 11$, $x_1 + x_2 \le 5$ | $(0, \tfrac{11}{3})$, $z = \tfrac{44}{3}$ (official) |
 | 2024 MAP 2, I.1a, p267 | 1 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |
 | 2024 MAP 2 re-do, I.1a, p273 | 1 | $5x_1 + x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \le -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{23}{5}$ (official) |
-| 2025 MAP 1, 6a, p280 | 1.5 | as 2024 MAP 2 (section 7) | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |
-| 2025 MAP 1 re-do, 6a, p292 | 1.5 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \ge 6$, $x_1 - x_2 \le -1$ (section 8) | (d), unbounded: official key [EXAMS p289] |
+| [[map1-2025-10-03#Q6a\|2025 MAP 1, 6a]], p280 | 1.5 | as 2024 MAP 2 (section 7) | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ (official) |
+| [[map1-redo-2025-11-05#Q6a\|2025 MAP 1 re-do, 6a]], p292 | 1.5 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \ge 6$, $x_1 - x_2 \le -1$ (section 8) | (d), unbounded: official key [EXAMS p289] |
 
 *Sources: [EXAMS p216, p219, p231, p267, p273, p277, p280, p292]*
 
@@ -593,7 +593,7 @@ This matches the official answer, whose root node shows $z = 40.83$, $x_1 = 4.75
 | 2013 final, Q2.1, p19–20 | max $x_1 + 1.5x_2$; $2x_1 + x_2 \le 10$, $1.5x_1 + 3x_2 \le 20$ | $(\tfrac{20}{9}, \tfrac{50}{9}) \approx (2.22, 5.56)$, $z = \tfrac{95}{9} \approx 10.56$ (official) |
 | 2013 1st partial, Q2.1, p34–35 | see [[l02-lp-models-and-graphical-method#Putting it together]] | $(\tfrac{19}{4}, \tfrac{41}{12})$, $z = \tfrac{245}{6}$ (official) |
 | 2015 1st re-do, Q2.1, p75 | see the CPLEX check question in section 9 | $(2.8, 1.8)$, $z = 51.6$ (Claude, no official answer) |
-| 2025 MAP 1 re-do, Q7, p293 | see section 8 | $(\tfrac73, 0)$, $z = 7$, given in the paper's tree; the whole edge to $(\tfrac32, \tfrac54)$ ties |
+| [[map1-redo-2025-11-05#Q7a\|2025 MAP 1 re-do, Q7]], p293 | see section 8 | $(\tfrac73, 0)$, $z = 7$, given in the paper's tree; the whole edge to $(\tfrac32, \tfrac54)$ ties |
 
 *Sources: [EXAMS p3–4, p19–20, p34–35, p75, p293]*
 

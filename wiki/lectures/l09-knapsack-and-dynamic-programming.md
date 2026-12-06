@@ -378,7 +378,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 >
 > Trace back: $t \leftarrow 4^6 \leftarrow 3^3 \leftarrow 2^3 \leftarrow 1^0 \leftarrow s$, so take items 2 and 4: $x = (0, 1, 0, 1)$, weight 6, value 11. The two ties don't matter: either predecessor is a best way to reach that state, and neither state is on the optimal path. Greedy (order 2, 4, 3, 1) finds the same solution here.
 
-- **Every MAP 1 since 2022.** The two 2025 questions are worked in section 4. The other six follow, oldest first; their official answers are the ticked boxes in the scans.
+- **Every MAP 1 since 2022.** The two 2025 questions are worked in section 4 (paper pages: [[map1-2025-10-03#Q5|October 2025]], [[map1-redo-2025-11-05#Q5|November 2025 re-do]]). The other six follow, oldest first; their official answers are the ticked boxes in the scans.
 
 > [!question] October 2022 MAP 1, question II.2 (2.5 points)
 > Values 8, 10, 2, 5; weights 2, 4, 1, 3; capacity 5. What is the label of state $4^3$?

@@ -674,7 +674,7 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 > $\max x_1 + 1.8x_2 + 1.6x_3 + 0.8x_4 + 1.4x_5$ subject to $6x_1 + 12x_2 + 10x_3 + 4x_4 + 8x_5 \le 20$, $x_j \in \{0, 1\}$: a knapsack. *Claude's check:* the best choice is projects 1, 3 and 4, using exactly 20 for a profit of 3.4.
 
 - **Grilling planks:** cover the figure in section 8, list the ten patterns yourself, then write the model.
-- **Every MAP 1 modelling group since 2022:** multiple choice, with official answers in the scans except for the November 2025 re-do.
+- **Every MAP 1 modelling group since 2022:** multiple choice, with official answers in the scans (in 2025, letters in the answer table on the cover).
 
 | Paper | Story | Where it's taught |
 |---|---|---|
@@ -684,8 +684,8 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 | November 2023 re-do, Q1 and Q5 | Multiple knapsack with copies; sequencing big-M | [[l07-building-milp-models#3. Knapsacks items, capacities and copies\|Section 3]] (worked), section 7 |
 | October 2024 MAP 1, Q1, Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[l07-building-milp-models#4. Location open sites, then serve customers\|Section 4]], [[l07-building-milp-models#5. Planning over time lot-sizing\|section 5]], [[l07-building-milp-models#9. The rest of the catalogue\|section 9]] (all worked) |
 | November 2024 re-do, Q1, Q4, Q5 | Generalised assignment; sequencing big-M; TSP | Section 3 (worked), sections 7 and 6 |
-| October 2025 MAP 1, Q1 | Lot-sizing with setups and capacity | [[l07-building-milp-models#Putting it together]] (worked) |
-| November 2025 re-do, Q1 | Wi-Fi set covering | [[l01-how-or-works#3. The three parts of every model\|Chapter 1, section 3]] (worked) |
+| [[map1-2025-10-03#Q1a\|October 2025 MAP 1, Q1]] | Lot-sizing with setups and capacity | [[l07-building-milp-models#Putting it together]] (worked) |
+| [[map1-redo-2025-11-05#Q1a\|November 2025 re-do, Q1]] | Wi-Fi set covering | [[l01-how-or-works#3. The three parts of every model\|Chapter 1, section 3]] (worked) |
 
 - **Older open questions:** write the full model, then compare it with the handwritten answer.
 

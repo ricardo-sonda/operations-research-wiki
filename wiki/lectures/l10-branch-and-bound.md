@@ -508,7 +508,7 @@ $$
 
 ### Past MAPs: what happens to this subproblem?
 
-Every question is two-variable, drawn, with the tree state given. Sections 4 and 7 worked the 2022 MAP 1 root box and both 2025 papers; here are the rest. Each maximises, with $x_1, x_2$ non-negative integers.
+Every question is two-variable, drawn, with the tree state given. Sections 4 and 7 worked the 2022 MAP 1 root box and both 2025 papers (paper pages: [[map1-2025-10-03#Q7a|October 2025]], [[map1-redo-2025-11-05#Q7a|November 2025 re-do]]); here are the rest. Each maximises, with $x_1, x_2$ non-negative integers.
 
 | MAP, question, page | Objective; constraints | Root LP optimum | Subproblems asked |
 |---|---|---|---|

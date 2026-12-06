@@ -23,9 +23,9 @@ Multiple choice with tick boxes (in 2025, letters copied into a table on the cov
 | Date | Kind | Pages | Official answers | Page |
 |---|---|---|---|---|
 | 5 Nov 2025 | MAP 2 re-do (version A) | 295–300 | letters in the cover table, handwritten short answers | coming |
-| 5 Nov 2025 | MAP 1 re-do (version A) | 289–294 | letters in the cover table, handwritten short answers on p290–291 | coming |
+| 5 Nov 2025 | MAP 1 re-do (version A) | 289–294 | letters in the cover table, handwritten short answers on p290–291 | [[map1-redo-2025-11-05\|MAP 1 re-do 2025]] |
 | 20 Oct 2025 | MAP 2 (version A) | 283–288 | letters in the cover table, handwritten short answers | coming |
-| 3 Oct 2025 | MAP 1 | 277–282 | letters in the cover table, handwritten short answers | coming |
+| 3 Oct 2025 | MAP 1 (version A) | 277–282 | letters in the cover table, handwritten short answers | [[map1-2025-10-03\|MAP 1 2025]] |
 | 6 Nov 2024 | MAP 2 re-do | 272–276 | ticked boxes, handwritten | coming |
 | 6 Nov 2024 | MAP 1 re-do | 261–265 | ticked boxes, handwritten | coming |
 | 22 Oct 2024 | MAP 2 (with a "solving MILP" group, no heuristics) | 266–271 | ticked boxes, handwritten | coming |
