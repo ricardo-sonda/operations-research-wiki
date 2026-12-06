@@ -534,9 +534,9 @@ Try it on paper first. It's the same graph as the running example, with new numb
 >
 > Claude: adding the loop $x_{45} = x_{54} = 1$ or $2$ gives other correct answers.
 
-- The other MAP 2 feasibility questions: October 2022 (II.2, a circulation whose flow breaks a lower bound), November 2022 re-do (II.3), October 2023 (I.2), November 2023 re-do (I.2) and [[map2-2024-10-22#II.3|October 2024]] (II.3, worked on its page) [EXAMS p218–223, p230–235, p246–255, p266–271].
+- The other MAP 2 feasibility questions: October 2022 (II.2, a circulation whose flow breaks a lower bound), November 2022 re-do (II.3), [[map2-2023-10-25#I.2|October 2023]] (I.2), [[map2-redo-2023-11-06#I.2|November 2023 re-do]] (I.2) and [[map2-2024-10-22#II.3|October 2024]] (II.3), each worked on its page [EXAMS p218–223, p230–235, p246–255, p266–271].
 
-**Total unimodularity.** October 2023 MAP 2, question I.4: worked in section 4.
+**Total unimodularity.** [[map2-2023-10-25#I.4|October 2023 MAP 2, question I.4]]: worked in section 4.
 
 **Network simplex iterations (older open questions, 4–5 points).**
 

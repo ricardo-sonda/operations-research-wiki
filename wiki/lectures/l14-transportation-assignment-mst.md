@@ -450,7 +450,7 @@ Try it on paper first.
 
 ## Practice
 
-**Assignment, optimal value (MAP 2, 2.5 points).** [[map2-redo-2025-11-05#Q4|November 2025 re-do Q4]] (section 3); [[map2-2024-10-22#II.2|October 2024 II.2]] (check in section 3); November 2023 re-do I.3, below.
+**Assignment, optimal value (MAP 2, 2.5 points).** [[map2-redo-2025-11-05#Q4|November 2025 re-do Q4]] (section 3); [[map2-2024-10-22#II.2|October 2024 II.2]] (check in section 3); [[map2-redo-2023-11-06#I.3|November 2023 re-do I.3]], below.
 
 > [!success]- November 2023 re-do, I.3: rows (9, 11, 14, 11), (6, 15, 13, 13), (12, 13, 6, 8), (8, 7, 10, 9); options 34, 26, 30, 38
 >
@@ -464,7 +464,7 @@ Try it on paper first.
 - December 2012 partial 2.1: rows (90, 75, 75, 80), (35, 85, 55, 65), (125, 95, 90, 105), (45, 110, 95, 115). Typed answer (1, 2), (2, 4), (3, 3), (4, 1), cost 275, after two rounds of step 4 [EXAMS p11]. Claude: (1, 4), (2, 3), (3, 2), (4, 1) also costs 275.
 - Handwritten runs: December 2014 partial 2.2 (cost 30), January 2016 re-do 2.2 (680), December 2016 partial 2.1 (222). January 2015 re-do 2.2 is unbalanced, with no official answer (Claude: add a dummy column of zeros, and a big cost $M$ for the forbidden pairing) [EXAMS p67–72, p81–88, p108–115, p122–127].
 
-**Transportation.** January 2014 re-do 2.2: [[l14-transportation-assignment-mst#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: November 2023 re-do I.4 (section 2), February 2022 exam III.2 [EXAMS p204–211].
+**Transportation.** January 2014 re-do 2.2: [[l14-transportation-assignment-mst#Putting it together]]. One Dantzig iteration from a given solution: December 2016 partial 2.2, January 2017 re-do 2.2; with a forbidden route at cost $M$, a north-west corner start and degeneracy: December 2017 partial 2.2 [EXAMS p122–132, p143–149]. Primal and dual models: December 2019 partial 1.1 (transportation), January 2020 re-do 1.1 (assignment) [EXAMS p169–174, p181–185]. Statements: [[map2-redo-2023-11-06#I.4|November 2023 re-do I.4]] (section 2), February 2022 exam III.2 [EXAMS p204–211].
 
 **Negative cycles (older papers).** December 2013 partial 2.1 (section 4). December 2014 partial 2.1: first cycle $(6, 3), (3, 2), (2, 6)$ of cost $-17$, $\Delta = 2$, cost 407 → 373 [EXAMS p67–72]. January 2016 re-do 2.1: not optimal, cycle $(4, 2), (2, 3), (3, 4)$ of cost $-7$ [EXAMS p108–115].
 
