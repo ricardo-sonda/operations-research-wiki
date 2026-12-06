@@ -60,8 +60,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q1a|2025 MAP 1 re-do Q1a]]–[[map1-redo-2025-11-05#Q1b|b]]: Wi-Fi hotspots as a set cover, variables and covering constraints [EXAMS p290]
 - [[map1-2025-10-03#Q1a|2025 MAP 1 Q1a]]–[[map1-2025-10-03#Q1b|b]]: lot-sizing with setups, meaning of the variables and the period-2 demand constraint [EXAMS p278]
-- 2024 MAP 1 re-do Q1a–c: generalised assignment, variables, bin capacity, write the objective [EXAMS p262]; Q5: TSP statements [EXAMS p263]
-- 2024 MAP 1 Q1a–c: capacitated facility location [EXAMS p257]; Q4: lot-sizing inventory balance [EXAMS p258]
+- [[map1-redo-2024-11-06#Q1a|2024 MAP 1 re-do Q1a]]–[[map1-redo-2024-11-06#Q1c|c]]: generalised assignment, variables, bin capacity, write the objective [EXAMS p262]; [[map1-redo-2024-11-06#Q5|Q5]]: TSP statements [EXAMS p263]
+- [[map1-2024-10-04#Q1a|2024 MAP 1 Q1a]]–[[map1-2024-10-04#Q1c|c]]: capacitated facility location [EXAMS p257]; [[map1-2024-10-04#Q4|Q4]]: lot-sizing inventory balance [EXAMS p258]
 - 2023 MAP 1 re-do Q1a–c: multiple knapsack with copies; (c) explain why a constraint is needed [EXAMS p242]
 - 2023 MAP 1 Q1a–c: cutting stock [EXAMS p237]; Q4: pick the knapsack model; Q5: just-in-time earliness and tardiness [EXAMS p238]
 - 2022 MAP 1 re-do Q1c: "any objective works?" for the contiguous-ones problem [EXAMS p225]; Q3: parts of a decision-making process; Q5: TSP and subtour statements [EXAMS p226]
@@ -90,8 +90,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q1c|2025 MAP 1 re-do Q1c]]: if site $j$ is open, at least one neighbouring site is open [EXAMS p290]; [[map1-redo-2025-11-05#Q2|Q2]]: linearise $xyz$ [EXAMS p291]
 - [[map1-2025-10-03#Q3|2025 MAP 1 Q3]]: if $y_1 = 1$ then $y_2$ or $y_3$ [EXAMS p279]
-- 2024 MAP 1 re-do Q3: $z = 0$ if $x = 0$ or $y = 0$, with integer $z \le n$ [EXAMS p263]
-- 2024 MAP 1 Q3: exactly $k$ of $n$; Q5: purpose of the satisfiability problem [EXAMS p258]
+- [[map1-redo-2024-11-06#Q3|2024 MAP 1 re-do Q3]]: $z = 0$ if $x = 0$ or $y = 0$, with integer $z \le n$ [EXAMS p263]
+- [[map1-2024-10-04#Q3|2024 MAP 1 Q3]]: exactly $k$ of $n$; [[map1-2024-10-04#Q5|Q5]]: purpose of the satisfiability problem [EXAMS p258]
 - 2023 MAP 1 re-do Q2: $z = 1$ if $x = y = 1$; Q4: at most $k$ items [EXAMS p243]
 - 2023 MAP 1 Q2: product of $n$ binaries; Q3: $z = 0$ if $x = y = 0$ [EXAMS p238]
 - 2022 MAP 1 re-do Q2: linearise $xyz$ [EXAMS p225]; Q4: item $k$ if items $i$ and $j$ [EXAMS p226]
@@ -119,7 +119,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q3|2025 MAP 1 re-do Q3]]: suggest a value for M [EXAMS p291]
 - [[map1-2025-10-03#Q1c|2025 MAP 1 Q1c]]: big-M link between production and setup, and the value of M [EXAMS p278]
-- 2024 MAP 1 re-do Q4: sequencing with setups, which big-M rows are correct [EXAMS p263]
+- [[map1-redo-2024-11-06#Q4|2024 MAP 1 re-do Q4]]: sequencing with setups, which big-M rows are correct [EXAMS p263]
 - 2023 MAP 1 re-do Q5: sequencing with setups [EXAMS p243]
 - 2022 MAP 1 re-do Q1a–b: $p$ contiguous ones, the auxiliary binaries and the big-M pair [EXAMS p225]
 - 2022 MAP 1 Q4: linearising the makespan [EXAMS p214]
@@ -142,8 +142,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 
 **Past questions:**
 - [[map1-2025-10-03#Q2|2025 MAP 1 Q2]]: integer $0 \le x \le u$ with binaries [EXAMS p278]
-- 2024 MAP 1 re-do Q2: what $x = y_1 + 2y_2 + \dots + 5y_5$ with $\sum y = 1$ is [EXAMS p263]
-- 2024 MAP 1 Q2: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
+- [[map1-redo-2024-11-06#Q2|2024 MAP 1 re-do Q2]]: what $x = y_1 + 2y_2 + \dots + 5y_5$ with $\sum y = 1$ is [EXAMS p263]
+- [[map1-2024-10-04#Q2|2024 MAP 1 Q2]]: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
 - 2023 MAP 1 re-do Q3: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
 - 2022 MAP 1 Q2: binary expansion of $0 \le x \le u$ [EXAMS p214]
 - Also: $x \in \{0, 1, 2, 3\}$ in the November 2021 exam [EXAMS p198–203].
@@ -169,8 +169,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q4|2025 MAP 1 re-do Q4]]: can the simplex start on an LP in standard maximisation form? [EXAMS p291]
 - [[map1-2025-10-03#Q4|2025 MAP 1 Q4]]: primal–dual statements for a max primal [EXAMS p279]
-- 2024 MAP 1 re-do II.1: reading the dual from an optimal primal tableau [EXAMS p264]
-- 2024 MAP 1 II.1: when a dual-simplex iteration is done [EXAMS p259]
+- [[map1-redo-2024-11-06#II.1|2024 MAP 1 re-do II.1]]: reading the dual from an optimal primal tableau [EXAMS p264]
+- [[map1-2024-10-04#II.1|2024 MAP 1 II.1]]: when a dual-simplex iteration is done [EXAMS p259]
 - 2023 MAP 1 re-do II.1: duality statements [EXAMS p244]
 - 2023 MAP 1 II.1: weak and strong duality [EXAMS p239]
 - 2022 MAP 1 re-do II.1: what complementary slackness is used for [EXAMS p227]
@@ -197,8 +197,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q5|2025 MAP 1 re-do Q5]]: optimal path [EXAMS p291]
 - [[map1-2025-10-03#Q5|2025 MAP 1 Q5]]: optimal path [EXAMS p279]
-- 2024 MAP 1 re-do II.2: optimal path [EXAMS p264]
-- 2024 MAP 1 II.2: optimal path [EXAMS p259]
+- [[map1-redo-2024-11-06#II.2|2024 MAP 1 re-do II.2]]: optimal path [EXAMS p264]
+- [[map1-2024-10-04#II.2|2024 MAP 1 II.2]]: optimal path [EXAMS p259]
 - 2023 MAP 1 re-do II.2: label of $t$ [EXAMS p244]
 - 2023 MAP 1 II.2: label of $4^4$ [EXAMS p239]
 - 2022 MAP 1 re-do II.2: label of $4^4$ [EXAMS p227]
@@ -253,8 +253,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 **Past questions:**
 - [[map1-redo-2025-11-05#Q7a|2025 MAP 1 re-do Q7a]]–[[map1-redo-2025-11-05#Q7b|b]] [EXAMS p293–294]
 - [[map1-2025-10-03#Q7a|2025 MAP 1 Q7a]]–[[map1-2025-10-03#Q7b|b]] (a minimisation) [EXAMS p281–282]
-- 2024 MAP 1 re-do II.3a–b [EXAMS p265]
-- 2024 MAP 1 II.3a–b [EXAMS p260]
+- [[map1-redo-2024-11-06#II.3a|2024 MAP 1 re-do II.3a]]–[[map1-redo-2024-11-06#II.3b|b]] [EXAMS p265]
+- [[map1-2024-10-04#II.3a|2024 MAP 1 II.3a]]–[[map1-2024-10-04#II.3b|b]] [EXAMS p260]
 - 2023 MAP 1 re-do II.3a–b [EXAMS p245]
 - 2022 MAP 1 re-do II.3a–b [EXAMS p228]
 - 2022 MAP 1 II.3b: fill in the root node's box [EXAMS p216]

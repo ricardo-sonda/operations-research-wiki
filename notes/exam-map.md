@@ -47,8 +47,8 @@ Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. 
 | 35 | 2023-m1r | 241–245 | 2023-11-06 | MAP 1 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 36 | 2023-m2 | 246–250 | 2023-10-25 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 37 | 2023-m2r | 251–255 | 2023-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
-| 38 | 2024-m1 | 256–260 | 2024-10-04 | MAP 1 | 30m | MCQ + short | ticked boxes + handwritten |  |
-| 39 | 2024-m1r | 261–265 | 2024-11-06 | MAP 1 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
+| 38 | 2024-m1 | 256–260 | 2024-10-04 | MAP 1 (Version A) | 30m | MCQ + short | ticked boxes + handwritten |  |
+| 39 | 2024-m1r | 261–265 | 2024-11-06 | MAP 1 re-do (Version A) | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 40 | 2024-m2 | 266–271 | 2024-10-22 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' group; no heuristics |
 | 41 | 2024-m2r | 272–276 | 2024-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 42 | 2025-m1 | 277–282 | 2025-10-03 | MAP 1 (Version A) | 30m | MCQ + short | answer table on cover + handwritten | Boxes not ticked; letters written in the cover table |

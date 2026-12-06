@@ -514,8 +514,8 @@ Every question is two-variable, drawn, with the tree state given. Sections 4 and
 |---|---|---|---|
 | 2022 MAP 1 re-do, II.3, p228 | $x_1 + 8x_2$; $2x_1 + x_2 \le 4$, $x_1 + 2x_2 \le 3$ | $(0, \tfrac32)$, $z = 12$ | $x_2 \le 1$; $x_2 \ge 2$ |
 | 2023 MAP 1 re-do, II.3, p245 | $x_1 + 4x_2$; $2x_1 + 3x_2 \le 11$, $x_1 + x_2 \le 5$ | $(0, \tfrac{11}{3})$, $z = \tfrac{44}{3}$ | $x_2 \le 3$; $x_2 \ge 4$ |
-| 2024 MAP 1, II.3, p260 | section 7's check question | $(\tfrac94, \tfrac32)$, $z = \tfrac{39}{4}$ | $x_1 \le 2$; $x_1 \ge 3$ |
-| 2024 MAP 1 re-do, II.3, p265 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ | $x_2 \le 0$; $x_2 \ge 2$ |
+| [[map1-2024-10-04#II.3a\|2024 MAP 1]], II.3, p260 | section 7's check question | $(\tfrac94, \tfrac32)$, $z = \tfrac{39}{4}$ | $x_1 \le 2$; $x_1 \ge 3$ |
+| [[map1-redo-2024-11-06#II.3a\|2024 MAP 1 re-do]], II.3, p265 | $2x_1 + 5x_2$; $2x_1 + 3x_2 \le 6$, $x_1 - x_2 \ge -1$ | $(\tfrac35, \tfrac85)$, $z = \tfrac{46}{5}$ | $x_2 \le 0$; $x_2 \ge 2$ |
 
 > [!success]- Official answers (ticked boxes), worked out
 >

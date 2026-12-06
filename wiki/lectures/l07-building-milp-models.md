@@ -682,8 +682,8 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 | November 2022 re-do, Q1 and Q5 | Contiguous sequence (parts a–b are [[l08-modelling-tricks\|Chapter 8]]); TSP | Section 2, [[l07-building-milp-models#6. Tours the travelling salesperson\|section 6]] (worked) |
 | October 2023 MAP 1, Q1, Q4, Q5 | Cutting stock; knapsack; just in time | [[l07-building-milp-models#8. Cutting stock count patterns, not cuts\|Section 8]] (worked), sections 3 and 7 |
 | November 2023 re-do, Q1 and Q5 | Multiple knapsack with copies; sequencing big-M | [[l07-building-milp-models#3. Knapsacks items, capacities and copies\|Section 3]] (worked), section 7 |
-| October 2024 MAP 1, Q1, Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[l07-building-milp-models#4. Location open sites, then serve customers\|Section 4]], [[l07-building-milp-models#5. Planning over time lot-sizing\|section 5]], [[l07-building-milp-models#9. The rest of the catalogue\|section 9]] (all worked) |
-| November 2024 re-do, Q1, Q4, Q5 | Generalised assignment; sequencing big-M; TSP | Section 3 (worked), sections 7 and 6 |
+| [[map1-2024-10-04#Q1a\|October 2024 MAP 1, Q1]], Q4, Q5 | Capacitated facility location; lot-sizing balance; SAT | [[l07-building-milp-models#4. Location open sites, then serve customers\|Section 4]], [[l07-building-milp-models#5. Planning over time lot-sizing\|section 5]], [[l07-building-milp-models#9. The rest of the catalogue\|section 9]] (all worked) |
+| [[map1-redo-2024-11-06#Q1a\|November 2024 re-do, Q1]], Q4, Q5 | Generalised assignment; sequencing big-M; TSP | Section 3 (worked), sections 7 and 6 |
 | [[map1-2025-10-03#Q1a\|October 2025 MAP 1, Q1]] | Lot-sizing with setups and capacity | [[l07-building-milp-models#Putting it together]] (worked) |
 | [[map1-redo-2025-11-05#Q1a\|November 2025 re-do, Q1]] | Wi-Fi set covering | [[l01-how-or-works#3. The three parts of every model\|Chapter 1, section 3]] (worked) |
 
