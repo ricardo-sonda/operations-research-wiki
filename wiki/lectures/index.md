@@ -23,5 +23,5 @@ The course in sixteen chapters. Each one is a 1–2 hour study session that repl
 | 12 | [[l12-network-flows\|Network flows and the network simplex]] | 2 | written |
 | 13 | [[l13-shortest-paths-and-max-flow\|Shortest paths and maximum flow]] | 2 | written |
 | 14 | [[l14-transportation-assignment-mst\|Transportation, assignment and spanning trees]] | 2 | written |
-| 15 | Multi-objective optimisation | 2 | planned |
+| 15 | [[l15-multi-objective-optimisation\|Multi-objective optimisation]] | 2 | written |
 | 16 | Heuristics and metaheuristics | 2 | planned |

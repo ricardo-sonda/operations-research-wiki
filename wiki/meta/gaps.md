@@ -20,6 +20,8 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **The sign of the achievement function's tie-breaking term** (handled in [[l15-multi-objective-optimisation]]): the slides and the 2025 MAP 2 re-do subtract the $\rho$ term [W1112 p47], [EXAMS p298]; the 2012 answer adds it [EXAMS p14–15], which is the standard form. Subtracting breaks ties the wrong way. Because $\rho$ is tiny, it has never changed a MAP answer.
+
 - **Slips in the transportation, assignment and negative-cycle material** (all handled in [[l14-transportation-assignment-mst]]):
   - The transportation LP writes the $d_2$ and $d_3$ demand constraints as row sums instead of column sums [W910 p50].
   - Hungarian method, step 4.3: it says to add the minimum to "the crossed elements"; it should be only the elements crossed twice [W910 p54].

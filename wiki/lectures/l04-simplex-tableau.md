@@ -146,7 +146,7 @@ Compare it with the final dictionary in Chapter 3. Each row carries the same num
 >
 > *Answer:* The starting reduced costs are $(-1, -2, 0, 0)$, so $x_2$ enters. The ratios are 6 and 3, so $x_4$ leaves. After the pivot, the reduced costs are $(-1, 0, 0, 2)$ with $z = 6$. Then $x_1$ enters, the only ratio is $3/1$, and $x_3$ leaves. The final tableau has $x_1 = 3$, $x_2 = 3$, reduced costs $(0, 0, 1, 1)$ and $z = 9$.
 
-**How the MAP asks this:** sometimes as part of a bigger question. For example, the 2013 final's bi-objective simplex question starts by running a full simplex for the first objective [EXAMS p27] (Chapter 15). More often, a question hands you an optimal tableau to build on: a Gomory cut from one of its rows (Chapter 11), or a new constraint added and re-optimised ([[l06-dual-simplex-and-reoptimisation|Chapter 6]]).
+**How the MAP asks this:** sometimes as part of a bigger question. For example, the 2013 final's bi-objective simplex question starts by running a full simplex for the first objective [EXAMS p27] ([[l15-multi-objective-optimisation#Putting it together|Chapter 15]]). More often, a question hands you an optimal tableau to build on: a Gomory cut from one of its rows (Chapter 11), or a new constraint added and re-optimised ([[l06-dual-simplex-and-reoptimisation|Chapter 6]]).
 
 *Sources: [LPR p59–61, p63–68, p71], [W12 p65–68]*
 
@@ -432,7 +432,7 @@ The exercise set follows this with three more questions on the same LP: find its
 >
 > A caveat: the LP review slides use "standard form" for the version that already has equations [LPR p8–9]. Under that reading there's no ready-made basis in general. Then the added variables would be *artificial* variables, which need the big-M or two-phase method that the course doesn't teach. So the question's wording is ambiguous, but the official key confirms the textbook reading.
 
-- **Past papers, building on a tableau.** The 1st partial exams of 2012 and 2013 and the 1st re-do of January 2015 give an optimal tableau and ask for a Gomory cut, then re-optimisation with the dual simplex method [EXAMS p5], [EXAMS p36], [EXAMS p76]. So does the January 2014 re-do of the 1st partial [EXAMS p51]. These come back in Chapters 6 and 11. The 2013 final asks for the bi-objective simplex method [EXAMS p27], which comes back in Chapter 15.
+- **Past papers, building on a tableau.** The 1st partial exams of 2012 and 2013 and the 1st re-do of January 2015 give an optimal tableau and ask for a Gomory cut, then re-optimisation with the dual simplex method [EXAMS p5], [EXAMS p36], [EXAMS p76]. So does the January 2014 re-do of the 1st partial [EXAMS p51]. These come back in Chapters 6 and 11. The 2013 final asks for the bi-objective simplex method [EXAMS p27], which comes back in [[l15-multi-objective-optimisation#Putting it together|Chapter 15]].
 
 ## Slide map
 

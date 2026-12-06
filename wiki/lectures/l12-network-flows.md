@@ -415,7 +415,7 @@ Check: $7 \cdot 5 + 8 \cdot 5 + 0 + 9 \cdot 5 + 6 \cdot 1 + 5 \cdot 4 + 4 \cdot 
 > [!question]- Check yourself: in iteration 1, why may arc (2, 3) not enter?
 > It's at its lower bound with $\bar c_{23} = -4 \le 0$. The only way to move it is up, and every unit sent along it instead of the tree route would *cost* 4 more. So it already satisfies the optimality condition.
 
-**How the MAP asks this:** "check this flow with the primal network simplex; if it isn't optimal, do the next iteration" was a 4–5 point question in the partials and re-dos from 2012 to 2015 [EXAMS p8, p39, p52, p66, p79]. The 30-minute MAPs since 2022 haven't asked for one, but the bi-objective version returns in Chapter 15.
+**How the MAP asks this:** "check this flow with the primal network simplex; if it isn't optimal, do the next iteration" was a 4–5 point question in the partials and re-dos from 2012 to 2015 [EXAMS p8, p39, p52, p66, p79]. The 30-minute MAPs since 2022 haven't asked for one, but the bi-objective version returns in [[l15-multi-objective-optimisation#5. The bi-objective network simplex, briefly|Chapter 15]].
 
 *Sources: [W910 p11, p17–23], [MCNFN p4–12]*
 

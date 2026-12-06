@@ -309,7 +309,7 @@ flowchart LR
 ```
 
 > [!tip] Claude's take: a route for the time you have
-> Read Chapters 2–6 carefully first: MAP 1's 12-point solving group rests on them, and so does the network simplex. If the project needs you before Christmas, read the modelling Chapters 7 and 8 early. In MAP 2, Chapter 15 alone carried 7.5 of 20 points in 2025. Keep the last week before 27 January for timed past papers.
+> Read Chapters 2–6 carefully first: MAP 1's 12-point solving group rests on them, and so does the network simplex. If the project needs you before Christmas, read the modelling Chapters 7 and 8 early. In MAP 2, [[l15-multi-objective-optimisation|Chapter 15]] alone carried 7.5 of 20 points in 2025. Keep the last week before 27 January for timed past papers.
 
 "Claude's take", "Claude's example" and "(Claude)" mark material from Claude rather than the course. For a second explanation, the main textbook is Hillier and Lieberman, *Introduction to Operations Research*, 8th edition.
 

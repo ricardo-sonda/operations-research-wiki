@@ -458,7 +458,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 > 2. The handwritten answer ends with $t = [4^4, 15]$: $x = (0, 1, 0, 1)$, value 15. It draws all six states 0–5 in every layer and crosses out the unreachable ones, which is a tidy way to work on paper.
 > 3. **(b).** *Claude's note:* read it as "the layers are defined by the objects", one layer per object. Inside a layer the states are the capacities used, so the official wording is loose.
 
-- **Bi-objective version (MAP 2).** Chapter 15 reuses this chapter's example with a second value per item. Each arc then carries a pair of values, and a state can keep several labels [W1112 p34–35]. The 2022 and 2025 MAP 2s ask for such labels, for example [EXAMS p287].
+- **Bi-objective version (MAP 2).** [[l15-multi-objective-optimisation#10. Bi-objective knapsack: dynamic programming with several labels|Chapter 15]] reuses this chapter's example with a second value per item. Each arc then carries a pair of values, and a state can keep several labels [W1112 p34–35]. The 2022 and 2025 MAP 2s ask for such labels, for example [EXAMS p287].
 
 ## Slide map
 
