@@ -62,8 +62,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q1a|2025 MAP 1 Q1a]]–[[map1-2025-10-03#Q1b|b]]: lot-sizing with setups, meaning of the variables and the period-2 demand constraint [EXAMS p278]
 - [[map1-redo-2024-11-06#Q1a|2024 MAP 1 re-do Q1a]]–[[map1-redo-2024-11-06#Q1c|c]]: generalised assignment, variables, bin capacity, write the objective [EXAMS p262]; [[map1-redo-2024-11-06#Q5|Q5]]: TSP statements [EXAMS p263]
 - [[map1-2024-10-04#Q1a|2024 MAP 1 Q1a]]–[[map1-2024-10-04#Q1c|c]]: capacitated facility location [EXAMS p257]; [[map1-2024-10-04#Q4|Q4]]: lot-sizing inventory balance [EXAMS p258]
-- 2023 MAP 1 re-do Q1a–c: multiple knapsack with copies; (c) explain why a constraint is needed [EXAMS p242]
-- 2023 MAP 1 Q1a–c: cutting stock [EXAMS p237]; Q4: pick the knapsack model; Q5: just-in-time earliness and tardiness [EXAMS p238]
+- [[map1-redo-2023-11-06#Q1a|2023 MAP 1 re-do Q1a]]–[[map1-redo-2023-11-06#Q1c|c]]: multiple knapsack with copies; (c) explain why a constraint is needed [EXAMS p242]
+- [[map1-2023-10-11#Q1a|2023 MAP 1 Q1a]]–[[map1-2023-10-11#Q1c|c]]: cutting stock [EXAMS p237]; [[map1-2023-10-11#Q4|Q4]]: pick the knapsack model; [[map1-2023-10-11#Q5|Q5]]: just-in-time earliness and tardiness [EXAMS p238]
 - 2022 MAP 1 re-do Q1c: "any objective works?" for the contiguous-ones problem [EXAMS p225]; Q3: parts of a decision-making process; Q5: TSP and subtour statements [EXAMS p226]
 - 2022 MAP 1 Q1a–c: Sudoku [EXAMS p213]
 - Older papers asked for whole models: see [[l07-building-milp-models#Practice|Chapter 7's practice list]].
@@ -92,8 +92,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q3|2025 MAP 1 Q3]]: if $y_1 = 1$ then $y_2$ or $y_3$ [EXAMS p279]
 - [[map1-redo-2024-11-06#Q3|2024 MAP 1 re-do Q3]]: $z = 0$ if $x = 0$ or $y = 0$, with integer $z \le n$ [EXAMS p263]
 - [[map1-2024-10-04#Q3|2024 MAP 1 Q3]]: exactly $k$ of $n$; [[map1-2024-10-04#Q5|Q5]]: purpose of the satisfiability problem [EXAMS p258]
-- 2023 MAP 1 re-do Q2: $z = 1$ if $x = y = 1$; Q4: at most $k$ items [EXAMS p243]
-- 2023 MAP 1 Q2: product of $n$ binaries; Q3: $z = 0$ if $x = y = 0$ [EXAMS p238]
+- [[map1-redo-2023-11-06#Q2|2023 MAP 1 re-do Q2]]: $z = 1$ if $x = y = 1$; [[map1-redo-2023-11-06#Q4|Q4]]: at most $k$ items [EXAMS p243]
+- [[map1-2023-10-11#Q2|2023 MAP 1 Q2]]: product of $n$ binaries; [[map1-2023-10-11#Q3|Q3]]: $z = 0$ if $x = y = 0$ [EXAMS p238]
 - 2022 MAP 1 re-do Q2: linearise $xyz$ [EXAMS p225]; Q4: item $k$ if items $i$ and $j$ [EXAMS p226]
 - 2022 MAP 1 Q3: at most $k$ items; Q5: CNF transformation rules [EXAMS p214]
 - Also in the February 2022 exam: product of $n$ binaries, and $xy$ via CNF [EXAMS p204–211].
@@ -120,7 +120,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-redo-2025-11-05#Q3|2025 MAP 1 re-do Q3]]: suggest a value for M [EXAMS p291]
 - [[map1-2025-10-03#Q1c|2025 MAP 1 Q1c]]: big-M link between production and setup, and the value of M [EXAMS p278]
 - [[map1-redo-2024-11-06#Q4|2024 MAP 1 re-do Q4]]: sequencing with setups, which big-M rows are correct [EXAMS p263]
-- 2023 MAP 1 re-do Q5: sequencing with setups [EXAMS p243]
+- [[map1-redo-2023-11-06#Q5|2023 MAP 1 re-do Q5]]: sequencing with setups [EXAMS p243]
 - 2022 MAP 1 re-do Q1a–b: $p$ contiguous ones, the auxiliary binaries and the big-M pair [EXAMS p225]
 - 2022 MAP 1 Q4: linearising the makespan [EXAMS p214]
 
@@ -144,7 +144,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q2|2025 MAP 1 Q2]]: integer $0 \le x \le u$ with binaries [EXAMS p278]
 - [[map1-redo-2024-11-06#Q2|2024 MAP 1 re-do Q2]]: what $x = y_1 + 2y_2 + \dots + 5y_5$ with $\sum y = 1$ is [EXAMS p263]
 - [[map1-2024-10-04#Q2|2024 MAP 1 Q2]]: $x \in [0, 2] \cup [4, 7.5]$ [EXAMS p258]
-- 2023 MAP 1 re-do Q3: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
+- [[map1-redo-2023-11-06#Q3|2023 MAP 1 re-do Q3]]: $x \in \{2, 3, 4, 7\}$ [EXAMS p243]
 - 2022 MAP 1 Q2: binary expansion of $0 \le x \le u$ [EXAMS p214]
 - Also: $x \in \{0, 1, 2, 3\}$ in the November 2021 exam [EXAMS p198–203].
 
@@ -171,8 +171,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q4|2025 MAP 1 Q4]]: primal–dual statements for a max primal [EXAMS p279]
 - [[map1-redo-2024-11-06#II.1|2024 MAP 1 re-do II.1]]: reading the dual from an optimal primal tableau [EXAMS p264]
 - [[map1-2024-10-04#II.1|2024 MAP 1 II.1]]: when a dual-simplex iteration is done [EXAMS p259]
-- 2023 MAP 1 re-do II.1: duality statements [EXAMS p244]
-- 2023 MAP 1 II.1: weak and strong duality [EXAMS p239]
+- [[map1-redo-2023-11-06#II.1|2023 MAP 1 re-do II.1]]: duality statements [EXAMS p244]
+- [[map1-2023-10-11#II.1|2023 MAP 1 II.1]]: weak and strong duality [EXAMS p239]
 - 2022 MAP 1 re-do II.1: what complementary slackness is used for [EXAMS p227]
 - 2022 MAP 1 II.1: primal against dual simplex [EXAMS p215]
 - Also: "when is the dual simplex used?" in the November 2021 exam [EXAMS p201].
@@ -199,8 +199,8 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q5|2025 MAP 1 Q5]]: optimal path [EXAMS p279]
 - [[map1-redo-2024-11-06#II.2|2024 MAP 1 re-do II.2]]: optimal path [EXAMS p264]
 - [[map1-2024-10-04#II.2|2024 MAP 1 II.2]]: optimal path [EXAMS p259]
-- 2023 MAP 1 re-do II.2: label of $t$ [EXAMS p244]
-- 2023 MAP 1 II.2: label of $4^4$ [EXAMS p239]
+- [[map1-redo-2023-11-06#II.2|2023 MAP 1 re-do II.2]]: label of $t$ [EXAMS p244]
+- [[map1-2023-10-11#II.2|2023 MAP 1 II.2]]: label of $4^4$ [EXAMS p239]
 - 2022 MAP 1 re-do II.2: label of $4^4$ [EXAMS p227]
 - 2022 MAP 1 II.2: label of $4^3$ [EXAMS p215]
 - Older full solves: [[l09-knapsack-and-dynamic-programming#Practice|Chapter 9's practice list]].
@@ -255,7 +255,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q7a|2025 MAP 1 Q7a]]–[[map1-2025-10-03#Q7b|b]] (a minimisation) [EXAMS p281–282]
 - [[map1-redo-2024-11-06#II.3a|2024 MAP 1 re-do II.3a]]–[[map1-redo-2024-11-06#II.3b|b]] [EXAMS p265]
 - [[map1-2024-10-04#II.3a|2024 MAP 1 II.3a]]–[[map1-2024-10-04#II.3b|b]] [EXAMS p260]
-- 2023 MAP 1 re-do II.3a–b [EXAMS p245]
+- [[map1-redo-2023-11-06#II.3a|2023 MAP 1 re-do II.3a]]–[[map1-redo-2023-11-06#II.3b|b]] [EXAMS p245]
 - 2022 MAP 1 re-do II.3a–b [EXAMS p228]
 - 2022 MAP 1 II.3b: fill in the root node's box [EXAMS p216]
 - Older papers drew the whole tree: [[l10-branch-and-bound#Practice|Chapter 10's practice list]].
@@ -284,7 +284,7 @@ The 2022 and 2024 MAP 2s had no heuristics group, which is why P17 and P18 reach
 - [[map1-2025-10-03#Q6b|2025 MAP 1 Q6b]]: present a cut [EXAMS p280]
 - [[map2-redo-2024-11-06#I.1b|2024 MAP 2 re-do I.1b]]: present a cut [EXAMS p273]; [[map2-redo-2024-11-06#I.1c|I.1c]]: what Chvátal–Gomory is for [EXAMS p274]
 - [[map2-2024-10-22#I.1b|2024 MAP 2 I.1b]]: give a valid inequality [EXAMS p267]; [[map2-2024-10-22#I.1c|I.1c]]: convex hull [EXAMS p268]
-- 2023 MAP 1 II.3a–b: valid and/or a cut; convex hull [EXAMS p240]
+- [[map1-2023-10-11#II.3a|2023 MAP 1 II.3a]]–[[map1-2023-10-11#II.3b|b]]: valid and/or a cut; convex hull [EXAMS p240]
 - 2022 MAP 2 re-do I.1b: valid and/or a cut [EXAMS p231]; I.1c: convex hull [EXAMS p232]
 - 2022 MAP 2 I.1b: valid and/or a cut [EXAMS p219]; I.1c: convex hull; I.1d: Chvátal–Gomory with given multipliers [EXAMS p220]
 - Also: "what is a cut?" in the November 2021 exam [EXAMS p201]; "branch-and-bound plus cuts is called…" in the February 2022 exam ([[l11-cutting-planes-and-preprocessing#6. Branch-and-cut|Chapter 11 §6]]) [EXAMS p204–211].

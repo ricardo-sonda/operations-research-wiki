@@ -386,7 +386,7 @@ The MAP version of this chapter is one short group. The October 2024 MAP 2 and t
 
 ### Past MAPs: valid inequalities, cuts, convex hulls
 
-Seven of the sixteen MAP papers since 2022 have this group, worth 25 points in total. Besides the ones worked above (the October 2025 MAP 1 also has [[map1-2025-10-03#Q6b|its own page]], and so do the [[map2-2024-10-22#I.1b|October 2024 MAP 2]] and the [[map2-redo-2024-11-06#I.1b|November 2024 re-do]]):
+Seven of the sixteen MAP papers since 2022 have this group, worth 25 points in total. Besides the ones worked above (the October 2025 MAP 1 also has [[map1-2025-10-03#Q6b|its own page]], and so do the [[map1-2023-10-11#II.3a|October 2023 MAP 1]], the [[map2-2024-10-22#I.1b|October 2024 MAP 2]] and the [[map2-redo-2024-11-06#I.1b|November 2024 re-do]]):
 
 > [!question] Past MAP: October 2023 MAP 1, question II.3 (2 + 2 points)
 > The same instance as section 1's worked example (max $x_1 + 4x_2$, $2x_1 + 3x_2 \le 11$, $x_1 + x_2 \le 5$): (a) is $-3x_1 + x_2 \le 3$ valid and/or a cut? (b) the constraints of the convex hull?

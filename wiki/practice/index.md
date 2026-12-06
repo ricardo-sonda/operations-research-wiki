@@ -31,9 +31,9 @@ Multiple choice with tick boxes (in 2025, letters copied into a table on the cov
 | 22 Oct 2024 | MAP 2 (with a "solving MILP" group, no heuristics) | 266–271 | ticked boxes, handwritten | [[map2-2024-10-22\|MAP 2 2024]] |
 | 4 Oct 2024 | MAP 1 | 256–260 | ticked boxes, handwritten | [[map1-2024-10-04\|MAP 1 2024]] |
 | 6 Nov 2023 | MAP 2 re-do | 251–255 | ticked boxes, handwritten | coming |
-| 6 Nov 2023 | MAP 1 re-do | 241–245 | ticked boxes, handwritten | coming |
+| 6 Nov 2023 | MAP 1 re-do | 241–245 | ticked boxes, handwritten | [[map1-redo-2023-11-06\|MAP 1 re-do 2023]] |
 | 25 Oct 2023 | MAP 2 | 246–250 | ticked boxes, handwritten | coming |
-| 11 Oct 2023 | MAP 1 | 236–240 | ticked boxes, handwritten | coming |
+| 11 Oct 2023 | MAP 1 | 236–240 | ticked boxes, handwritten | [[map1-2023-10-11\|MAP 1 2023]] |
 | 14 Nov 2022 | MAP 2 re-do (with a "solving MILP" group) | 230–235 | ticked boxes, handwritten | coming |
 | 14 Nov 2022 | MAP 1 re-do | 224–229 | ticked boxes | coming |
 | 31 Oct 2022 | MAP 2 (with a "solving MILP" group, no heuristics) | 218–223 | ticked boxes, handwritten | coming |
