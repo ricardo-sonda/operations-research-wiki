@@ -450,7 +450,7 @@ Try it on paper first.
 
 ## Practice
 
-**Assignment, optimal value (MAP 2, 2.5 points).** [[map2-redo-2025-11-05#Q4|November 2025 re-do Q4]] (section 3); October 2024 II.2 (check in section 3); November 2023 re-do I.3, below.
+**Assignment, optimal value (MAP 2, 2.5 points).** [[map2-redo-2025-11-05#Q4|November 2025 re-do Q4]] (section 3); [[map2-2024-10-22#II.2|October 2024 II.2]] (check in section 3); November 2023 re-do I.3, below.
 
 > [!success]- November 2023 re-do, I.3: rows (9, 11, 14, 11), (6, 15, 13, 13), (12, 13, 6, 8), (8, 7, 10, 9); options 34, 26, 30, 38
 >
@@ -460,7 +460,7 @@ Try it on paper first.
 
 **Hungarian, statements and full runs.**
 
-- November 2024 re-do II.2 (section 3); 2021 exam III.2: at most one framed zero per row and column [EXAMS p198–203].
+- [[map2-redo-2024-11-06#II.2|November 2024 re-do II.2]] (section 3); 2021 exam III.2: at most one framed zero per row and column [EXAMS p198–203].
 - December 2012 partial 2.1: rows (90, 75, 75, 80), (35, 85, 55, 65), (125, 95, 90, 105), (45, 110, 95, 115). Typed answer (1, 2), (2, 4), (3, 3), (4, 1), cost 275, after two rounds of step 4 [EXAMS p11]. Claude: (1, 4), (2, 3), (3, 2), (4, 1) also costs 275.
 - Handwritten runs: December 2014 partial 2.2 (cost 30), January 2016 re-do 2.2 (680), December 2016 partial 2.1 (222). January 2015 re-do 2.2 is unbalanced, with no official answer (Claude: add a dummy column of zeros, and a big cost $M$ for the forbidden pairing) [EXAMS p67–72, p81–88, p108–115, p122–127].
 
@@ -468,7 +468,9 @@ Try it on paper first.
 
 **Negative cycles (older papers).** December 2013 partial 2.1 (section 4). December 2014 partial 2.1: first cycle $(6, 3), (3, 2), (2, 6)$ of cost $-17$, $\Delta = 2$, cost 407 → 373 [EXAMS p67–72]. January 2016 re-do 2.1: not optimal, cycle $(4, 2), (2, 3), (3, 4)$ of cost $-7$ [EXAMS p108–115].
 
-**Minimum spanning tree.** [[map2-2025-10-20#Q4|October 2025 Q4]] (section 5); October 2022 II.3–II.4 (checks in section 5). January 2013 final A4.1: edges {1, 2} 1, {1, 3} 1, {2, 3} 1, {2, 4} 2, {3, 4} 8, {3, 5} 9, {4, 5} 4; typed answer {1, 2}, {1, 3}, {2, 4}, {4, 5}, cost 8, plus the binary model [NFEX p8]. Claude: its triangle constraint printed as $x_{35} + x_{35} + x_{45} \le 2$ should read $x_{34} + x_{35} + x_{45} \le 2$. 2021 exam III.3: Kruskal solves the MST [EXAMS p198–203]. Exercise 10 of the sheet: three MST instances, no solutions [EXR p6].
+**Minimum spanning tree.** [[map2-2025-10-20#Q4|October 2025 Q4]] (section 5); October 2022 II.3–II.4 (checks in section 5).
+
+**Older minimum spanning tree questions.** January 2013 final A4.1: edges {1, 2} 1, {1, 3} 1, {2, 3} 1, {2, 4} 2, {3, 4} 8, {3, 5} 9, {4, 5} 4; typed answer {1, 2}, {1, 3}, {2, 4}, {4, 5}, cost 8, plus the binary model [NFEX p8]. Claude: its triangle constraint printed as $x_{35} + x_{35} + x_{45} \le 2$ should read $x_{34} + x_{35} + x_{45} \le 2$. 2021 exam III.3: Kruskal solves the MST [EXAMS p198–203]. Exercise 10 of the sheet: three MST instances, no solutions [EXR p6].
 
 ## Slide map
 

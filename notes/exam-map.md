@@ -49,7 +49,7 @@ Source: `raw/exams/All_Exams_2012_2026.pdf` (300 pages), cited as `[EXAMS pN]`. 
 | 37 | 2023-m2r | 251–255 | 2023-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 38 | 2024-m1 | 256–260 | 2024-10-04 | MAP 1 (Version A) | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 39 | 2024-m1r | 261–265 | 2024-11-06 | MAP 1 re-do (Version A) | 30m | MCQ + short | ticked boxes + handwritten |  |
-| 40 | 2024-m2 | 266–271 | 2024-10-22 | MAP 2 | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' group; no heuristics |
+| 40 | 2024-m2 | 266–271 | 2024-10-22 | MAP 2 (Version A) | 30m | MCQ + short | ticked boxes + handwritten | Includes a 'Solving MILP' group; no heuristics |
 | 41 | 2024-m2r | 272–276 | 2024-11-06 | MAP 2 re-do | 30m | MCQ + short | ticked boxes + handwritten |  |
 | 42 | 2025-m1 | 277–282 | 2025-10-03 | MAP 1 (Version A) | 30m | MCQ + short | answer table on cover + handwritten | Boxes not ticked; letters written in the cover table |
 | 43 | 2025-m2 | 283–288 | 2025-10-20 | MAP 2 (Version A) | 30m | MCQ + short | answer table on cover (hw letters) |  |
@@ -738,9 +738,10 @@ Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = ne
 
 - **No official answers:** the two 2015 re-dos (typed, blank answer spaces). The three typed 2025 papers do have keys: letters handwritten in each cover's answer table (p283, p289, p295) and short written answers on p290–291 (found 2026-12-05; vector handwriting the text layer misses). The MAP 2s also have handwritten answers to open questions 2 and 9 (p284, p288, p296, p300).
 - **Pointer-only "answers"** ("see lectures", "see past exams", "same as the partial"): 2013-p2 3.2; 2014-r2 3.2; 2014-p2 1.1, 3.1, 3.2, 4.1; 2015-p2 3.2; 2016-r2 3.2; 2017-r2 4.1; 2018-r2 4; 2019-p2 1.1, 3.2, 4; all of 2020-r1; 2020-r2 1.1, 3.2, 4; 2021 exam I.1 in versions A/B (answered in C).
-- **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1, 2023 MAP 2 III.1, 2023 MAP 2 re-do III.2, 2024 MAP 2 re-do III.3) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
+- **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1, 2023 MAP 2 III.1, 2023 MAP 2 re-do III.2; the 2024 MAP 2 re-do III.3 list was checked 2026-12-06 and fits capacity 10) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
 - **Handwritten B&B trees and tableaus (2014–2020):** only the LP and integer optima are recorded here. The node-by-node values need a zoomed render, and should be recomputed by script anyway (CLAUDE.md §1.4).
 - **Point inconsistencies:** 2014-r1 prints 3.1 as [4] under a 7-point section, so the paper sums to 17 (a 3-point part may be missing from the scan). 2017-p2, 2019-p2 and 2020-r2 have no question 2.1 (section II starts at 2.2; the 2017 header is corrected by hand to 4.5 pts).
-- **Ambiguous ticks:** 2024 MAP 2 II.1 has (b) ticked and (d) marked "OR". 2021 Version A II.1 has a faint mark in (a) as well as the tick in (d). Versions A and B of the 2021 exam were not transcribed separately. The versions also negate some statements (2021 V.1), so compare wording, not letters. EXAMS p211 (end of the 2022 exam) is blank.
+- **Ambiguous ticks:** 2024 MAP 2 II.1 has (b) ticked and (d) marked "OR": not a real ambiguity, node 6 ties at cost 9, so both labels are correct (checked 2026-12-06). 2021 Version A II.1 has a faint mark in (a) as well as the tick in (d). Versions A and B of the 2021 exam were not transcribed separately. The versions also negate some statements (2021 V.1), so compare wording, not letters. EXAMS p211 (end of the 2022 exam) is blank.
 - Every paper had a readable date.
+- 2024 MAP 2 I.1a: the figure legend was corrected by hand from 3x1+2x2=0 to 2x1+5x2=0 [EXAMS p267].
 

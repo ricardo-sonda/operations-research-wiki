@@ -368,7 +368,7 @@ Try it on paper first.
 **Label of node 6 (MAP 2, 2.5 points, seven of the last eight MAP 2s).**
 
 - [[map2-2025-10-20#Q1|October 2025 MAP 2, question 1]]: worked in section 1.
-- October 2024 MAP 2, question II.1: same six-node shape with arcs (1, 2) 5, (1, 3) 3, (3, 2) 3, (2, 4) 2, (3, 4) 6, (3, 5) 2, (4, 5) 1, (5, 4) 2, (4, 6) 2, (5, 6) 4. Options $[4, 8]$, $[4, 9]$, $[5, 8]$, $[5, 9]$.
+- [[map2-2024-10-22#II.1|October 2024 MAP 2, question II.1]]: same six-node shape with arcs (1, 2) 5, (1, 3) 3, (3, 2) 3, (2, 4) 2, (3, 4) 6, (3, 5) 2, (4, 5) 1, (5, 4) 2, (4, 6) 2, (5, 6) 4. Options $[4, 8]$, $[4, 9]$, $[5, 8]$, $[5, 9]$.
 
 > [!success]- Official answer
 >
@@ -376,7 +376,7 @@ Try it on paper first.
 >
 > **(b) $[4, 9]$, with (d) $[5, 9]$ also marked as correct.** Node 3 gets 3, nodes 2 and 5 get 5 (2 directly, 5 via 3). Node 4 gets $\min(5 + 2, 3 + 6, 5 + 2) = 7$, and node 6 gets $\min(7 + 2, 5 + 4) = 9$: a tie between predecessors 4 and 5 (Claude).
 
-- November 2024 MAP 2 re-do, question II.1: the same network with the two arcs between 4 and 5 swapped, (4, 5) cost 2 and (5, 4) cost 1. Answer (a) $[4, 8]$: node 4 now gets $5 + 1 = 6$ from node 5, and node 6 gets $6 + 2 = 8$ [EXAMS p274].
+- [[map2-redo-2024-11-06#II.1|November 2024 MAP 2 re-do, question II.1]]: the same network with the two arcs between 4 and 5 swapped, (4, 5) cost 2 and (5, 4) cost 1. Answer (a) $[4, 8]$: node 4 now gets $5 + 1 = 6$ from node 5, and node 6 gets $6 + 2 = 8$ [EXAMS p274].
 - October 2023 MAP 2 (I.1, answer (b) $[5, 12]$) and November 2023 re-do (I.1, answer (d) $[5, 9]$), and the two 2022 MAP 2s (II.1) [EXAMS p218–223, p230–235, p247, p252].
 - Statements: February 2022 exam, question III.3. Of four claims about Dijkstra, only "it uses temporary and permanent labels" is true; it doesn't solve min-cost flow, assignment or max flow [EXAMS p208].
 
@@ -385,14 +385,14 @@ Try it on paper first.
 - January 2020 re-do, question 2.2: worked in section 2.
 - A 4-point Dijkstra question solved in the network-flow exercise set: arcs (1, 2) 4, (1, 3) 16, (2, 3) 2, (2, 4) 10, (2, 6) 11, (3, 4) 14, (4, 5) 4, (5, 3) 2, (4, 6) 20, (5, 6) 4. Official labels: 2 $[1, 4]$, 3 $[2, 6]$, 4 $[2, 14]$, 5 $[4, 18]$, 6 $[2, 15]$ [NFEX p1]. The next page solves a Bellman–Ford run with the same arc-order table [NFEX p2].
 - January 2018 re-do, question 2.2 (Bellman–Ford) [EXAMS p156–162].
-- Negative cycles: October 2024 MAP 2, II.4, in section 2.
+- Negative cycles: [[map2-2024-10-22#II.4|October 2024 MAP 2, II.4]], in section 2.
 
 **Sensitivity.** [[map2-redo-2025-11-05#Q2|November 2025 MAP 2 re-do, question 2]]: worked in section 3.
 
 **Maximum flow and minimum cut.**
 
 - [[map2-2025-10-20#Q2|October 2025 MAP 2, question 2]]: [[l13-shortest-paths-and-max-flow#Putting it together]]. [[map2-redo-2025-11-05#Q1|November 2025 re-do, question 1]]: section 5.
-- November 2024 MAP 2 re-do, question II.3 (2.5 points): write all the arcs of the minimum cut from 1 to 6, with capacities (1, 2) 3, (1, 3) 4, (3, 2) 1, (2, 4) 1, (3, 4) 1, (3, 5) 2, (4, 5) 3, (4, 6) 5, (5, 6) 4.
+- [[map2-redo-2024-11-06#II.3|November 2024 MAP 2 re-do, question II.3]] (2.5 points): write all the arcs of the minimum cut from 1 to 6, with capacities (1, 2) 3, (1, 3) 4, (3, 2) 1, (2, 4) 1, (3, 4) 1, (3, 5) 2, (4, 5) 3, (4, 6) 5, (5, 6) 4.
 
 > [!success]- Official answer
 >

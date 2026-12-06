@@ -10,15 +10,15 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## In progress
 - Writing chapters one at a time (Ricardo, 2026-12-05: one lecture at a time; stop before the 5-hour usage limit and resume after the reset). Each chapter: one writer agent following `notes/chapter-plan.md` (§A rules + §B spec), self-checked, no separate verifiers; then link it in `wiki/lectures/index.md`, add its gaps to `wiki/meta/gaps.md`, commit.
-- **All 16 chapters are written** (2026-12-06). Next is the practice layer (item 2 below).
+- **All 16 chapters are written** (2026-12-06). **Practice layer in progress** (spec: `notes/chapter-plan.md` §D): `exam-patterns.md` (P1–P18, retired R1–R5), `study-plan.md`, `practice/index.md` and past-paper pages for the 2025 and 2024 MAPs (8 papers) are written. **Next:** 2023 MAP 1 pair (p236–245), 2023 MAP 2 pair (p246–255), then the 2022 MAPs and the 2021/2022 exams, one pair per agent, each ~11–13% of the 5-hour window. Then ask Ricardo how to cover the 2012–2020 open-question papers (full pages or a compact index).
 - Writer briefs: give the writer the current session's scratchpad path (the one in `notes/chapter-plan.md` §A2 is stale) and tell it which earlier chapters it builds on.
 
 ## Next
 1. ~~Chapters 1–16~~ done.
-2. Past-paper pages (`wiki/practice/exams/`), `exam-patterns.md`, `study-plan.md`: build from `notes/exam-map.md` (45 papers mapped).
+2. Past-paper pages (`wiki/practice/exams/`): in progress, see above. `exam-patterns.md` and `study-plan.md` done.
 3. Topic cards (revision layer) once the chapters exist.
 4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide.
-5. Ask Ricardo before creating the GitHub repo `operations-research-wiki` and pushing (outward-facing).
+5. ~~GitHub repo~~: exists and is public (`ricardo-sonda/operations-research-wiki`, site https://ricardo-sonda.github.io/operations-research-wiki/). Ricardo asked to push on 2026-12-06.
 
 ## Decisions (from Ricardo, 2026-11-29)
 - Lecture pages teach fully and gently; topic pages become short revision cards that link back.
@@ -36,3 +36,4 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 - 2026-12-05 (session 3): wrote chapters 7 (MILP models, 4,999 words) and 8 (modelling tricks, 5,141 words) with one writer agent each; linked them, logged seven new source slips in `gaps.md`. Found the handwritten 2025 answer keys; relabelled the Chapter 2 and 4 answers as official (they agreed) and fixed the exam map, `sources.md` and `gaps.md`. Then chapters 9 (knapsack and DP, 4,120 words) and 10 (branch-and-bound, 5,086 words), with their links and slips; fixed the folded-callout leak site-wide. Stopped after chapter 10 at Ricardo's request, at about 25% of the 5-hour window.
 - 2026-12-05 (session 3, evening): wrote chapters 11–14 one at a time (each ~13–20% of the 5-hour window), linked them, logged their slips in gaps.md. Stopped at 82%; timer set for 01:27 to resume with chapter 15.
 - 2026-12-06 (session 3, night, after the timer): wrote chapters 15 (multi-objective, 4,390 words) and 16 (heuristics, 4,431 words), about 19% of the 5-hour window each; linked them and logged their slips (achievement-function ρ sign, 2013 simulated-annealing answer, the $V^3$ size formula). Checked the 2021 exam's Versions A and C: they negate some statements, so their letter keys differ legitimately; noted in the exam map.
+- 2026-12-06 (session 3, day): pushed to GitHub at Ricardo's request (site deployed). Wrote the practice spec (§D), the exam patterns, study plan and practice index, and past-paper pages for the 2025 and 2024 MAPs (8 papers, two per agent). Made same-page anchor links explicit (Quartz drops `[[#...]]` in tables). Stopped at ~76% of the 5-hour window; timer set to resume with the 2023 MAPs.
