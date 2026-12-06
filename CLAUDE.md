@@ -29,6 +29,8 @@ README.md          short intro + build instructions
 raw/               course files as downloaded (gitignored, never published)
   admin/ lectures/ exercises/ exams/ solutions/ project/
   _extracted/      machine text + images (gitignored, regenerable)
+project/           group-project workspace: Gira data, test.py, instructions (copied from raw/project/).
+                   Committed at Ricardo's request to share with his group, so everything in it is public
 tools/             extract.py, highlights.py, check_links.py, readability.py, figures/*.py
 site/              Quartz config + build.sh (pinned Quartz version)
 wiki/              everything published (Quartz content root)
