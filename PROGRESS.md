@@ -17,7 +17,7 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 1. ~~Chapters 1–16~~ done.
 2. Past-paper pages (`wiki/practice/exams/`): in progress, see above. `exam-patterns.md` and `study-plan.md` done.
 3. Topic cards (revision layer) once the chapters exist.
-4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide. The group's own files go in `project/` (top level, committed 2026-12-06 at Ricardo's request to share with his group; public like the rest of the repo). So far it only holds the same starting material as `raw/project/`.
+4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide. The group's own files go in `project/` (top level, committed 2026-12-06 at Ricardo's request to share with his group; public like the rest of the repo). It holds the starting material from `raw/project/` plus `SKELETON.md` (2026-12-06): question, draft MILP, data plan, experiments, report outline and schedule.
 5. ~~GitHub repo~~: exists and is public (`ricardo-sonda/operations-research-wiki`, site https://ricardo-sonda.github.io/operations-research-wiki/). Ricardo asked to push on 2026-12-06.
 
 ## Decisions (from Ricardo, 2026-11-29)
