@@ -10,11 +10,11 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 
 ## In progress
 - Writing chapters one at a time (Ricardo, 2026-12-05: one lecture at a time; stop before the 5-hour usage limit and resume after the reset). Each chapter: one writer agent following `notes/chapter-plan.md` (§A rules + §B spec), self-checked, no separate verifiers; then link it in `wiki/lectures/index.md`, add its gaps to `wiki/meta/gaps.md`, commit.
-- **Written:** chapters 1–14. **Next:** chapter 15 (`l15-multi-objective-optimisation`), then 16. Builds on: 15 ← chapters 3–4 (simplex), 9 (knapsack DP), 12–13 (network simplex, shortest-path labels); 16 ← chapter 9 (greedy knapsack preview).
+- **All 16 chapters are written** (2026-12-06). Next is the practice layer (item 2 below).
 - Writer briefs: give the writer the current session's scratchpad path (the one in `notes/chapter-plan.md` §A2 is stale) and tell it which earlier chapters it builds on.
 
 ## Next
-1. Chapters 11–16, one at a time (spec in `notes/chapter-plan.md` §B). After each: link it, apply its cross-page notes, commit, check usage.
+1. ~~Chapters 1–16~~ done.
 2. Past-paper pages (`wiki/practice/exams/`), `exam-patterns.md`, `study-plan.md`: build from `notes/exam-map.md` (45 papers mapped).
 3. Topic cards (revision layer) once the chapters exist.
 4. Project section (`wiki/project/`): rules, timeline, MILP modelling guide.
@@ -35,3 +35,4 @@ Status board for resuming across sessions. Update it at every checkpoint and com
 - 2026-12-05 (session 2): after the usage limit cut the parallel batch, switched to one chapter at a time. Finished and committed chapters 1, 2, 5 (drafts from the cut batch, finished by agents) and wrote chapter 6. Exam map of all 45 papers in `notes/exam-map.md`. Stopped at 75% of the 5-hour window; timer set to resume with chapter 7 after the reset.
 - 2026-12-05 (session 3): wrote chapters 7 (MILP models, 4,999 words) and 8 (modelling tricks, 5,141 words) with one writer agent each; linked them, logged seven new source slips in `gaps.md`. Found the handwritten 2025 answer keys; relabelled the Chapter 2 and 4 answers as official (they agreed) and fixed the exam map, `sources.md` and `gaps.md`. Then chapters 9 (knapsack and DP, 4,120 words) and 10 (branch-and-bound, 5,086 words), with their links and slips; fixed the folded-callout leak site-wide. Stopped after chapter 10 at Ricardo's request, at about 25% of the 5-hour window.
 - 2026-12-05 (session 3, evening): wrote chapters 11–14 one at a time (each ~13–20% of the 5-hour window), linked them, logged their slips in gaps.md. Stopped at 82%; timer set for 01:27 to resume with chapter 15.
+- 2026-12-06 (session 3, night, after the timer): wrote chapters 15 (multi-objective, 4,390 words) and 16 (heuristics, 4,431 words), about 19% of the 5-hour window each; linked them and logged their slips (achievement-function ρ sign, 2013 simulated-annealing answer, the $V^3$ size formula). Checked the 2021 exam's Versions A and C: they negate some statements, so their letter keys differ legitimately; noted in the exam map.

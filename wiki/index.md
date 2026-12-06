@@ -8,7 +8,7 @@ updated: 2026-12-05
 A self-study wiki that replaces the IST course *Intermediate Operations Research* (CIO, *Complementos de Investigação Operacional*), 1st semester 2026/27. It's written to get you through the **MAP re-dos on 27 January 2027** and to support the group project. Everything is sourced from the course slides, exercise sheets and past papers, with citations like `[LPR p59]` (LP review deck, PDF page 59). See [[sources]].
 
 > [!warning] Under construction
-> Chapters 1–14 are written (see [[lectures/index|Chapters]]). Chapters 15 (multi-objective optimisation) and 16 (heuristics) come next, then the past-paper pages, the exam patterns and a study plan.
+> All 16 chapters are written (see [[lectures/index|Chapters]]). The past-paper pages, the exam patterns and a study plan come next, then short revision cards and the project section.
 
 > [!abstract] Course card
 > | | |
