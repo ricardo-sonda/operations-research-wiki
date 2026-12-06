@@ -1,0 +1,75 @@
+id,name,lat,lon,docks,days,change,target
+101,Alameda dos Oceanos / Rua dos Argonautas,38.756161,-9.096804,16,39,-0.87,8
+102,Porta do Mar,38.759156,-9.096439,14,36,-1.14,8
+103,Jardim da Água,38.761218,-9.095019,20,45,2.98,9
+104,Gare do Oriente,38.766716,-9.097322,40,35,2.97,19
+105,CC Vasco da Gama,38.768548,-9.096222,40,34,9.35,15
+106,Jardim Garcia da Orta,38.769459,-9.092506,14,38,1.29,6
+107,Rotunda dos Vice-Reis,38.774505,-9.095416,14,40,-3.85,9
+108,Rua do Bojador,38.774289,-9.09235,14,36,-0.11,7
+109,Alameda dos Oceanos / Rua Ilha dos Amores,38.777589,-9.094672,14,34,-8.88,11
+110,Rua de Moscavide,38.778466,-9.097068,18,38,-8.84,13
+114,Via do Oriente,38.78836,-9.09974,10,38,-2.05,6
+115,Passeio dos Heróis do Mar / Rua Capitão Cook,38.793,-9.09781,12,38,0.58,6
+208,Cais das Pombas,38.70523,-9.14373,22,36,-2.17,12
+212,Av. Infante Dom Henrique / Terminal de Cruzeiros,38.71035,-9.12769,20,34,-5.15,13
+214,Largo de Santos,38.70673,-9.15424,24,41,-2.46,13
+216,Praça D. Luís I,38.70663,-9.14655,21,38,2.87,9
+218,Cais do Sodré,38.70617,-9.14471,22,42,-1.38,12
+219,Praça do Município,38.70797,-9.13951,22,37,2.05,10
+224,Martim Moniz,38.71498,-9.13651,22,39,-2.79,12
+225,Martim Moniz,38.71526,-9.13694,16,39,-0.79,8
+303,Avenida da Liberdade / Rua das Pretas,38.71957,-9.14455,16,39,4.85,6
+304,Avenida da Liberdade / São Jorge,38.72026,-9.14637,16,39,3.77,6
+305,Avenida da Liberdade / Rua Barata Salgueiro,38.72228,-9.147,16,33,8.55,4
+306,Avenida da Liberdade / Rua Alexandre Herculano,38.72281,-9.14854,16,37,8.05,4
+307,Marquês de Pombal,38.724954,-9.149334,33,38,16.74,8
+308,Marquês de Pombal,38.7246,-9.14969,11,35,3.74,4
+309,Rua da Palma,38.71901,-9.13577,10,40,-1.7,6
+401,Rua Martens Ferrão / Av. Fontes Pereira de Melo,38.72894,-9.14742,16,33,8.73,4
+403,Av. Fontes Pereira de Melo,38.731698,-9.146522,20,40,11.15,4
+406,Praça Duque de Saldanha,38.734247,-9.145341,17,44,10.59,3
+407,Praça Duque de Saldanha,38.73434,-9.14446,17,34,5.24,6
+408,Praça Duque de Saldanha,38.733749,-9.144117,10,38,4.66,3
+412,Av. Ressano Garcia / Av. António Augusto de Aguiar,38.73448,-9.1546,16,40,1.0,8
+413,Av. Ressano Garcia / Av. António Augusto de Aguiar,38.73432,-9.15425,10,35,1.49,4
+414,Av. Duque de Ávila / Rua Pinheiro Chagas,38.735,-9.151,19,35,1.23,9
+415,Av. Duque de Ávila / Av. Conde Valbom,38.735188,-9.148443,20,36,0.19,10
+416,Av. República / Avenida Duque de Ávila,38.735304,-9.14553,16,38,4.58,6
+417,Av. Duque de Ávila / Jardim Arco Do Cego,38.735352,-9.142703,23,33,-2.27,13
+419,Av. António José de Almeida / Instituto Superior Técnico,38.73811,-9.13956,25,39,-1.95,13
+420,Av. Rovisco Pais / Av. Manuel da Maia,38.73617,-9.13672,26,37,-15.38,21
+421,Alameda D. Afonso Henriques,38.73736,-9.13416,20,38,-7.42,14
+423,Av. Conde Valbom / Rua Marquês Sá da Bandeira,38.737911,-9.152295,10,39,-0.41,5
+426,Av. Elias Garcia / Av. 5 de Outubro,38.739046,-9.14793,14,33,4.52,5
+427,Av. República / Av. Visconde Valmor,38.73812,-9.14617,12,34,4.21,4
+428,Av. República / Avenida Barbosa Du Bocage,38.74047,-9.14684,12,39,2.1,5
+430,Av. Barbosa Du Bocage / Rua Arco do Cego,38.74081,-9.14329,20,40,-0.7,10
+431,Rua do Arco Cego / Av. Magalhães Lima,38.73937,-9.14199,14,36,-3.94,9
+432,Praça de Londres,38.7407,-9.1377,10,35,-4.29,7
+442,Campo Pequeno,38.743371,-9.14523,16,33,-4.76,10
+443,Av. de Roma / Fórum Lisboa,38.74351,-9.13866,14,34,-7.32,11
+446,Av. República / Interface Entrecampos,38.74456,-9.14773,40,36,-24.97,32
+449,Av. 5 de Outubro / Rua da Cruz Vermelha,38.746836,-9.150085,14,40,-1.55,8
+450,Rua Alfredo Cortês,38.74626,-9.14399,10,37,-5.43,8
+452,Rua Teixeira de Pascoais / Rua Dr. Gama Barros,38.747751,-9.136681,10,36,-4.06,7
+453,Av. Roma / Av. EUA,38.74873,-9.14207,14,41,-6.39,10
+457,Rua Aboim Ascensão,38.74975,-9.14722,10,37,-3.68,7
+459,Rua Maria Amália Vaz de Carvalho / ES Rainha D. Leonor,38.751481,-9.141741,20,37,-6.78,13
+460,Av. Rio de Janeiro / Parque de Jogos 1º de Maio,38.75176,-9.13749,15,36,-3.17,9
+462,Campo Grande / Biblioteca Nacional,38.75027,-9.15031,29,40,0.78,14
+463,Campo Grande / Av. da Igreja,38.75243,-9.14951,10,37,-1.22,6
+464,Av. da Igreja / Rua Afonso Lopes Vieira,38.75165,-9.148427,14,35,-2.31,8
+468,Largo Frei Heitor Pinto,38.75482,-9.13827,21,39,-7.03,14
+471,Rua Lopes de Mendonça / EB São João de Brito,38.756487,-9.137337,10,35,-2.34,6
+472,Rua Marquês Soveral / ES Padre António Vieira,38.75784,-9.13608,14,37,-3.14,9
+473,Av. do Brasil / Av. de Roma,38.75643,-9.14697,14,37,-0.38,7
+474,Av. do Brasil / Av. Rio de Janeiro,38.75832,-9.1409,16,39,-4.49,10
+481,Campo Grande / Museu da Cidade,38.758207,-9.156169,20,40,-0.17,10
+483,Rua Professor Francisco Lucas Pires,38.75939,-9.16405,16,39,-3.79,10
+484,Rua Professor Vieira de Almeida,38.76081,-9.16658,22,41,-9.24,16
+485,Rua Tomás da Fonseca / Rua António Albino Machado,38.756,-9.17,10,38,-2.42,6
+486,Rua Hermano Neves / Rua José Escada,38.75954,-9.16985,14,37,-5.27,10
+487,Rua Professor João Barreira,38.76136,-9.17096,14,33,-5.33,10
+488,Rua Fernando Namora / Rua António Quadros,38.76014,-9.17526,20,33,-3.94,12
+490,Rua Fernando Namora / Azinhaga da Torre do Fato,38.76026,-9.17849,16,39,-4.67,10

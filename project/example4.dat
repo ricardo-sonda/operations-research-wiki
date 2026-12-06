@@ -1,0 +1,24 @@
+// Four-station example, small enough to check by hand. Index 0 = depot.
+// Stations A, B (too many bikes) and C, D (too few). Distances on a street grid in km, 2 min per km.
+n = 4;
+Q = 5;
+T = 120;
+sigma = 15;
+w = 0.01;
+b = [8, 7, 1, 2];
+c = [10, 10, 10, 10];
+g = [4, 4, 6, 4];
+d = [
+  [0, 3, 5, 5, 3],
+  [3, 0, 2, 6, 4],
+  [5, 2, 0, 4, 6],
+  [5, 6, 4, 0, 2],
+  [3, 4, 6, 2, 0]
+];
+t = [
+  [0, 6, 10, 10, 6],
+  [6, 0, 4, 12, 8],
+  [10, 4, 0, 8, 12],
+  [10, 12, 8, 0, 4],
+  [6, 8, 12, 4, 0]
+];
