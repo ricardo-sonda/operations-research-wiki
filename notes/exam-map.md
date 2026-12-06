@@ -368,7 +368,7 @@ Columns: Q = number as printed · Pts · Ch = chapter(s) from §A6 (first = main
 | III.3 | 1 | 14 | mst | What does Kruskal solve? | (d) none of the listed: MST |
 | IV.1 | 1.5 | 15,12 | monet | Bi-objective network simplex: entering-arc rule | (a) max ratio \|c̄²/c̄¹\| over arcs not optimal for obj 2 |
 | IV.2 | 1.5 | 15 | supp | ε-constraint statements | (c) finds some non-dominated vectors in MOLP |
-| V.1 | 1.5 | 16 | meta | SA and TS statements | (a),(b),(c),(d) |
+| V.1 | 1.5 | 16 | meta | SA and TS statements | (a),(b),(c),(d) in Version C, whose (a)/(b) read "are not …"; Version A words (a)/(b) positively, so its key is (c),(d) [EXAMS p191] |
 | V.2 | 1.5 | 16 | meta | Gray code statements | (a) obtained from binary code |
 
 ### 29. 2022-exam · 2022-02-23 · exam ("Part 1", Version A) · pp204–211
@@ -735,6 +735,6 @@ Types grouped by the 2026/27 split (MAP 1 = modelling + solving MILP, MAP 2 = ne
 - **Handwritten neighbour lists** (2022 MAP 2 re-do IV.1, 2023 MAP 2 III.1, 2023 MAP 2 re-do III.2, 2024 MAP 2 re-do III.3) are not transcribed: the scan is small and some listed vectors look inconsistent with the capacity. Re-derive them when writing those pages.
 - **Handwritten B&B trees and tableaus (2014–2020):** only the LP and integer optima are recorded here. The node-by-node values need a zoomed render, and should be recomputed by script anyway (CLAUDE.md §1.4).
 - **Point inconsistencies:** 2014-r1 prints 3.1 as [4] under a 7-point section, so the paper sums to 17 (a 3-point part may be missing from the scan). 2017-p2, 2019-p2 and 2020-r2 have no question 2.1 (section II starts at 2.2; the 2017 header is corrected by hand to 4.5 pts).
-- **Ambiguous ticks:** 2024 MAP 2 II.1 has (b) ticked and (d) marked "OR". 2021 Version A II.1 has a faint mark in (a) as well as the tick in (d). Versions A and B of the 2021 exam were not transcribed separately.
+- **Ambiguous ticks:** 2024 MAP 2 II.1 has (b) ticked and (d) marked "OR". 2021 Version A II.1 has a faint mark in (a) as well as the tick in (d). Versions A and B of the 2021 exam were not transcribed separately. The versions also negate some statements (2021 V.1), so compare wording, not letters. EXAMS p211 (end of the 2022 exam) is blank.
 - Every paper had a readable date.
 

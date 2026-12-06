@@ -20,6 +20,10 @@ Things missing from `raw/`, contradictions between sources, and slips in the off
 
 ## Slips in the slides and solutions
 
+- **Slips in the heuristics material** (handled in [[l16-heuristics-and-metaheuristics]]):
+  - 2013 simulated-annealing answer: it applies the minimisation acceptance formula to a maximisation knapsack and computes a probability ($e^{-1} = 0.368$) for a move from 100 to 120, which is an improvement and is accepted outright. The conclusion (accept) is right; the calculation shouldn't be there [EXAMS p46].
+  - The size of the three-position swap neighbourhood $V^3$ is printed as $(n-2)(n-1)n/6 + 1$; since each triple can be rearranged in two ways, it looks like it should be $2 \cdot n(n-1)(n-2)/6 + 1$ [LS p22]. Never asked.
+
 - **The sign of the achievement function's tie-breaking term** (handled in [[l15-multi-objective-optimisation]]): the slides and the 2025 MAP 2 re-do subtract the $\rho$ term [W1112 p47], [EXAMS p298]; the 2012 answer adds it [EXAMS p14–15], which is the standard form. Subtracting breaks ties the wrong way. Because $\rho$ is tiny, it has never changed a MAP answer.
 
 - **Slips in the transportation, assignment and negative-cycle material** (all handled in [[l14-transportation-assignment-mst]]):

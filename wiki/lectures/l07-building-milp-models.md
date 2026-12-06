@@ -660,7 +660,7 @@ Here's the October 2025 MAP 1's modelling group, the most recent one with offici
 - **The to-do list after the standard models (W12 p92):** build instances, solve them with CPLEX, find applications. Project practice, never examined.
 - **The job-sequencing example and its feasible-set picture (W56 p13–15):** an either-or constraint, which [[l08-modelling-tricks|Chapter 8]] teaches.
 - **The Dantzig–Fulkerson–Johnson subtour constraints (RES p7):** one per subset of cities, so exponentially many. MTZ is what the CPLEX example and the MAPs use.
-- **The list of TSP solution approaches (RES p10):** exact methods, heuristics and metaheuristics come in Chapters 9–11 and 16.
+- **The list of TSP solution approaches (RES p10):** exact methods, heuristics and metaheuristics come in Chapters 9–11 and [[l16-heuristics-and-metaheuristics|16]].
 
 ## Practice
 

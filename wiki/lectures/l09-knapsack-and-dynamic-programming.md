@@ -284,7 +284,7 @@ Neither is optimal. The best choice is items 1 and 4, which fill the bag exactly
 > [!question]- Check yourself: run the greedy heuristic on the example of sections 1–3 (values 4, 1, 5, 6; weights 3, 2, 1, 4; capacity 5). Is it optimal there?
 > The ratios are $4/3 \approx 1.33$, $1/2 = 0.5$, $5/1 = 5$ and $6/4 = 1.5$, so the order is items 3, 4, 1, 2. Item 3 fits (1 used), item 4 fits (5 used), and item 1 doesn't ($5 + 3 = 8 > 5$), so stop. The result is items 3 and 4 with value 11, which is the optimum here. Greedy *can* be optimal; it just isn't guaranteed.
 
-**How the MAP asks this:** not in MAP 1. MAP 2's heuristics group asks about constructive heuristics and knapsack neighbourhoods, for example the November 2025 re-do's question 8 [EXAMS p299]. Chapter 16 covers heuristics in full, and [[l10-branch-and-bound|Chapter 10]] reuses the ratio ordering for a different purpose.
+**How the MAP asks this:** not in MAP 1. MAP 2's heuristics group asks about constructive heuristics and knapsack neighbourhoods, for example the November 2025 re-do's question 8 [EXAMS p299]. [[l16-heuristics-and-metaheuristics|Chapter 16]] covers heuristics in full, and [[l10-branch-and-bound|Chapter 10]] reuses the ratio ordering for a different purpose.
 
 *Sources: [LS p4–5, p7–8], [EXR p2]*
 
@@ -340,7 +340,7 @@ Exercise 1(a) once more, now solved exactly: maximise $8x_1 + 10x_2 + 2x_3 + 5x_
 ## What to skip
 
 - **The first part of the Weeks 5–6 deck (W56 p1–18):** the catalogue of combinatorial models, which [[l07-building-milp-models|Chapter 7]] covers. Nothing there is about solving.
-- **The rest of the local-search notes (LS p9 onwards):** the nearest-neighbour tour, improvement heuristics and local search belong to Chapter 16.
+- **The rest of the local-search notes (LS p9 onwards):** the nearest-neighbour tour, improvement heuristics and local search belong to [[l16-heuristics-and-metaheuristics|Chapter 16]].
 - **The bibliography (W56 p25–26).**
 
 ## Practice
